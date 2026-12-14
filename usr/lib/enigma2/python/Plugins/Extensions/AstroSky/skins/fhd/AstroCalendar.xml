@@ -1,0 +1,68 @@
+<screen name="AstroCalendar" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="#000a0f1e">
+ <eLabel position="0,0" size="1920,100" backgroundColor="#00141b30" zPosition="-1"/>
+ <eLabel position="60,98" size="1800,2" backgroundColor="#00ffcc66"/>
+ <widget name="headline" position="60,20" size="1300,60" font="Regular;44" foregroundColor="#00ffcc66" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <widget name="date" position="1360,20" size="500,60" font="Regular;30" foregroundColor="#008a94b0" backgroundColor="#00141b30" transparent="1" halign="right" valign="center"/>
+ <widget name="wd_0" position="60,112" size="166,40" font="Regular;24" foregroundColor="#008a94b0" backgroundColor="#000a0f1e" transparent="1" halign="center" valign="center"/>
+ <widget name="wd_1" position="232,112" size="166,40" font="Regular;24" foregroundColor="#008a94b0" backgroundColor="#000a0f1e" transparent="1" halign="center" valign="center"/>
+ <widget name="wd_2" position="404,112" size="166,40" font="Regular;24" foregroundColor="#008a94b0" backgroundColor="#000a0f1e" transparent="1" halign="center" valign="center"/>
+ <widget name="wd_3" position="576,112" size="166,40" font="Regular;24" foregroundColor="#008a94b0" backgroundColor="#000a0f1e" transparent="1" halign="center" valign="center"/>
+ <widget name="wd_4" position="748,112" size="166,40" font="Regular;24" foregroundColor="#008a94b0" backgroundColor="#000a0f1e" transparent="1" halign="center" valign="center"/>
+ <widget name="wd_5" position="920,112" size="166,40" font="Regular;24" foregroundColor="#008a94b0" backgroundColor="#000a0f1e" transparent="1" halign="center" valign="center"/>
+ <widget name="wd_6" position="1092,112" size="166,40" font="Regular;24" foregroundColor="#008a94b0" backgroundColor="#000a0f1e" transparent="1" halign="center" valign="center"/>
+ <widget name="cell_0" position="60,156" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_1" position="232,156" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_2" position="404,156" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_3" position="576,156" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_4" position="748,156" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_5" position="920,156" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_6" position="1092,156" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_7" position="60,294" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_8" position="232,294" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_9" position="404,294" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_10" position="576,294" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_11" position="748,294" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_12" position="920,294" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_13" position="1092,294" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_14" position="60,432" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_15" position="232,432" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_16" position="404,432" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_17" position="576,432" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_18" position="748,432" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_19" position="920,432" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_20" position="1092,432" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_21" position="60,570" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_22" position="232,570" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_23" position="404,570" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_24" position="576,570" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_25" position="748,570" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_26" position="920,570" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_27" position="1092,570" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_28" position="60,708" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_29" position="232,708" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_30" position="404,708" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_31" position="576,708" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_32" position="748,708" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_33" position="920,708" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_34" position="1092,708" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_35" position="60,846" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_36" position="232,846" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_37" position="404,846" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_38" position="576,846" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_39" position="748,846" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_40" position="920,846" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="cell_41" position="1092,846" size="166,132" font="Regular;19" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" valign="top"/>
+ <widget name="selframe" position="0,0" size="174,140" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/selframe.png" alphatest="blend" scale="1" zPosition="3"/>
+ <eLabel position="1280,112" size="600,870" backgroundColor="#00141b30" zPosition="-1"/>
+ <widget name="detail" position="1296,122" size="572,850" font="Regular;24" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" scrollbarMode="showOnDemand" scrollbarWidth="6" transparent="1"/>
+ <eLabel position="0,990" size="1920,90" backgroundColor="#00141b30" zPosition="-1"/>
+ <eLabel position="60,1012" size="8,46" backgroundColor="#00e03030"/>
+ <widget name="key_red" position="80,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="360,1012" size="8,46" backgroundColor="#0030b040"/>
+ <widget name="key_green" position="380,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="660,1012" size="8,46" backgroundColor="#00e0c020"/>
+ <widget name="key_yellow" position="680,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="960,1012" size="8,46" backgroundColor="#003060e0"/>
+ <widget name="key_blue" position="980,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <widget name="hint" position="1270,1005" size="590,60" font="Regular;22" foregroundColor="#008a94b0" backgroundColor="#00141b30" transparent="1" halign="right" valign="center"/>
+</screen>

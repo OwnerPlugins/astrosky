@@ -1,0 +1,72 @@
+<screen name="AstroSolar" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="#000a0f1e">
+ <eLabel position="0,0" size="1920,100" backgroundColor="#00141b30" zPosition="-1"/>
+ <eLabel position="60,98" size="1800,2" backgroundColor="#00ffcc66"/>
+ <widget name="headline" position="60,20" size="1300,60" font="Regular;44" foregroundColor="#00ffcc66" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <widget name="date" position="1360,20" size="500,60" font="Regular;30" foregroundColor="#008a94b0" backgroundColor="#00141b30" transparent="1" halign="right" valign="center"/>
+ <widget name="starbg" position="40,112" size="860,860" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/starfield.png" alphatest="blend" scale="1" zPosition="0"/>
+ <widget name="orbits" position="40,112" size="860,860" alphatest="blend" transparent="1" zPosition="1"/>
+ <widget name="overlay" position="40,112" size="860,860" alphatest="blend" transparent="1" zPosition="2"/>
+ <widget name="p_mercury" position="0,0" size="40,40" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/mercury.png" alphatest="blend" scale="1" zPosition="3"/>
+ <widget name="pl_mercury" position="0,0" size="150,26" font="Regular;20" foregroundColor="#00e8ecf5" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="p_venus" position="0,0" size="40,40" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/venus.png" alphatest="blend" scale="1" zPosition="3"/>
+ <widget name="pl_venus" position="0,0" size="150,26" font="Regular;20" foregroundColor="#00e8ecf5" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="p_earth" position="0,0" size="40,40" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/earth.png" alphatest="blend" scale="1" zPosition="3"/>
+ <widget name="pl_earth" position="0,0" size="150,26" font="Regular;20" foregroundColor="#00e8ecf5" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="p_mars" position="0,0" size="40,40" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/mars.png" alphatest="blend" scale="1" zPosition="3"/>
+ <widget name="pl_mars" position="0,0" size="150,26" font="Regular;20" foregroundColor="#00e8ecf5" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="p_jupiter" position="0,0" size="40,40" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/jupiter.png" alphatest="blend" scale="1" zPosition="3"/>
+ <widget name="pl_jupiter" position="0,0" size="150,26" font="Regular;20" foregroundColor="#00e8ecf5" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="p_saturn" position="0,0" size="40,40" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/saturn.png" alphatest="blend" scale="1" zPosition="3"/>
+ <widget name="pl_saturn" position="0,0" size="150,26" font="Regular;20" foregroundColor="#00e8ecf5" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="p_uranus" position="0,0" size="40,40" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/uranus.png" alphatest="blend" scale="1" zPosition="3"/>
+ <widget name="pl_uranus" position="0,0" size="150,26" font="Regular;20" foregroundColor="#00e8ecf5" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="p_neptune" position="0,0" size="40,40" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/neptune.png" alphatest="blend" scale="1" zPosition="3"/>
+ <widget name="pl_neptune" position="0,0" size="150,26" font="Regular;20" foregroundColor="#00e8ecf5" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="sb_0" position="0,0" size="10,10" backgroundColor="#00d0c0a0" zPosition="3"/>
+ <widget name="sbl_0" position="0,0" size="150,24" font="Regular;18" foregroundColor="#00d0c0a0" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="sb_1" position="0,0" size="10,10" backgroundColor="#00d0c0a0" zPosition="3"/>
+ <widget name="sbl_1" position="0,0" size="150,24" font="Regular;18" foregroundColor="#00d0c0a0" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="sb_2" position="0,0" size="10,10" backgroundColor="#00d0c0a0" zPosition="3"/>
+ <widget name="sbl_2" position="0,0" size="150,24" font="Regular;18" foregroundColor="#00d0c0a0" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="sb_3" position="0,0" size="10,10" backgroundColor="#00d0c0a0" zPosition="3"/>
+ <widget name="sbl_3" position="0,0" size="150,24" font="Regular;18" foregroundColor="#00d0c0a0" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="sb_4" position="0,0" size="10,10" backgroundColor="#00d0c0a0" zPosition="3"/>
+ <widget name="sbl_4" position="0,0" size="150,24" font="Regular;18" foregroundColor="#00d0c0a0" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="sb_5" position="0,0" size="10,10" backgroundColor="#00d0c0a0" zPosition="3"/>
+ <widget name="sbl_5" position="0,0" size="150,24" font="Regular;18" foregroundColor="#00d0c0a0" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="sb_6" position="0,0" size="10,10" backgroundColor="#00d0c0a0" zPosition="3"/>
+ <widget name="sbl_6" position="0,0" size="150,24" font="Regular;18" foregroundColor="#00d0c0a0" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="sb_7" position="0,0" size="10,10" backgroundColor="#00d0c0a0" zPosition="3"/>
+ <widget name="sbl_7" position="0,0" size="150,24" font="Regular;18" foregroundColor="#00d0c0a0" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="sb_8" position="0,0" size="10,10" backgroundColor="#00d0c0a0" zPosition="3"/>
+ <widget name="sbl_8" position="0,0" size="150,24" font="Regular;18" foregroundColor="#00d0c0a0" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="sb_9" position="0,0" size="10,10" backgroundColor="#00d0c0a0" zPosition="3"/>
+ <widget name="sbl_9" position="0,0" size="150,24" font="Regular;18" foregroundColor="#00d0c0a0" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="pr_0" position="0,0" size="10,10" backgroundColor="#0080ffd0" zPosition="3"/>
+ <widget name="prl_0" position="0,0" size="150,24" font="Regular;18" foregroundColor="#0080ffd0" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="pr_1" position="0,0" size="10,10" backgroundColor="#0080ffd0" zPosition="3"/>
+ <widget name="prl_1" position="0,0" size="150,24" font="Regular;18" foregroundColor="#0080ffd0" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="pr_2" position="0,0" size="10,10" backgroundColor="#0080ffd0" zPosition="3"/>
+ <widget name="prl_2" position="0,0" size="150,24" font="Regular;18" foregroundColor="#0080ffd0" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="em_bg" position="40,112" size="860,860" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/earthmoon.png" alphatest="blend" scale="1" zPosition="1"/>
+ <widget name="earth_s" position="330,402" size="280,280" alphatest="blend" transparent="1" zPosition="3"/>
+ <widget name="earth_l" position="40,112" size="860,860" alphatest="blend" transparent="1" zPosition="3"/>
+ <widget name="em_moon" position="0,0" size="80,80" alphatest="blend" transparent="1" zPosition="4"/>
+ <widget name="em_moonlab" position="0,0" size="260,56" font="Regular;20" foregroundColor="#00e8ecf5" backgroundColor="#000a0f1e" transparent="1" zPosition="4"/>
+ <widget name="em_sun" position="0,0" size="220,30" font="Regular;24" foregroundColor="#00ffd24a" backgroundColor="#000a0f1e" transparent="1" zPosition="4"/>
+ <widget name="when" position="50,116" size="520,34" font="Regular;26" foregroundColor="#00ffcc66" backgroundColor="#000a0f1e" transparent="1" zPosition="5"/>
+ <widget name="navinfo" position="560,116" size="330,34" font="Regular;22" foregroundColor="#008a94b0" backgroundColor="#000a0f1e" transparent="1" halign="right" zPosition="5"/>
+ <widget name="zoomname" position="50,936" size="840,32" font="Regular;22" foregroundColor="#008a94b0" backgroundColor="#000a0f1e" transparent="1" zPosition="5"/>
+ <eLabel position="916,112" size="964,868" backgroundColor="#00141b30" zPosition="-1"/>
+ <widget name="list" position="918,114" size="960,864" itemHeight="96" scrollbarMode="showOnDemand" scrollbarWidth="8" backgroundColor="#000a0f1e" foregroundColor="#00e8ecf5" backgroundColorSelected="#00263354" foregroundColorSelected="#00ffffff" transparent="1" enableWrapAround="1"/>
+ <eLabel position="0,990" size="1920,90" backgroundColor="#00141b30" zPosition="-1"/>
+ <eLabel position="60,1012" size="8,46" backgroundColor="#00e03030"/>
+ <widget name="key_red" position="80,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="360,1012" size="8,46" backgroundColor="#0030b040"/>
+ <widget name="key_green" position="380,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="660,1012" size="8,46" backgroundColor="#00e0c020"/>
+ <widget name="key_yellow" position="680,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="960,1012" size="8,46" backgroundColor="#003060e0"/>
+ <widget name="key_blue" position="980,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <widget name="hint" position="1270,1005" size="590,60" font="Regular;22" foregroundColor="#008a94b0" backgroundColor="#00141b30" transparent="1" halign="right" valign="center"/>
+</screen>

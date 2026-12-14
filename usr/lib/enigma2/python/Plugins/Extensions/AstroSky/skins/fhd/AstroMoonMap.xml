@@ -1,0 +1,84 @@
+<screen name="AstroMoonMap" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="#000a0f1e">
+ <eLabel position="0,0" size="1920,100" backgroundColor="#00141b30" zPosition="-1"/>
+ <eLabel position="60,98" size="1800,2" backgroundColor="#00ffcc66"/>
+ <widget name="headline" position="60,20" size="1300,60" font="Regular;44" foregroundColor="#00ffcc66" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <widget name="date" position="1360,20" size="500,60" font="Regular;30" foregroundColor="#008a94b0" backgroundColor="#00141b30" transparent="1" halign="right" valign="center"/>
+ <widget name="moon" position="60,120" size="860,860" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/moon_full.jpg" scale="1" zPosition="1"/>
+ <widget name="shadow" position="60,120" size="860,860" alphatest="blend" transparent="1" zPosition="2"/>
+ <widget name="md_0" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_0" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_1" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_1" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_2" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_2" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_3" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_3" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_4" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_4" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_5" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_5" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_6" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_6" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_7" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_7" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_8" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_8" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_9" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_9" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_10" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_10" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_11" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_11" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_12" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_12" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_13" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_13" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_14" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_14" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_15" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_15" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_16" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_16" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_17" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_17" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_18" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_18" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_19" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_19" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_20" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_20" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_21" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_21" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_22" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_22" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_23" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_23" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_24" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_24" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_25" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_25" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_26" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_26" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_27" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_27" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_28" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_28" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_29" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_29" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_30" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_30" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <widget name="md_31" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
+ <widget name="mf_31" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>
+ <eLabel position="950,120" size="930,860" backgroundColor="#00141b30" zPosition="-1"/>
+ <widget name="text" position="970,130" size="890,840" font="Regular;25" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" scrollbarMode="showOnDemand" scrollbarWidth="6" transparent="1"/>
+ <eLabel position="0,990" size="1920,90" backgroundColor="#00141b30" zPosition="-1"/>
+ <eLabel position="60,1012" size="8,46" backgroundColor="#00e03030"/>
+ <widget name="key_red" position="80,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="360,1012" size="8,46" backgroundColor="#0030b040"/>
+ <widget name="key_green" position="380,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="660,1012" size="8,46" backgroundColor="#00e0c020"/>
+ <widget name="key_yellow" position="680,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="960,1012" size="8,46" backgroundColor="#003060e0"/>
+ <widget name="key_blue" position="980,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <widget name="hint" position="1270,1005" size="590,60" font="Regular;22" foregroundColor="#008a94b0" backgroundColor="#00141b30" transparent="1" halign="right" valign="center"/>
+</screen>

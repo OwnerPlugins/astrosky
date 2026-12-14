@@ -1,0 +1,7 @@
+AstroSky third-party data and code
+
+- messier_data.py: Messier data from OpenNGC by Mattia Verga, licensed CC-BY-SA 4.0
+  https://github.com/mattiaverga/OpenNGC
+- sgp4lib/: pure-Python SGP4 by Brandon Rhodes, MIT licence (see sgp4lib/LICENSE.txt)
+- images/moon/: NASA SVS Moon phase images (public domain)
+- images/planets, images/small: planet icons from the Astronomy plugin by the author

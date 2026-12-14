@@ -1,0 +1,125 @@
+<screen name="AstroDay" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="#000a0f1e">
+ <eLabel position="0,0" size="1920,100" backgroundColor="#00141b30" zPosition="-1"/>
+ <eLabel position="60,98" size="1800,2" backgroundColor="#00ffcc66"/>
+ <widget name="headline" position="60,20" size="1300,60" font="Regular;44" foregroundColor="#00ffcc66" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <widget name="date" position="1360,20" size="500,60" font="Regular;30" foregroundColor="#008a94b0" backgroundColor="#00141b30" transparent="1" halign="right" valign="center"/>
+ <widget name="d_dome" position="70,150" size="520,520" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/skydome.png" alphatest="blend" scale="1" zPosition="1"/>
+ <widget name="d_constl" position="70,150" size="520,520" alphatest="blend" transparent="1" zPosition="2"/>
+ <widget name="d_cn_0" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_cn_1" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_cn_2" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_cn_3" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_cn_4" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_cn_5" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_cn_6" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_cn_7" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_cn_8" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_cn_9" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_cn_10" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_cn_11" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_cn_12" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_cn_13" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_cn_14" position="0,0" size="150,20" font="Regular;16" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="d_card_N" position="310,130" size="40,32" font="Regular;24" foregroundColor="#00ffcc66" backgroundColor="#000a0f1e" transparent="1" halign="center" zPosition="2"/>
+ <widget name="d_card_S" position="310,657" size="40,32" font="Regular;24" foregroundColor="#00ffcc66" backgroundColor="#000a0f1e" transparent="1" halign="center" zPosition="2"/>
+ <widget name="d_card_E" position="46,394" size="40,32" font="Regular;24" foregroundColor="#00ffcc66" backgroundColor="#000a0f1e" transparent="1" halign="center" zPosition="2"/>
+ <widget name="d_card_W" position="575,394" size="40,32" font="Regular;24" foregroundColor="#00ffcc66" backgroundColor="#000a0f1e" transparent="1" halign="center" zPosition="2"/>
+ <widget name="d_star_0" position="0,0" size="8,8" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_0" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_1" position="0,0" size="8,8" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_1" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_2" position="0,0" size="8,8" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_2" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_3" position="0,0" size="6,6" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_3" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_4" position="0,0" size="6,6" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_4" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_5" position="0,0" size="6,6" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_5" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_6" position="0,0" size="6,6" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_6" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_7" position="0,0" size="6,6" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_7" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_8" position="0,0" size="6,6" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_8" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_9" position="0,0" size="6,6" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_9" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_10" position="0,0" size="6,6" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_10" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_11" position="0,0" size="6,6" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_11" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_12" position="0,0" size="6,6" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_12" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_13" position="0,0" size="6,6" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_13" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_14" position="0,0" size="6,6" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_14" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_15" position="0,0" size="6,6" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_starlab_15" position="0,0" size="130,22" font="Regular;17" foregroundColor="#0098a8cc" backgroundColor="#000a0f1e" transparent="1" zPosition="3"/>
+ <widget name="d_star_16" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_17" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_18" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_19" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_20" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_21" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_22" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_23" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_24" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_25" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_26" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_27" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_28" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_29" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_30" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_31" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_32" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_33" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_34" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_35" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_36" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_37" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_38" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_39" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_40" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_41" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_42" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_43" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_44" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_star_45" position="0,0" size="4,4" backgroundColor="#00dce6ff" zPosition="3"/>
+ <widget name="d_dot_Sun" position="0,0" size="26,26" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/sun.png" alphatest="blend" scale="1" zPosition="4"/>
+ <widget name="d_lab_Sun" position="0,0" size="160,28" font="Regular;22" foregroundColor="#00ffd24a" backgroundColor="#000a0f1e" transparent="1" zPosition="4"/>
+ <widget name="d_dot_Moon" position="0,0" size="26,26" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/moon.png" alphatest="blend" scale="1" zPosition="4"/>
+ <widget name="d_lab_Moon" position="0,0" size="160,28" font="Regular;22" foregroundColor="#00f0f0f0" backgroundColor="#000a0f1e" transparent="1" zPosition="4"/>
+ <widget name="d_dot_Mercury" position="0,0" size="26,26" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/mercury.png" alphatest="blend" scale="1" zPosition="4"/>
+ <widget name="d_lab_Mercury" position="0,0" size="160,28" font="Regular;22" foregroundColor="#00c8b8a8" backgroundColor="#000a0f1e" transparent="1" zPosition="4"/>
+ <widget name="d_dot_Venus" position="0,0" size="26,26" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/venus.png" alphatest="blend" scale="1" zPosition="4"/>
+ <widget name="d_lab_Venus" position="0,0" size="160,28" font="Regular;22" foregroundColor="#00fff4c8" backgroundColor="#000a0f1e" transparent="1" zPosition="4"/>
+ <widget name="d_dot_Mars" position="0,0" size="26,26" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/mars.png" alphatest="blend" scale="1" zPosition="4"/>
+ <widget name="d_lab_Mars" position="0,0" size="160,28" font="Regular;22" foregroundColor="#00ff6a48" backgroundColor="#000a0f1e" transparent="1" zPosition="4"/>
+ <widget name="d_dot_Jupiter" position="0,0" size="26,26" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/jupiter.png" alphatest="blend" scale="1" zPosition="4"/>
+ <widget name="d_lab_Jupiter" position="0,0" size="160,28" font="Regular;22" foregroundColor="#00f4cc96" backgroundColor="#000a0f1e" transparent="1" zPosition="4"/>
+ <widget name="d_dot_Saturn" position="0,0" size="26,26" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/saturn.png" alphatest="blend" scale="1" zPosition="4"/>
+ <widget name="d_lab_Saturn" position="0,0" size="160,28" font="Regular;22" foregroundColor="#00e6d68a" backgroundColor="#000a0f1e" transparent="1" zPosition="4"/>
+ <widget name="d_dot_Uranus" position="0,0" size="26,26" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/uranus.png" alphatest="blend" scale="1" zPosition="4"/>
+ <widget name="d_lab_Uranus" position="0,0" size="160,28" font="Regular;22" foregroundColor="#0088e6e6" backgroundColor="#000a0f1e" transparent="1" zPosition="4"/>
+ <widget name="d_dot_Neptune" position="0,0" size="26,26" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/neptune.png" alphatest="blend" scale="1" zPosition="4"/>
+ <widget name="d_lab_Neptune" position="0,0" size="160,28" font="Regular;22" foregroundColor="#007090ff" backgroundColor="#000a0f1e" transparent="1" zPosition="4"/>
+ <widget name="domewhen" position="40,112" size="640,30" font="Regular;22" foregroundColor="#008a94b0" backgroundColor="#000a0f1e" transparent="1" halign="center"/>
+ <eLabel position="40,720" size="640,258" backgroundColor="#00141b30" zPosition="-1"/>
+ <widget name="moonpic" position="52,732" size="234,234" alphatest="blend" transparent="1" zPosition="2"/>
+ <widget name="moontxt" position="300,728" size="370,244" font="Regular;24" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="700,112" size="1180,560" backgroundColor="#00000000" zPosition="-1"/>
+ <widget name="pic" position="700,112" size="1180,520" alphatest="blend" transparent="1" zPosition="1"/>
+ <widget name="caption" position="710,634" size="1160,36" font="Regular;22" foregroundColor="#008a94b0" backgroundColor="#00000000" transparent="1" valign="center" zPosition="2"/>
+ <widget name="detail" position="700,682" size="1180,296" font="Regular;24" foregroundColor="#00e8ecf5" backgroundColor="#000a0f1e" scrollbarMode="showOnDemand" scrollbarWidth="6" transparent="1"/>
+ <eLabel position="0,990" size="1920,90" backgroundColor="#00141b30" zPosition="-1"/>
+ <eLabel position="60,1012" size="8,46" backgroundColor="#00e03030"/>
+ <widget name="key_red" position="80,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="360,1012" size="8,46" backgroundColor="#0030b040"/>
+ <widget name="key_green" position="380,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="660,1012" size="8,46" backgroundColor="#00e0c020"/>
+ <widget name="key_yellow" position="680,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="960,1012" size="8,46" backgroundColor="#003060e0"/>
+ <widget name="key_blue" position="980,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <widget name="hint" position="1270,1005" size="590,60" font="Regular;22" foregroundColor="#008a94b0" backgroundColor="#00141b30" transparent="1" halign="right" valign="center"/>
+</screen>
