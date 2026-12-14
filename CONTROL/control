@@ -2,10 +2,10 @@ Package: enigma2-plugin-extensions-astrosky
 Version: 1.0
 Section: extra
 OE: 2.0
-License: *
+License: GPL-3.0
 Priority: optional
 Architecture: all
 Maintainer: @lululla
-Description: AstroSky for Enigma2 - hybrid HD/FHD/WQHD skin
+Description: AstroSky - astronomy for Enigma2: tonight's sky, planets, sky events, satellites, eclipses, comets, space weather and news. Hybrid HD/FHD/WQHD skin.
 Source: enigma2-plugin-extensions-astrosky
-Homepage: www.tivustream.com
+Homepage: https://github.com/Belfagor2005/astrosky
