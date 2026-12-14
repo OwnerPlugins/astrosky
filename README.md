@@ -145,7 +145,7 @@ Restart the GUI after the installation.
 | HELP | the guide of the current screen |
 | 🟢 🟡 🔵 | space weather · news · live images |
 
-Every screen has its own **HELP** page.
+Every screen has its own **HELP** page. The complete guide is also online: **[GUIDE.md](GUIDE.md)**.
 
 ---
 

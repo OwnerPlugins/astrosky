@@ -204,6 +204,16 @@ def load_cache_from_disk():
 # PLACEHOLDER PROTECTION
 # ============================================================
 
+# Every printf-style placeholder: %s %d %.1f %02d %+.1f %% %(name)s ...
+PRINTF_RE = re.compile(r"%(?:\([A-Za-z_]\w*\))?[-+ 0#]*(?:\d+|\*)?(?:\.\d+)?[diouxXeEfFgGcrs%]")
+
+
+def _same_placeholders(source, translated):
+    """A translation is usable only if it keeps exactly the same placeholders
+    (otherwise the plugin would crash when it formats the string)."""
+    return sorted(PRINTF_RE.findall(source)) == sorted(PRINTF_RE.findall(translated))
+
+
 def _protect_placeholders(text):
     if not text:
         return text, {}, {}
@@ -212,7 +222,7 @@ def _protect_placeholders(text):
     csharp_placeholders = {}
     protected = text
 
-    python_regex = re.compile(r"%\([a-zA-Z_][a-zA-Z0-9_]*\)[diouxXeEfFgGcrs]")
+    python_regex = PRINTF_RE
     matches = list(python_regex.finditer(protected))
     for index, match in enumerate(reversed(matches)):
         placeholder = match.group(0)
@@ -368,6 +378,48 @@ def translate_text(text, target_lang=None, use_cache=True):
     return original_text
 
 
+BATCH_SEPARATOR = "\n"
+BATCH_MAX_CHARS = int(environ.get("TRANSLATE_BATCH_CHARS", "1500"))
+
+
+def translate_batch(texts, target_lang):
+    """Translate many one-line strings with a single request (one per line).
+    Returns a list with a translation or None for every input."""
+    results = [None] * len(texts)
+    pending = []
+    for index, text in enumerate(texts):
+        cached = _get_cached_translation("RAW:" + text, target_lang)
+        if cached is not None:
+            results[index] = cached
+        else:
+            pending.append(index)
+
+    chunks, current, size = [], [], 0
+    for index in pending:
+        length = len(texts[index]) + 1
+        if current and size + length > BATCH_MAX_CHARS:
+            chunks.append(current)
+            current, size = [], 0
+        current.append(index)
+        size += length
+    if current:
+        chunks.append(current)
+
+    for chunk in chunks:
+        joined = BATCH_SEPARATOR.join(texts[i] for i in chunk)
+        translated = translate_text(joined, target_lang, use_cache=False)
+        lines = translated.split(BATCH_SEPARATOR) if translated and translated != joined else []
+        if len(lines) != len(chunk):
+            # the service merged or split lines: translate this chunk one string at a time
+            lines = [translate_text(texts[i], target_lang) for i in chunk]
+        for i, line in zip(chunk, lines):
+            line = (line or "").strip()
+            if line and line != texts[i] and _same_placeholders(texts[i], line):
+                results[i] = line
+                _cache_translation("RAW:" + texts[i], target_lang, line)
+    return results
+
+
 # ============================================================
 # GETTEXT PO FILE PARSING
 # ============================================================
@@ -425,7 +477,7 @@ def _replace_po_field(lines, field_name, new_value):
 
 
 def auto_translate_po_file(po_file, target_lang):
-    """Translate empty singular msgstr entries without damaging multiline PO data."""
+    """Translate empty singular msgstr entries in batches, keeping placeholders intact."""
     if not exists(po_file):
         return False
 
@@ -437,41 +489,45 @@ def auto_translate_po_file(po_file, target_lang):
         return False
 
     entries = _parse_po_entries(original)
-    output_entries = []
-    translated_count = 0
-
-    for lines in entries:
+    todo = []        # (entry index, msgid)
+    removed = 0
+    for index, lines in enumerate(entries):
         msgid, _ = _read_po_field(lines, "msgid")
         msgstr, _ = _read_po_field(lines, "msgstr")
-
-        # Keep headers, plural entries, comments and already translated entries
-        # intact.
-        if msgid is None or msgstr is None or msgid == "" or msgstr.strip():
-            output_entries.append(lines)
+        if msgid is None or msgstr is None or msgid == "":
             continue
-        if any(
-            line.startswith("msgid_plural ") or re.match(
-                r"msgstr\[\d+\]",
-                line) for line in lines):
-            output_entries.append(lines)
+        if any(line.startswith("msgid_plural ") or re.match(r"msgstr\[\d+\]", line) for line in lines):
             continue
+        if msgstr.strip():
+            if not _same_placeholders(msgid, msgstr):
+                # an old broken translation would crash the plugin: translate it again
+                entries[index] = _replace_po_field(lines, "msgstr", "")
+                removed += 1
+                todo.append((index, msgid))
+            continue
+        todo.append((index, msgid))
 
+    single = [(i, m) for i, m in todo if "\n" not in m]
+    multi = [(i, m) for i, m in todo if "\n" in m]
+    translated_count = 0
+    if single:
+        results = translate_batch([m for _i, m in single], target_lang)
+        for (index, msgid), translated in zip(single, results):
+            if translated:
+                entries[index] = _replace_po_field(entries[index], "msgstr", translated)
+                translated_count += 1
+    for index, msgid in multi:
         translated = translate_text(msgid, target_lang)
-        if translated and translated != msgid:
-            lines = _replace_po_field(lines, "msgstr", translated)
+        if translated and translated != msgid and _same_placeholders(msgid, translated):
+            entries[index] = _replace_po_field(entries[index], "msgstr", translated)
             translated_count += 1
-            print("  [auto-translated] {}...".format(msgid[:60]))
-
-        output_entries.append(lines)
+    save_cache_to_disk()
 
     try:
         with open(po_file, "w", encoding="utf-8") as f:
-            f.write("\n\n".join("\n".join(entry)
-                    for entry in output_entries) + "\n")
-        print(
-            "  {}: {} new translations".format(
-                target_lang,
-                translated_count))
+            f.write("\n\n".join("\n".join(entry) for entry in entries) + "\n")
+        print("  {}: {} new translations, {} broken translations reset".format(
+            target_lang, translated_count, removed))
         return True
     except Exception as exc:
         print("ERROR writing {}: {}".format(po_file, exc))

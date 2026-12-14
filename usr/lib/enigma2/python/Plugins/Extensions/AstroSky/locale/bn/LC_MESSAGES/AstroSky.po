@@ -1,139 +1,332 @@
 msgid ""
+msgstr "Project-Id-Version: PACKAGE VERSION\nPOT-Creation-Date: \nPO-Revision-Date: 2026-12-14 11:35+0100\nLast-Translator: <EMAIL@ADDRESS>\nLanguage-Team: Bengali\nLanguage: bn\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
+
+msgid "Welcome to AstroSky"
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-14 11:35+0100\n"
-"Last-Translator: <EMAIL@ADDRESS>\n"
-"Language-Team: Bengali\n"
-"Language: bn\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 
-msgid "%.1f deg, %s sky"
-msgstr "%.1f ডিগ্রি, %s আকাশ"
+msgid "Tonight's sky (main screen)"
+msgstr "আজ রাতের আকাশ (প্রধান পর্দা)"
 
-#, fuzzy
-msgid "%.2f AU from Earth"
-msgstr "পৃথিবী থেকে %d কিমি"
+msgid "The menu (MENU key)"
+msgstr ""
 
-msgid "%.2f AU from Sun  -  %.2f AU from Earth  -  elong. %.0f°"
-msgstr "সূর্য থেকে %.2f AU - পৃথিবী থেকে %.2f AU - দীর্ঘ। %.0f°"
+msgid "Plan of the evening"
+msgstr "সন্ধ্যার সতর্কতার সময়"
 
-msgid "%.2f AU from Sun  -  %.2f AU from Earth (light %.1f min)  -  elong. %.0f° %s"
-msgstr "সূর্য থেকে %.2f AU - পৃথিবী থেকে %.2f AU (আলো %.1f মিনিট) - দীর্ঘ। %.0f° %s"
+msgid "Astronomical calendar"
+msgstr "জ্যোতির্বিজ্ঞানের ক্যালেন্ডার"
 
-#, fuzzy
-msgid "%.2f AU from the Sun, %.2f AU from Earth, %.0f° from the Sun"
-msgstr "সূর্য থেকে %.2f AU - পৃথিবী থেকে %.2f AU - দীর্ঘ। %.0f°"
+msgid "Day page"
+msgstr "দিনের পাতা"
 
-msgid "%.3f AU from the Sun  -  light %.1f min"
-msgstr "সূর্য থেকে %.3f AU - আলো %.1f মিনিট"
+msgid "Events list"
+msgstr "ইভেন্ট তালিকা"
 
-msgid "%d km from Earth"
-msgstr "পৃথিবী থেকে %d কিমি"
+msgid "Object details"
+msgstr "অবজেক্ট"
 
-msgid "%d%% lit, %.1f days"
-msgstr "%d%% lit, %.1f দিন"
+msgid "Solar system"
+msgstr "সৌরজগত"
 
-msgid "%s  %.2f°, %.2f°"
-msgstr "%s %.2f°, %.2f°"
+msgid "Satellites"
+msgstr "উপগ্রহ: আইএসএস পাস"
 
-msgid "%s  -  %.1f LD  -  ~%d m  -  %d km/h%s"
-msgstr "%s - %.1f LD - ~%d m - %d km/h%s৷"
+msgid "Deep sky tonight (Messier)"
+msgstr "গভীর আকাশ আজ রাতে (মেসিয়ার)"
 
-msgid "%s %s → max %d° %s → %s %s"
-msgstr "%s %s → সর্বোচ্চ %d° %s → %s %s"
+msgid "Deep-sky object"
+msgstr "গভীর আকাশের বস্তু"
 
-msgid "%s (somewhere on Earth)"
-msgstr "%s (পৃথিবীর কোথাও)"
+msgid "Bright comets"
+msgstr "উজ্জ্বল ধূমকেতু"
 
-msgid "%s - %s conjunction"
-msgstr "%s - %s সংযোগ"
+msgid "Moon map"
+msgstr "চাঁদ"
 
-msgid "%s active"
-msgstr "%s সক্রিয়"
+msgid "Eclipses"
+msgstr "গ্রহন এবং ঋতু"
 
-msgid "%s at opposition"
-msgstr "প্রতিপক্ষে %s"
+msgid "Eclipse details"
+msgstr "গ্রহন এবং ঋতু"
 
-msgid "%s at quadrature"
-msgstr "চতুর্ভুজে %s"
+msgid "Space weather"
+msgstr "মহাকাশ আবহাওয়া"
 
-msgid "%s greatest elongation"
-msgstr "%s সর্বশ্রেষ্ঠ প্রসারণ"
+msgid "Live images"
+msgstr "লাইভ ইমেজ"
 
-msgid "%s is below the horizon"
-msgstr "%s দিগন্তের নীচে"
+msgid "News"
+msgstr "খবর"
 
-msgid "%s km from Earth  -  %d%% lit"
-msgstr "পৃথিবী থেকে %s কিমি - %d%% লিটার"
+msgid "Article"
+msgstr "প্রবন্ধ"
 
-msgid "%s passes over"
-msgstr "%s পেরিয়ে গেছে"
+msgid "Rocket launches"
+msgstr "আসন্ন লঞ্চ"
 
-msgid "%s passes over at %s (max %d°), but it cannot be seen: daylight or Earth's shadow."
-msgstr "%s %s (সর্বোচ্চ %d°) অতিক্রম করে, কিন্তু এটি দেখা যায় না: দিনের আলো বা পৃথিবীর ছায়া।"
+msgid "Today in space history"
+msgstr "মহাকাশের ইতিহাসে আজ"
 
-msgid "%s peak"
-msgstr "%s শিখর"
+msgid "Space gallery"
+msgstr "মহাকাশ আবহাওয়া"
 
-msgid "%s visible at %s from %s, mag %.1f"
-msgstr "%s %s থেকে %s এ দৃশ্যমান, ম্যাগ %.1f"
+msgid "My instrument"
+msgstr "আমার যন্ত্র"
 
-msgid "%s: look %s (%d°), %d° high"
-msgstr "%s: দেখুন %s (%d°), %d° উঁচু"
+msgid "Setup"
+msgstr "সেটআপ"
 
-msgid "%s: look %s at %s, it climbs to %d° in the %s at %s, disappears %s at %s. Magnitude %.1f%s"
-msgstr "%s: %s-কে %s-এ দেখুন, এটি %s-এ %d°-এ উঠে যায়, %s-এ %s-এ অদৃশ্য হয়ে যায়। মাত্রা %.1f%s"
+msgid "Alerts while watching TV"
+msgstr ""
 
-#, fuzzy
-msgid "(asteroid)"
-msgstr "(গ্রহাণু)"
+msgid "Web page"
+msgstr ""
 
-#, fuzzy
-msgid "(dwarf planet)"
-msgstr "(বামন গ্রহ)"
+msgid "About AstroSky"
+msgstr "AstroSky সম্পর্কে"
 
-msgid "(exit pupil larger than the eye)"
-msgstr "(চোখের চেয়ে বড় ছাত্র)"
+msgid "Debug log"
+msgstr "ডিবাগ লগ দেখান"
 
-#, fuzzy
-msgid "(not visible)"
-msgstr "দৃশ্যমান নয়"
+msgid "Glossary"
+msgstr ""
 
-#, fuzzy
-msgid "(space probe)"
-msgstr "(মহাকাশ অনুসন্ধান)"
+msgid "Problems and questions"
+msgstr ""
 
-msgid "(too high: blurry image)"
-msgstr "(খুব বেশি: ঝাপসা ছবি)"
+msgid "AstroSky"
+msgstr "AstroSky মেনু"
 
-msgid "+ 1 day"
-msgstr "+ 1 দিন"
+msgid "No help for this screen."
+msgstr "এই পর্দার জন্য কোন সাহায্য নেই."
 
-msgid "+%d more"
-msgstr "+%d আরো"
+msgid "Press HELP in any screen to read its guide. MENU > Complete guide shows all of them."
+msgstr "নির্দেশিকা পড়তে যেকোনো স্ক্রিনে HELP টিপুন। মেনু > সম্পূর্ণ গাইড তাদের সব দেখায়।"
 
-#, fuzzy
-msgid "-  bar = 1 AU"
-msgstr "- বার = 1 AU"
+msgid "AstroSky - complete guide"
+msgstr ""
 
-#, fuzzy
-msgid "-  seeing %.0f/8"
-msgstr "- %.0f/8 দেখা হচ্ছে"
+msgid "AstroSky shows what happens in the sky above YOUR position: planets, the Moon, stars, events, satellites, eclipses, comets and deep-sky objects, plus space weather, live pictures and astronomy news."
+msgstr ""
 
-msgid "- 1 day"
-msgstr "- 1 দিন"
+msgid "All the astronomy is calculated on the receiver, so the sky, the planets and the events work even without internet. Internet is used for weather, space weather, news, pictures and orbital data."
+msgstr ""
 
-#, fuzzy
-msgid "- as bright as a bright star"
-msgstr "- একটি উজ্জ্বল নক্ষত্রের মতো উজ্জ্বল"
+msgid "GETTING STARTED"
+msgstr ""
 
-#, fuzzy
-msgid "- brighter than Jupiter!"
-msgstr "- বৃহস্পতির চেয়ে উজ্জ্বল!"
+msgid "1. At the first start AstroSky detects your position from the internet (city level)."
+msgstr ""
+
+msgid "2. For precise times and directions open MENU > Setup and search your city or enter your exact coordinates."
+msgstr ""
+
+msgid "3. Open MENU > My instrument and sky quality and tell AstroSky what you observe with."
+msgstr ""
+
+msgid "4. In every screen press HELP to read what it shows and which keys you can use."
+msgstr ""
+
+msgid "HOW TO READ DIRECTIONS AND HEIGHTS"
+msgstr ""
+
+msgid "Directions: N north, E east, S south, W west (and NE, SE, SW, NW). Azimuth in degrees: 0 north, 90 east, 180 south, 270 west."
+msgstr ""
+
+msgid "Height (altitude) above the horizon in degrees: 0 on the horizon, 90 straight overhead (the zenith). A fist at arm's length covers about 10 degrees."
+msgstr ""
+
+msgid "Magnitude: the brightness. Smaller numbers are brighter; negative numbers are very bright (Venus -4, Jupiter -2). Under a dark sky the eye reaches about magnitude 6."
+msgstr ""
+
+msgid "All times are local times of your receiver."
+msgstr ""
+
+msgid "WHAT YOU SEE"
+msgstr "আপনি কি দেখতে"
+
+msgid "Left: the sky above you, live. Three views, change them with LEFT/RIGHT:"
+msgstr "বাম: তোমার উপরে আকাশ, বাঁচো। তিনটি ভিউ, সেগুলিকে বাম/ডান দিয়ে পরিবর্তন করুন:"
+
+msgid "  Sky dome: the whole sky as seen lying on your back, north at the top, east on the left. Planets, Moon, bright stars and constellation lines move every minute."
+msgstr ""
+
+msgid "  The pink circle marks the object of the night; the orange dashed line is the track of the next visible ISS pass."
+msgstr ""
+
+msgid "  Horizon view: what is above the horizon (visible) and what is below it (hidden by the Earth). East on the left, west on the right."
+msgstr ""
+
+msgid "  Earth globe: the Earth centred on your position with live day and night."
+msgstr ""
+
+msgid "Top right: Moon card (phase photo, rise/set, distance) and live Sun picture with the Kp index."
+msgstr "উপরে ডানদিকে: মুন কার্ড (ফেজ ফটো, উত্থান/সেট, দূরত্ব) এবং কেপি সূচক সহ সূর্যের লাইভ ছবি।"
+
+msgid "Middle: dark-sky hours, sky quality (Bortle) and the night rating (clouds, humidity, seeing, Moon, light pollution)."
+msgstr ""
+
+msgid "Yellow line: tonight's events, the object of the night, visible satellite passes and the events of the coming days, one at a time."
+msgstr ""
+
+msgid "Table: rise, set, magnitude, best time and direction for the Moon and every planet. Green = visible tonight."
+msgstr "সারণী: চাঁদ এবং প্রতিটি গ্রহের জন্য উত্থান, সেট, মাত্রা, সেরা সময় এবং দিকনির্দেশ। সবুজ = আজ রাতে দৃশ্যমান।"
+
+msgid "The box at the bottom left tells you where to look for the object selected in the table."
+msgstr ""
+
+msgid "KEYS"
+msgstr "কী"
+
+msgid "UP/DOWN: choose an object in the table (the box at the bottom left tells you where to look)"
+msgstr "UP/DOWN: টেবিলে একটি বস্তু বেছে নিন (নীচে বাম দিকের বাক্সটি আপনাকে কোথায় দেখতে হবে তা বলে)"
+
+msgid "OK: details of the selected object"
+msgstr "ঠিক আছে: নির্বাচিত বস্তুর বিশদ বিবরণ"
+
+msgid "LEFT/RIGHT: change the left view"
+msgstr "বাম/ডান: বাম দৃশ্য পরিবর্তন করুন"
+
+msgid "MENU: calendar, solar system, satellites, deep sky, eclipses and all the other screens, setup"
+msgstr "মেনু: ক্যালেন্ডার, সৌরজগত, উপগ্রহ, গভীর আকাশ, গ্রহন এবং অন্যান্য সমস্ত পর্দা, সেটআপ"
+
+msgid "INFO: about, credits and support (QR codes)"
+msgstr "তথ্য: সম্পর্কে, ক্রেডিট এবং সমর্থন (QR কোড)"
+
+msgid "HELP: the guide of the current screen"
+msgstr ""
+
+msgid "GREEN: space weather  -  YELLOW: news  -  BLUE: live images  -  RED/EXIT: close"
+msgstr "সবুজ: মহাকাশ আবহাওয়া - হলুদ: সংবাদ - নীল: লাইভ ছবি - লাল/প্রস্থান: বন্ধ"
+
+msgid "Plan of the evening: what to look at tonight and when."
+msgstr ""
+
+msgid "Astronomical calendar: the month, day by day."
+msgstr ""
+
+msgid "Solar system: navigable map with the Sun in the centre."
+msgstr ""
+
+msgid "Deep sky tonight: the Messier objects you can see tonight."
+msgstr ""
+
+msgid "Satellites: visible passes of the ISS and other satellites."
+msgstr ""
+
+msgid "Bright comets: comets you can look for now."
+msgstr ""
+
+msgid "Eclipses: solar and lunar eclipses of the next years."
+msgstr ""
+
+msgid "Moon map: seas, craters and the best targets of tonight."
+msgstr ""
+
+msgid "Rocket launches and Today in space history."
+msgstr ""
+
+msgid "Space gallery: Hubble, Webb, ESO, NASA and the Mars rovers."
+msgstr ""
+
+msgid "Sky events list, Space weather, News, Live images."
+msgstr ""
+
+msgid "My instrument and sky quality, Setup / position."
+msgstr ""
+
+msgid "Complete guide (this text), About AstroSky, Show debug log."
+msgstr ""
+
+msgid "A ready-made programme for tonight: what to look at and when, in order of time, chosen for your instrument and the quality of your sky."
+msgstr "আজকের রাতের জন্য একটি রেডিমেড প্রোগ্রাম: কী দেখতে হবে এবং কখন, সময়ের ক্রমে, আপনার যন্ত্র এবং আপনার আকাশের গুণমানের জন্য বেছে নেওয়া হয়েছে।"
+
+msgid "Planets, the Moon and the best Messier objects are placed when they are high; satellite passes and sky events keep their exact time."
+msgstr "গ্রহ, চাঁদ এবং সেরা মেসিয়ার বস্তুগুলিকে স্থাপন করা হয় যখন তারা উচ্চ হয়; স্যাটেলাইট পাস এবং আকাশ ঘটনা তাদের সঠিক সময় রাখা."
+
+msgid "Objects too faint for your instrument or for your sky are left out."
+msgstr ""
+
+msgid "GREEN: instrument (naked eye, binoculars, telescope)"
+msgstr "সবুজ: যন্ত্র (খালি চোখ, দূরবীন, টেলিস্কোপ)"
+
+msgid "YELLOW: plan from sunset / from now"
+msgstr "হলুদ: সূর্যাস্ত থেকে পরিকল্পনা / এখন থেকে"
+
+msgid "OK on a deep-sky object: details and photos"
+msgstr "ঠিক আছে: আকাশের মানচিত্র এবং ফটো দিয়ে দিনটি খুলুন"
+
+msgid "The month at a glance: every day shows how much of the Moon is lit and up to two events. The green frame is the selected day, today's number is yellow."
+msgstr ""
+
+msgid "On the right: Sun and Moon times, the events of the selected day with their best visibility, active meteor showers."
+msgstr "ডানদিকে: সূর্য এবং চন্দ্রের সময়, নির্বাচিত দিনের ইভেন্টগুলি তাদের সেরা দৃশ্যমানতা, সক্রিয় উল্কাবৃষ্টি।"
+
+msgid "Arrows: move the selection (LEFT/RIGHT one day, UP/DOWN one week)"
+msgstr "তীর: নির্বাচনটি সরান (একদিন বাম/ডানে, এক সপ্তাহ উপরে/নীচে)"
+
+msgid "OK: open the day page with sky map and photos"
+msgstr "ঠিক আছে: আকাশের মানচিত্র এবং ফটো দিয়ে দিনটি খুলুন"
+
+msgid "YELLOW / BLUE: previous / next month"
+msgstr "হলুদ / নীল: আগের / পরের মাসে"
+
+msgid "GREEN: list of all events"
+msgstr "সবুজ: সমস্ত ইভেন্টের তালিকা"
+
+msgid "CH+ / CH-: scroll the day details"
+msgstr "CH+ / CH-: দিনের বিবরণ স্ক্রোল করুন"
+
+msgid "Everything about one day: the sky that evening, the Moon photo for that phase, all events with explanations and NASA photos related to the main event."
+msgstr "একদিন সম্পর্কে সবকিছু: সেই সন্ধ্যায় আকাশ, সেই পর্বের জন্য চাঁদের ছবি, ব্যাখ্যা সহ সমস্ত ইভেন্ট এবং মূল ইভেন্টের সাথে সম্পর্কিত নাসার ফটো।"
+
+msgid "GREEN: sky map at 21:00, midnight or 05:00"
+msgstr "সবুজ: আকাশের মানচিত্র 21:00, মধ্যরাত বা 05:00 এ"
+
+msgid "YELLOW / BLUE: previous / next photo"
+msgstr "হলুদ / নীল: আগের / পরের ছবি"
+
+msgid "LEFT/RIGHT: previous / next day"
+msgstr "বাম/ডান: আগের/পরের দিন"
+
+msgid "UP/DOWN or CH+/CH-: scroll the text"
+msgstr "UP/DOWN বা CH+/CH-: পাঠ্যটি স্ক্রোল করুন"
+
+msgid "All coming events in order: Moon phases, conjunctions, oppositions, meteor showers, eclipses, apogee/perigee, quadratures, equinoxes and solstices."
+msgstr "সমস্ত আসন্ন ঘটনাগুলি ক্রমানুসারে: চাঁদের পর্যায়, সংযোজন, বিরোধিতা, উল্কাবৃষ্টি, গ্রহন, অ্যাপোজি/পেরিজি, চতুর্ভুজ, বিষুব এবং অয়নকাল।"
+
+msgid "Conjunction: two objects close together in the sky. Opposition: a planet opposite the Sun, at its best. Occultation: the Moon passes in front of a star or a planet."
+msgstr ""
+
+msgid "The box at the bottom explains the selected event."
+msgstr "নীচের বাক্সটি নির্বাচিত ইভেন্ট ব্যাখ্যা করে।"
+
+msgid "UP/DOWN: choose an event  -  OK: open that day"
+msgstr "UP/DOWN: একটি ইভেন্ট বেছে নিন - ঠিক আছে: সেই দিন খুলুন"
+
+msgid "GREEN: filter by type (all, Moon, planets, meteors, eclipses and seasons)"
+msgstr "সবুজ: প্রকার অনুসারে ফিল্টার করুন (সমস্ত, চন্দ্র, গ্রহ, উল্কা, গ্রহন এবং ঋতু)"
+
+msgid "Where to look now and at the best time of the night, rise/transit/set, magnitude, distance, phase, constellation and a short description."
+msgstr "এখন কোথায় দেখতে হবে এবং রাতের সেরা সময়ে, উত্থান/ট্রানজিট/সেট, মাত্রা, দূরত্ব, পর্যায়, নক্ষত্রমণ্ডল এবং একটি সংক্ষিপ্ত বিবরণ।"
+
+msgid "Tip: a fist at arm's length covers about 10 degrees of sky."
+msgstr "টিপ: হাতের দৈর্ঘ্যে একটি মুষ্টি প্রায় 10° আকাশ জুড়ে।"
+
+msgid "UP/DOWN: scroll  -  OK/EXIT: back"
+msgstr "UP/DOWN: scroll - OK/exit: back"
+
+msgid "Map on the left with the Sun in the centre, list on the right with icon, details and an eye: green = visible tonight, red = not visible."
+msgstr "কেন্দ্রে সূর্য সহ বামদিকে মানচিত্র, আইকন, বিশদ বিবরণ এবং একটি চোখ সহ ডানদিকে তালিকা: সবুজ = আজ রাতে দৃশ্যমান, লাল = দৃশ্যমান নয়।"
+
+msgid "Green lines go from the Earth to the planets you can see; red dashed lines to those too close to the Sun. The blue sector is the night side of the Earth."
+msgstr "সবুজ রেখাগুলি পৃথিবী থেকে আপনি দেখতে পাচ্ছেন এমন গ্রহগুলিতে যায়; সূর্যের খুব কাছাকাছি যারা লাল ড্যাশ রেখা. নীল সেক্টর পৃথিবীর রাতের দিক।"
+
+msgid "The list also contains the Moon, the main asteroids, the dwarf planets (JPL data) and the Voyager and New Horizons probes."
+msgstr ""
+
+msgid "ZOOM (number keys 1-8 or CH+/CH-)"
+msgstr "জুম (সংখ্যা কী 1-8 বা CH+/CH-)"
 
 msgid "5 = the whole planetary system (start). 4, 3, 2, 1 = wider: Pluto, Kuiper belt, heliopause and Voyager probes, Oort cloud and Sedna."
 msgstr "5 = সমগ্র গ্রহ ব্যবস্থা (শুরু)। 4, 3, 2, 1 = চওড়া: প্লুটো, কুইপার বেল্ট, হেলিওপজ এবং ভয়েজার প্রোব, ওর্ট ক্লাউড এবং সেডনা।"
@@ -141,83 +334,572 @@ msgstr "5 = সমগ্র গ্রহ ব্যবস্থা (শুরু)
 msgid "6, 7, 8 = closer: up to Jupiter, inner planets, close-up. From zoom 6 the map follows the object chosen in the list."
 msgstr "6, 7, 8 = কাছাকাছি: বৃহস্পতি পর্যন্ত, অভ্যন্তরীণ গ্রহ, ক্লোজ-আপ। জুম 6 থেকে মানচিত্রটি তালিকায় নির্বাচিত বস্তুটিকে অনুসরণ করে।"
 
-msgid "90 deg %s of the Sun"
-msgstr "সূর্যের 90 ডিগ্রী %s"
+msgid "UP/DOWN: choose an object (the map centres on it from zoom 6)"
+msgstr "UP/DOWN: একটি অবজেক্ট বেছে নিন (মানচিত্রটি জুম 6 থেকে এর উপর কেন্দ্র করে)"
 
-msgid "< Month"
-msgstr "< মাস"
+msgid "LEFT/RIGHT: one day back / forward"
+msgstr "বাম/ডান: একদিন পিছনে/আগামী"
 
-msgid "< Photo"
-msgstr "< ছবি"
+msgid "OK: navigation mode - the arrows move the map; OK again to go back to the list"
+msgstr "ঠিক আছে: নেভিগেশন মোড - তীরগুলি মানচিত্রকে সরিয়ে দেয়; তালিকায় ফিরে যেতে আবার ঠিক আছে"
 
-msgid "A lunar eclipse is safe to watch with the naked eye."
-msgstr "একটি চন্দ্রগ্রহণ খালি চোখে দেখতে নিরাপদ।"
+msgid "INFO: Earth-Moon system, then the whole Earth"
+msgstr "তথ্য: পৃথিবী-চাঁদ সিস্টেম, তারপর পুরো পৃথিবী"
+
+msgid "GREEN: now  -  YELLOW: play/pause the animation  -  BLUE: animation speed"
+msgstr "সবুজ: এখন - হলুদ: অ্যানিমেশন চালান/পজ করুন - নীল: অ্যানিমেশন গতি"
+
+msgid "Passes of the ISS, the Chinese station Tiangong and the Hubble telescope over your position in the next 3 days."
+msgstr "পরবর্তী 3 দিনের মধ্যে আপনার অবস্থানের উপরে ISS, চীনা স্টেশন তিয়ানগং এবং হাবল টেলিস্কোপের পাস।"
 
 msgid "A pass is visible when the satellite is lit by the Sun while your sky is dark: usually in the first hours after sunset or before dawn."
 msgstr "একটি পাস দৃশ্যমান হয় যখন উপগ্রহটি সূর্য দ্বারা আলোকিত হয় যখন আপনার আকাশ অন্ধকার থাকে: সাধারণত সূর্যাস্তের পরে বা ভোরের আগে প্রথম ঘন্টায়।"
 
-msgid "A ready-made programme for tonight: what to look at and when, in order of time, chosen for your instrument and the quality of your sky."
-msgstr "আজকের রাতের জন্য একটি রেডিমেড প্রোগ্রাম: কী দেখতে হবে এবং কখন, সময়ের ক্রমে, আপনার যন্ত্র এবং আপনার আকাশের গুণমানের জন্য বেছে নেওয়া হয়েছে।"
+msgid "The text below tells you where it appears, how high it climbs, where it disappears and how bright it is."
+msgstr "নীচের পাঠ্যটি আপনাকে বলে যে এটি কোথায় উপস্থিত হয়, এটি কতটা উঁচুতে ওঠে, কোথায় অদৃশ্য হয়ে যায় এবং এটি কতটা উজ্জ্বল।"
 
-msgid "AUTHOR"
-msgstr "লেখক"
+msgid "A satellite looks like a bright star moving steadily, without blinking lights. It may fade suddenly when it enters the Earth's shadow."
+msgstr ""
 
-msgid "About AstroSky"
-msgstr "AstroSky সম্পর্কে"
-
-msgid "Above 20° from %s to %s"
-msgstr "%s থেকে %s পর্যন্ত 20° এর উপরে"
-
-msgid "Above the horizon: visible"
-msgstr "দিগন্তের উপরে: দৃশ্যমান"
-
-msgid "Active"
-msgstr "সক্রিয়"
-
-msgid "Active meteor showers: %s"
-msgstr "সক্রিয় উল্কাপাত: %s"
-
-msgid "Aldebaran"
-msgstr "অ্যালডেবারান"
-
-#, fuzzy
-msgid "Alert for geomagnetic storms (aurora)"
-msgstr "ভূ-চৌম্বকীয় ঝড়ের জন্য সতর্কতা (অরোরা)"
-
-#, fuzzy
-msgid "Alert for tonight's sky events"
-msgstr "আজকের রাতের আকাশ ইভেন্টের জন্য সতর্কতা"
-
-#, fuzzy
-msgid "Alert for visible ISS / satellite passes"
+msgid "GREEN: only visible passes / all passes"
 msgstr "দৃশ্যমান ISS/স্যাটেলাইট পাসের জন্য সতর্কতা"
+
+msgid "YELLOW: where the ISS is right now"
+msgstr "ইয়েলো: আইএসএস এখন কোথায়"
 
 msgid "Alerts before each visible pass can be enabled in the setup."
 msgstr "প্রতিটি দৃশ্যমান পাসের আগে সতর্কতা সেটআপে সক্রিয় করা যেতে পারে।"
 
+msgid "The 110 objects of the Messier catalogue that rise above 20 degrees in tonight's dark hours: galaxies, star clusters and nebulae, best ones first."
+msgstr "মেসিয়ার ক্যাটালগের 110টি বস্তু যা আজকের রাতের অন্ধকার সময়ে 20 ডিগ্রির উপরে উঠে: ছায়াপথ, তারার ক্লাস্টার এবং নীহারিকা, প্রথমটি সেরা।"
+
+msgid "For each object: best time, direction, height, magnitude and the instrument you need (naked eye, binoculars, small telescope)."
+msgstr "প্রতিটি বস্তুর জন্য: সেরা সময়, দিক, উচ্চতা, মাত্রা এবং আপনার প্রয়োজনীয় যন্ত্র (খালি চোখ, দূরবীন, ছোট টেলিস্কোপ)।"
+
+msgid "Objects shown in grey with 'sky too bright' are too faint for your instrument under your sky (see My instrument and sky quality)."
+msgstr ""
+
+msgid "Every day one of the best is chosen as the 'object of the night' and shown on the main screen."
+msgstr "প্রতিদিন সেরাদের একটিকে 'রাতের অবজেক্ট' হিসেবে বেছে নিয়ে মূল পর্দায় দেখানো হয়।"
+
+msgid "UP/DOWN: choose  -  OK: details and NASA photos"
+msgstr "UP/DOWN: চয়ন করুন - ঠিক আছে: বিশদ বিবরণ এবং NASA ফটো"
+
+msgid "GREEN: filter (all, naked eye and binoculars, galaxies, clusters, nebulae)"
+msgstr "সবুজ: ফিল্টার (সমস্ত, খালি চোখ এবং দূরবীন, ছায়াপথ, ক্লাস্টার, নীহারিকা)"
+
+msgid "Type, constellation, magnitude, size, where to look tonight and the instrument you need, with photos from the NASA library."
+msgstr "প্রকার, নক্ষত্রমণ্ডল, মাত্রা, আকার, আজ রাতে কোথায় দেখতে হবে এবং NASA লাইব্রেরি থেকে ফটো সহ আপনার প্রয়োজনীয় যন্ত্র।"
+
+msgid "YELLOW: next photo  -  UP/DOWN: scroll  -  OK/EXIT: back"
+msgstr "হলুদ: পরের ছবি - উপরে/নীচে: স্ক্রোল - ঠিক আছে/প্রস্থান: পিছনে"
+
+msgid "Comets brighter than magnitude 12, computed from the orbital elements of the Minor Planet Center (updated every day)."
+msgstr "ধূমকেতু 12 মাত্রার চেয়ে উজ্জ্বল, মাইনর প্ল্যানেট সেন্টারের অরবিটাল উপাদান থেকে গণনা করা হয় (প্রতিদিন আপডেট করা হয়)।"
+
+msgid "For each comet: magnitude, distance, best time and direction tonight, days to perihelion and the instrument you need."
+msgstr "প্রতিটি ধূমকেতুর জন্য: মাত্রা, দূরত্ব, সেরা সময় এবং দিকনির্দেশ আজ রাতে, পেরিহিলিয়নের দিন এবং আপনার প্রয়োজনীয় যন্ত্র।"
+
+msgid "Comet brightness is hard to predict: a comet can be brighter or fainter than expected."
+msgstr "ধূমকেতুর উজ্জ্বলতা ভবিষ্যদ্বাণী করা কঠিন: একটি ধূমকেতু প্রত্যাশার চেয়ে উজ্জ্বল বা ক্ষীণ হতে পারে।"
+
+msgid "UP/DOWN: choose  -  OK: NASA photos"
+msgstr "UP/DOWN: বেছে নিন - ঠিক আছে: NASA ফটো"
+
+msgid "The Moon with the main seas, craters and the Apollo landing sites, and the shadow of tonight's phase."
+msgstr "প্রধান সমুদ্র, গর্ত এবং অ্যাপোলো অবতরণ স্থান সহ চাঁদ, এবং আজকের রাতের পর্বের ছায়া।"
+
+msgid "Yellow names are near the terminator, where long shadows make craters and mountains stand out: the best targets tonight. Green = lit, grey = in the dark."
+msgstr "হলুদ নামগুলি টার্মিনেটরের কাছাকাছি, যেখানে দীর্ঘ ছায়াগুলি গর্ত এবং পর্বতগুলিকে আলাদা করে তোলে: আজকের রাতের সেরা লক্ষ্যগুলি৷ সবুজ = আলোকিত, ধূসর = অন্ধকারে।"
+
+msgid "LEFT/RIGHT or YELLOW/BLUE: one day back / forward  -  GREEN: today"
+msgstr "বাম/ডান বা হলুদ/নীল: একদিন পিছনে/আগামী - সবুজ: আজ"
+
+msgid "Solar and lunar eclipses of the next 5 years, with their type and whether you can see them from your position."
+msgstr "আগামী 5 বছরের সূর্য এবং চন্দ্রগ্রহণ, তাদের ধরন সহ এবং আপনি তাদের অবস্থান থেকে দেখতে পারবেন কিনা।"
+
+msgid "UP/DOWN: choose  -  OK: local times, magnitude and globe"
+msgstr "UP/DOWN: বেছে নিন - ঠিক আছে: স্থানীয় সময়, মাত্রা এবং গ্লোব"
+
+msgid "For a solar eclipse: start, maximum and end times for your position, how much of the Sun is covered and where to look. For a lunar eclipse: how high the Moon is."
+msgstr "একটি সূর্যগ্রহণের জন্য: আপনার অবস্থানের জন্য শুরু, সর্বাধিক এবং শেষের সময়, সূর্যের কতটা আচ্ছাদিত এবং কোথায় দেখতে হবে। চন্দ্রগ্রহণের জন্য: চাঁদ কতটা উঁচু।"
+
+msgid "The globe shows the Earth at the moment of the eclipse: solar eclipses are seen from the day side, lunar eclipses from the night side."
+msgstr "পৃথিবী গ্রহনের মুহুর্তে পৃথিবীকে দেখায়: দিনের দিক থেকে সূর্যগ্রহণ দেখা যায়, রাতের দিক থেকে চন্দ্রগ্রহণ দেখা যায়।"
+
+msgid "Never look at the Sun without certified eclipse glasses."
+msgstr "প্রত্যয়িত গ্রহন চশমা ছাড়া সূর্যের দিকে তাকাবেন না।"
+
+msgid "Geomagnetic activity (Kp index), solar wind, solar flux, solar flares of the last 7 days and asteroids passing near the Earth. Data from NOAA and NASA."
+msgstr "ভূ-চৌম্বকীয় কার্যকলাপ (Kp সূচক), সৌর বায়ু, সৌর প্রবাহ, গত 7 দিনের সৌর শিখা এবং পৃথিবীর কাছাকাছি চলে যাওয়া গ্রহাণুগুলি। NOAA এবং NASA থেকে ডেটা।"
+
+msgid "Kp 5 or more means a geomagnetic storm: with Kp 7+ the aurora can be seen even from Italy."
+msgstr "Kp 5 বা তার বেশি মানে একটি ভূ-চৌম্বকীয় ঝড়: Kp 7+ দিয়ে অরোরা এমনকি ইতালি থেকেও দেখা যায়।"
+
+msgid "Solar flares: classes C, M and X, each ten times stronger than the previous one."
+msgstr ""
+
+msgid "GREEN: next image (aurora oval, Sun, CMEs)  -  UP/DOWN: scroll"
+msgstr "সবুজ: পরবর্তী ছবি (অরোরা ডিম্বাকৃতি, সূর্য, CMEs) - UP/DOWN: স্ক্রোল"
+
+msgid "Pictures updated by the observatories every few minutes: the Sun in different wavelengths (SDO), coronal mass ejections (SOHO) and the aurora forecast."
+msgstr "প্রতি কয়েক মিনিট পর্যবেক্ষকদের দ্বারা আপডেট করা ছবি: বিভিন্ন তরঙ্গদৈর্ঘ্যে সূর্য (SDO), করোনাল ভর ইজেকশন (SOHO) এবং অরোরা পূর্বাভাস।"
+
+msgid "UP/DOWN: choose  -  GREEN: reload"
+msgstr "উপরে/নীচে: চয়ন করুন - সবুজ: পুনরায় লোড করুন"
+
+msgid "Astronomy news from many sources (NASA, ESA, INAF, ASI and others). 'All sources' shows the latest ones from every feed, newest first."
+msgstr "অনেক উৎস থেকে জ্যোতির্বিজ্ঞানের খবর (NASA, ESA, INAF, ASI এবং অন্যান্য)। 'সমস্ত উত্স' প্রতিটি ফিড থেকে সাম্প্রতিকতমগুলি দেখায়, প্রথমে নতুনটি।"
+
+msgid "UP/DOWN: choose  -  OK: read the article"
+msgstr "UP/DOWN: চয়ন করুন - ঠিক আছে: নিবন্ধটি পড়ুন"
+
+msgid "GREEN / YELLOW: previous / next source"
+msgstr "সবুজ / হলুদ: পূর্ববর্তী / পরবর্তী উত্স"
+
+msgid "BLUE: upcoming rocket launches"
+msgstr "আসন্ন লঞ্চ"
+
+msgid "Full text and picture of the article. If the feed only has a summary, AstroSky downloads the whole page."
+msgstr "নিবন্ধের সম্পূর্ণ পাঠ্য এবং ছবি। যদি ফিডে শুধুমাত্র একটি সারাংশ থাকে, AstroSky পুরো পৃষ্ঠাটি ডাউনলোড করে।"
+
+msgid "BLUE: translate into your language / back to the original"
+msgstr "নীল: আপনার ভাষায় অনুবাদ করুন / মূলে ফিরে যান"
+
+msgid "The next rocket launches in the world with a live countdown, rocket, launch pad, orbit and mission."
+msgstr "লাইভ কাউন্টডাউন, রকেট, লঞ্চ প্যাড, কক্ষপথ এবং মিশন সহ পরবর্তী রকেটটি পৃথিবীতে উৎক্ষেপণ করে।"
+
+msgid "OK: details and picture  -  YELLOW: today in space history"
+msgstr "ঠিক আছে: বিশদ বিবরণ এবং ছবি - হলুদ: মহাকাশ ইতিহাসে আজ"
+
+msgid "Space and astronomy events that happened on this day in past years (from Wikipedia)."
+msgstr "মহাকাশ এবং জ্যোতির্বিদ্যার ঘটনা যা গত বছরগুলিতে এই দিনে ঘটেছিল (উইকিপিডিয়া থেকে)।"
+
+msgid "The latest pictures from Hubble, Webb, ESO and NASA and the raw images of the Mars rovers Perseverance and Curiosity."
+msgstr "হাবল, ওয়েব, ইএসও এবং নাসা থেকে সর্বশেষ ছবি এবং মঙ্গল গ্রহের রোভারের অধ্যবসায় এবং কৌতূহলের কাঁচা চিত্র।"
+
+msgid "UP/DOWN: choose a picture  -  OK: description"
+msgstr "UP/DOWN: একটি ছবি বেছে নিন - ঠিক আছে: বর্ণনা"
+
+msgid "Enter your telescope (aperture, focal length, eyepieces) and binoculars: AstroSky calculates magnification, true field, exit pupil, faintest star and resolving power."
+msgstr "আপনার টেলিস্কোপ (অ্যাপারচার, ফোকাল লেন্থ, আইপিস) এবং দূরবীন লিখুন: অ্যাস্ট্রোস্কাই ম্যাগনিফিকেশন, ট্রু ফিল্ড, এক্সিট পিউপিল, ক্ষীণতম তারা এবং সমাধান করার ক্ষমতা গণনা করে।"
+
+msgid "Sky quality: Bortle 1 is a perfectly dark sky, 9 is a city centre. 'Automatic' reads it from the world light-pollution atlas for your position."
+msgstr "আকাশের গুণমান: বোর্টল 1 একটি পুরোপুরি অন্ধকার আকাশ, 9 হল একটি শহরের কেন্দ্র। 'স্বয়ংক্রিয়' আপনার অবস্থানের জন্য বিশ্বের আলো-দূষণ অ্যাটলাস থেকে এটি পড়ে।"
+
+msgid "The instrument and the sky quality decide which objects the plan of the evening and the deep-sky list suggest."
+msgstr "যন্ত্র এবং আকাশের গুণমান নির্ধারণ করে যে সন্ধ্যার পরিকল্পনা এবং গভীর-আকাশের তালিকাটি কোন বস্তুর পরামর্শ দেয়।"
+
+msgid "LEFT/RIGHT or numbers: change a value  -  GREEN: save  -  RED: cancel"
+msgstr "বাম/ডান বা সংখ্যা: একটি মান পরিবর্তন করুন - সবুজ: সংরক্ষণ করুন - লাল: বাতিল করুন৷"
+
+msgid "Your position is used for every calculation. For the best precision enter the coordinates of your observing place (for example from Google Maps: right click > copy coordinates)."
+msgstr "আপনার অবস্থান প্রতিটি গণনার জন্য ব্যবহৃত হয়. সর্বোত্তম নির্ভুলতার জন্য আপনার পর্যবেক্ষণ স্থানের স্থানাঙ্কগুলি প্রবেশ করান (উদাহরণস্বরূপ Google মানচিত্র থেকে: ডান ক্লিক > স্থানাঙ্কগুলি অনুলিপি করুন)।"
+
+msgid "OPTIONS"
+msgstr ""
+
+msgid "City name, latitude, longitude: your observing place (decimal degrees, north and east positive)."
+msgstr ""
+
+msgid "Minimum altitude for 'visible': below this height an object counts as not visible (trees, houses)."
+msgstr ""
+
+msgid "Events: days ahead: how far the events list looks into the future."
+msgstr ""
+
+msgid "Default news feed: the source opened first in the news."
+msgstr ""
+
+msgid "Use 7Timer seeing forecast: adds seeing and transparency to the night rating."
+msgstr ""
+
+msgid "Show constellation lines: the figures in the sky dome."
+msgstr ""
+
+msgid "Sky quality (Bortle): automatic from the atlas or chosen by you."
+msgstr ""
+
+msgid "Translate news automatically: articles are translated into the language of the receiver."
+msgstr ""
+
+msgid "Pop-up alerts: see the Alerts page of this guide."
+msgstr ""
+
+msgid "Show in extensions menu: AstroSky also in the blue-button menu (needs a GUI restart)."
+msgstr ""
+
+msgid "YELLOW: search a city  -  BLUE: detect the position from internet"
+msgstr "হলুদ: একটি শহর অনুসন্ধান করুন - নীল: ইন্টারনেট থেকে অবস্থান সনাক্ত করুন৷"
+
+msgid "GREEN: save  -  RED: cancel"
+msgstr "সবুজ: সংরক্ষণ করুন - লাল: বাতিল করুন"
+
+msgid "AstroSky can show a small pop-up while you watch TV. Enable or disable each type in Setup."
+msgstr ""
+
+msgid "Satellite passes: a few minutes before a visible pass of the ISS or of another satellite, with where to look."
+msgstr ""
+
+msgid "Geomagnetic storms: when the Kp index reaches 5 or more (possible aurora)."
+msgstr ""
+
+msgid "Evening summary: at the chosen hour, tonight's events (meteor showers, conjunctions, eclipses, oppositions)."
+msgstr ""
+
+msgid "The alerts start a few minutes after the receiver is switched on."
+msgstr ""
+
+msgid "If OpenWebif is installed, AstroSky is also available in the browser of your phone or computer: http://IP-of-the-receiver/astrosky"
+msgstr ""
+
+msgid "It shows tonight's planets, the object of the night and the best deep-sky objects, satellite passes, the events of the month and the eclipses."
+msgstr ""
+
+msgid "The page is registered when Enigma2 starts: after installing AstroSky restart the GUI once."
+msgstr ""
+
+msgid "Version, author, credits for the data and the calculations, and the QR codes to support the development."
+msgstr ""
+
+msgid "Errors and failed downloads, newest first. Send this file to the developer when something does not work."
+msgstr "ত্রুটি এবং ব্যর্থ ডাউনলোড, নতুন প্রথম। কিছু কাজ না হলে এই ফাইলটি বিকাশকারীকে পাঠান।"
+
+msgid "File: /home/root/logs/AstroSky.log (or /tmp/AstroSky/ when that folder does not exist). Lines starting with 'slow:' show operations that took more than 1.5 seconds."
+msgstr ""
+
+msgid "Zenith: the point straight above you. Nadir: the point below your feet."
+msgstr ""
+
+msgid "Azimuth: the direction along the horizon, from north (0) through east (90), south (180) and west (270)."
+msgstr ""
+
+msgid "Transit (culmination): the moment when an object is highest in the sky, due south from the northern hemisphere."
+msgstr ""
+
+msgid "Twilight: civil (Sun down to -6), nautical (-12), astronomical (-18). Real darkness starts after astronomical twilight."
+msgstr ""
+
+msgid "Elongation: the angle between a planet and the Sun. Mercury and Venus are best at greatest elongation."
+msgstr ""
+
+msgid "Opposition: an outer planet opposite the Sun, visible all night and at its brightest."
+msgstr ""
+
+msgid "Conjunction: two objects close together in the sky (only a perspective effect)."
+msgstr ""
+
+msgid "Perigee / apogee: the Moon at its closest / farthest from the Earth."
+msgstr ""
+
+msgid "Terminator: the line between day and night on the Moon; craters look best near it."
+msgstr ""
+
+msgid "AU (astronomical unit): the Earth-Sun distance, about 150 million km."
+msgstr ""
+
+msgid "Seeing: the steadiness of the air. Transparency: how clear the air is."
+msgstr ""
+
+msgid "Bortle scale: sky darkness from 1 (perfectly dark) to 9 (city centre)."
+msgstr ""
+
+msgid "Kp index: geomagnetic activity from 0 to 9; 5 or more is a storm."
+msgstr ""
+
+msgid "ZHR: the number of meteors per hour that a shower would show under perfect conditions."
+msgstr ""
+
+msgid "Times or directions look wrong: check your position in Setup and the time zone of the receiver."
+msgstr ""
+
+msgid "Weather, news or pictures do not appear: the internet connection or that website is not available; the rest of AstroSky keeps working. Look at the debug log."
+msgstr ""
+
+msgid "No satellite passes: the orbital data could not be downloaded; AstroSky uses the last copy and tries again later."
+msgstr ""
+
+msgid "The web page answers 'Not found': restart the GUI once after the installation, OpenWebif must be installed."
+msgstr ""
+
+msgid "The receiver feels slow for a few seconds: heavy calculations run in the background when a screen opens and are cached afterwards."
+msgstr ""
+
+msgid "Something else: send the debug log (MENU > Show debug log) to the developer."
+msgstr ""
+
+msgid "New Moon"
+msgstr "অমাবস্যা"
+
+msgid "Waxing Crescent"
+msgstr "ওয়াক্সিং ক্রিসেন্ট"
+
+msgid "First Quarter"
+msgstr "প্রথম কোয়ার্টার"
+
+msgid "Waxing Gibbous"
+msgstr ""
+
+msgid "Full Moon"
+msgstr "পূর্ণিমা"
+
+msgid "Waning Gibbous"
+msgstr "ওয়েনিং গিবস"
+
+msgid "Last Quarter"
+msgstr "শেষ কোয়ার্টার"
+
+msgid "Waning Crescent"
+msgstr "ক্ষয়প্রাপ্ত ক্রিসেন্ট"
+
+msgid "N"
+msgstr "এন"
+
+msgid "NE"
+msgstr "না"
+
+msgid "E"
+msgstr "ই"
+
+msgid "SE"
+msgstr "এসই"
+
+msgid "S"
+msgstr "এস"
+
+msgid "SW"
+msgstr ""
+
+msgid "W"
+msgstr "ডব্লিউ"
+
+msgid "NW"
+msgstr ""
+
 msgid "All"
 msgstr "সব"
 
-msgid "All coming events in order: Moon phases, conjunctions, oppositions, meteor showers, eclipses, apogee/perigee, quadratures, equinoxes and solstices."
-msgstr "সমস্ত আসন্ন ঘটনাগুলি ক্রমানুসারে: চাঁদের পর্যায়, সংযোজন, বিরোধিতা, উল্কাবৃষ্টি, গ্রহন, অ্যাপোজি/পেরিজি, চতুর্ভুজ, বিষুব এবং অয়নকাল।"
+msgid "Moon phases"
+msgstr "চাঁদের পর্যায়গুলি"
 
-msgid "All passes"
-msgstr "সব পাস"
+msgid "Planets"
+msgstr "গ্রহ"
 
-msgid "All sources"
-msgstr "সমস্ত সূত্র"
+msgid "Meteor showers"
+msgstr "উল্কাবৃষ্টি"
 
-msgid "Alpha Aurigids"
-msgstr "আলফা অরিগিডস"
+msgid "Eclipses & seasons"
+msgstr "গ্রহন এবং ঋতু"
+
+msgid "Quiet"
+msgstr "শান্ত"
+
+msgid "Active"
+msgstr "সক্রিয়"
+
+msgid "Minor storm (G1)"
+msgstr "ছোট ঝড় (G1)"
+
+msgid "Strong storm (G2): aurora possible in N. Italy"
+msgstr "শক্তিশালী ঝড় (G2): উত্তর ইতালিতে অরোরা সম্ভব"
+
+msgid "Severe storm (G3+): aurora possible in Italy"
+msgstr "তীব্র ঝড় (G3+): ইতালিতে অরোরা সম্ভব"
+
+msgid "%s peak"
+msgstr "%s শিখর"
+
+msgid "%s - %s conjunction"
+msgstr "%s - %s সংযোগ"
+
+msgid "%s at opposition"
+msgstr "প্রতিপক্ষে %s"
+
+msgid "%s greatest elongation"
+msgstr "%s সর্বশ্রেষ্ঠ প্রসারণ"
+
+msgid "%s (somewhere on Earth)"
+msgstr "%s (পৃথিবীর কোথাও)"
+
+msgid "Solar eclipse"
+msgstr "সূর্যগ্রহণ"
+
+msgid "Lunar eclipse"
+msgstr "চন্দ্রগ্রহণ"
+
+msgid "March equinox"
+msgstr "মার্চ বিষুব"
+
+msgid "June solstice"
+msgstr "জুন অয়ন"
+
+msgid "September equinox"
+msgstr "সেপ্টেম্বর বিষুব"
+
+msgid "December solstice"
+msgstr "ডিসেম্বর অয়নকাল"
+
+msgid "Moon latitude %.2f deg at syzygy"
+msgstr "সিজিজিতে চাঁদের অক্ষাংশ %.2f ডিগ্রি"
+
+msgid "Mag %.1f - best of the year"
+msgstr "ম্যাগ %.1f - বছরের সেরা"
+
+msgid "%.1f deg, %s sky"
+msgstr "%.1f ডিগ্রি, %s আকাশ"
+
+msgid "evening (E)"
+msgstr "সন্ধ্যা (ই)"
+
+msgid "morning (W)"
+msgstr "সকাল (W)"
+
+msgid "Separation %.1f deg"
+msgstr "বিচ্ছেদ %.1f ডিগ্রী"
+
+msgid "ZHR %d, Moon %d%%, conditions %s. Parent: %s. Active %02d/%02d - %02d/%02d"
+msgstr "ZHR %d, চাঁদ %d%%, শর্ত %s। অভিভাবক: %s সক্রিয় %02d/%02d - %02d/%02d"
+
+msgid "excellent"
+msgstr "চমৎকার"
+
+msgid "fair"
+msgstr "ন্যায্য"
+
+msgid "poor (moonlight)"
+msgstr "দরিদ্র (চাঁদের আলো)"
+
+msgid "Quadrantids"
+msgstr "চতুর্ভুজ"
+
+msgid "Lyrids"
+msgstr "লিরিডস"
+
+msgid "Eta Aquariids"
+msgstr "এবং Aquariids"
+
+msgid "Southern Delta Aquariids"
+msgstr "সাউদার্ন ডেল্টা অ্যাকুয়ারিডস"
+
+msgid "Perseids"
+msgstr "পারসিডস"
+
+msgid "Draconids"
+msgstr "ড্রাকনিডস"
+
+msgid "Orionids"
+msgstr "অরিওনিডস"
+
+msgid "Southern Taurids"
+msgstr "দক্ষিণ Taurids"
+
+msgid "Northern Taurids"
+msgstr "উত্তর টাউরিডস"
+
+msgid "Leonids"
+msgstr "লিওনিডস"
+
+msgid "Geminids"
+msgstr "জেমিনিডস"
+
+msgid "Ursids"
+msgstr "উরসিডস"
+
+msgid "Gamma Normids"
+msgstr "গামা নিয়ম"
+
+msgid "Eta Lyrids"
+msgstr "এবং Lyrids"
+
+msgid "June Bootids"
+msgstr "জুন বুটিডস"
 
 msgid "Alpha Capricornids"
 msgstr "আলফা Capricornids"
 
+msgid "Kappa Cygnids"
+msgstr "কাপ্পা সিগনিডস"
+
+msgid "Alpha Aurigids"
+msgstr "আলফা অরিগিডস"
+
+msgid "September Epsilon Perseids"
+msgstr "সেপ্টেম্বর এপসিলন পারসিডস"
+
+msgid "October Camelopardalids"
+msgstr "অক্টোবর ক্যামেলোপার্ডালিস"
+
 msgid "Alpha Monocerotids"
 msgstr "আলফা মনোসেরোটিডস"
 
-msgid "Also lit:"
-msgstr "এছাড়াও আলোকিত:"
+msgid "Puppid-Velids"
+msgstr "পপিড-ভেলিডস"
+
+msgid "Monocerotids"
+msgstr "মনোসেরোটিডস"
+
+msgid "Sigma Hydrids"
+msgstr "সিগমা হাইড্রিডস"
+
+msgid "Coma Berenicids"
+msgstr "কোমা বেরেনিসিডস"
+
+msgid "Moon at perigee"
+msgstr "পেরিজিতে চাঁদ"
+
+msgid "Moon at apogee"
+msgstr "apogee এ চাঁদ"
+
+msgid "%d km from Earth"
+msgstr "পৃথিবী থেকে %d কিমি"
+
+msgid "%s at quadrature"
+msgstr "চতুর্ভুজে %s"
+
+msgid "90 deg %s of the Sun"
+msgstr "সূর্যের 90 ডিগ্রী %s"
+
+msgid "east (evening)"
+msgstr "পূর্ব (সন্ধ্যা)"
+
+msgid "west (morning)"
+msgstr "পশ্চিম (সকালে)"
+
+msgid "Pleiades (M45)"
+msgstr ""
+
+msgid "Beehive Cluster (M44)"
+msgstr "মৌচাক ক্লাস্টার (M44)"
+
+msgid "Lagoon Nebula (M8)"
+msgstr "লেগুন নেবুলা (M8)"
+
+msgid "Sky dome"
+msgstr "আকাশ গম্বুজ"
+
+msgid "Horizon view"
+msgstr "দিগন্তের দৃশ্য"
+
+msgid "Earth globe"
+msgstr "পৃথিবীর গ্লোব"
+
+msgid "Whole system (log scale)"
+msgstr "পুরো সিস্টেম (লগ স্কেল)"
+
+msgid "Up to Jupiter"
+msgstr "বৃহস্পতি পর্যন্ত"
+
+msgid "Inner planets and asteroid belt"
+msgstr "অভ্যন্তরীণ গ্রহ এবং গ্রহাণু বেল্ট"
+
+msgid "Earth neighbourhood"
+msgstr "পৃথিবী পাড়া"
+
+msgid "Earth-Moon system"
+msgstr "পৃথিবী-চাঁদ সিস্টেম"
+
+msgid "The whole Earth"
+msgstr "সমগ্র পৃথিবী"
 
 msgid "Amas de l'Ecu de Sobieski"
 msgstr "সোবিস্কি শিল্ড ক্লাস্টার"
@@ -228,149 +910,17 @@ msgstr "এন্ড্রোমিডা"
 msgid "Andromeda Galaxy"
 msgstr "অ্যান্ড্রোমিডা গ্যালাক্সি"
 
-msgid "Antares"
-msgstr "আন্তারেস"
-
-msgid "Apollo 11"
-msgstr "অ্যাপোলো 11"
-
-msgid "Apollo 15"
-msgstr "অ্যাপোলো 15"
-
-msgid "Apollo 17"
-msgstr "অ্যাপোলো 17"
-
-msgid "Approximate position, travelling %.1f AU per year"
-msgstr "আনুমানিক অবস্থান, প্রতি বছর %.1f AU ভ্রমণ"
-
-msgid "Apr"
-msgstr "এপ্রিল"
-
-msgid "April"
-msgstr "এপ্রিল"
-
-#, fuzzy
 msgid "Aquarius"
 msgstr "এবং Aquariids"
-
-msgid "Aquila"
-msgstr "আকুইলা"
-
-msgid "Arrows: day  •  CH+/- scroll"
-msgstr "তীরচিহ্ন: দিন • CH+/- স্ক্রোল"
-
-msgid "Arrows: move the selection (LEFT/RIGHT one day, UP/DOWN one week)"
-msgstr "তীর: নির্বাচনটি সরান (একদিন বাম/ডানে, এক সপ্তাহ উপরে/নীচে)"
-
-msgid "Article"
-msgstr "প্রবন্ধ"
-
-msgid "Asterism"
-msgstr "নক্ষত্রবাদ"
-
-#, fuzzy
-msgid "AstroSky"
-msgstr "AstroSky মেনু"
-
-msgid "AstroSky - Live images"
-msgstr "AstroSky - লাইভ ইমেজ"
-
-msgid "AstroSky - News"
-msgstr "AstroSky - খবর"
-
-msgid "AstroSky - Setup"
-msgstr "AstroSky - সেটআপ"
-
-msgid "AstroSky - Sky events"
-msgstr "AstroSky - আকাশ ঘটনা"
-
-msgid "AstroSky - Space weather"
-msgstr "AstroSky - মহাকাশ আবহাওয়া"
-
-msgid "AstroSky - debug log"
-msgstr "AstroSky - ডিবাগ লগ"
-
-msgid "AstroSky menu"
-msgstr "AstroSky মেনু"
-
-msgid "Astronomical calendar"
-msgstr "জ্যোতির্বিজ্ঞানের ক্যালেন্ডার"
-
-msgid "Astronomical calendar - %s %d"
-msgstr "জ্যোতির্বিজ্ঞানের ক্যালেন্ডার - %s %d"
-
-msgid "Astronomy news from many sources (NASA, ESA, INAF, ASI and others). 'All sources' shows the latest ones from every feed, newest first."
-msgstr "অনেক উৎস থেকে জ্যোতির্বিজ্ঞানের খবর (NASA, ESA, INAF, ASI এবং অন্যান্য)। 'সমস্ত উত্স' প্রতিটি ফিড থেকে সাম্প্রতিকতমগুলি দেখায়, প্রথমে নতুনটি।"
-
-msgid "At best time %s"
-msgstr "সেরা সময়ে %s"
-
-msgid "At full Moon there are no shadows: the bright ray systems of Tycho and Copernicus stand out."
-msgstr "পূর্ণিমায় কোন ছায়া নেই: টাইকো এবং কোপার্নিকাসের উজ্জ্বল রশ্মি সিস্টেমগুলি আলাদা।"
-
-msgid "At maximum the Sun is %d° high, towards %s"
-msgstr "সর্বাধিক সূর্য %d° উচ্চ, %s এর দিকে"
-
-msgid "Aug"
-msgstr "অগাস্ট"
-
-msgid "August"
-msgstr "আগস্ট"
 
 msgid "Auriga"
 msgstr "সারথি"
 
-msgid "BEST TONIGHT (near the terminator, long shadows):"
-msgstr "সেরা আজকের রাত (টার্মিনেটরের কাছে, লম্বা ছায়া):"
-
-msgid "BINOCULARS %sx%s: field about %.1f°, faintest star about magnitude %.1f"
-msgstr "বাইনোকুলার %sx%s: ক্ষেত্র প্রায় %.1f°, ক্ষীণতম তারকা %.1f মাত্রার"
-
-msgid "BLUE: translate into your language / back to the original"
-msgstr "নীল: আপনার ভাষায় অনুবাদ করুন / মূলে ফিরে যান"
-
-#, fuzzy
-msgid "BLUE: upcoming rocket launches"
-msgstr "আসন্ন লঞ্চ"
-
 msgid "Barbell Nebula"
 msgstr "বারবেল নীহারিকা"
 
-#, fuzzy
 msgid "Beehive Cluster"
 msgstr "মৌচাক ক্লাস্টার (M44)"
-
-msgid "Beehive Cluster (M44)"
-msgstr "মৌচাক ক্লাস্টার (M44)"
-
-msgid "Begins %s  -  maximum %s  -  ends %s"
-msgstr "%s থেকে শুরু হয় - সর্বোচ্চ %s - শেষ হয় %s এ"
-
-msgid "Below horizon"
-msgstr "দিগন্তের নিচে"
-
-msgid "Below the horizon: hidden by the Earth"
-msgstr "দিগন্তের নীচে: পৃথিবীর দ্বারা লুকানো"
-
-#, fuzzy
-msgid "Best at %s: %s (%d°), %d° high"
-msgstr "%s এ সেরা: %s, %d° উচ্চ"
-
-msgid "Best at %s: %s, %d° high"
-msgstr "%s এ সেরা: %s, %d° উচ্চ"
-
-msgid "Best view"
-msgstr "সেরা দৃশ্য"
-
-msgid "Best view:   %s at %.0f° %s"
-msgstr "সেরা ভিউ: %s এ %.0f° %s"
-
-msgid "Best visibility: %s, %s %d° high"
-msgstr "সেরা দৃশ্যমানতা: %s, %s %d° উচ্চ"
-
-#, fuzzy
-msgid "Binoculars"
-msgstr "দূরবীন দিয়ে দৃশ্যমান"
 
 msgid "Black Eye Galaxy"
 msgstr "ব্ল্যাক আই গ্যালাক্সি"
@@ -378,40 +928,9 @@ msgstr "ব্ল্যাক আই গ্যালাক্সি"
 msgid "Bode's Galaxy"
 msgstr "বোডস গ্যালাক্সি"
 
-msgid "Bootes"
-msgstr "নৌকা"
-
-msgid "Bright comets"
-msgstr "উজ্জ্বল ধূমকেতু"
-
-msgid "Bright suburban sky"
-msgstr "উজ্জ্বল শহরতলির আকাশ"
-
 msgid "Butterfly Cluster"
 msgstr "প্রজাপতি ক্লাস্টার"
 
-msgid "Bz: %s nT  (negative = favours aurora)"
-msgstr "Bz: %s nT (নেতিবাচক = অরোরার পক্ষে)"
-
-msgid "CALCULATIONS (everything runs on the receiver)"
-msgstr "গণনা (সবকিছু রিসিভারে চলে)"
-
-msgid "CH+ / CH-: scroll the day details"
-msgstr "CH+ / CH-: দিনের বিবরণ স্ক্রোল করুন"
-
-msgid "Calculating passes (ISS, Tiangong, Hubble)..."
-msgstr "পাস গণনা করা হচ্ছে (ISS, Tiangong, Hubble)..."
-
-msgid "Calculating positions for %s..."
-msgstr "%s এর জন্য অবস্থান গণনা করা হচ্ছে..."
-
-msgid "Calculating..."
-msgstr "গণনা করা হচ্ছে..."
-
-msgid "Cancel"
-msgstr "বাতিল করুন"
-
-#, fuzzy
 msgid "Cancer"
 msgstr "বাতিল করুন"
 
@@ -421,15 +940,11 @@ msgstr "ভেনাটিক কুকুর"
 msgid "Canis Major"
 msgstr "ক্যানিস মেজর"
 
-#, fuzzy
 msgid "Capricornus"
 msgstr "আলফা Capricornids"
 
 msgid "Cassiopeia"
 msgstr "ক্যাসিওপিয়া"
-
-msgid "Catalogue: %s"
-msgstr "ক্যাটালগ: %s"
 
 msgid "Cetus"
 msgstr "সেটাস"
@@ -440,349 +955,29 @@ msgstr "চেকমার্ক নেবুলা"
 msgid "Cigar Galaxy"
 msgstr "সিগার গ্যালাক্সি"
 
-msgid "City"
-msgstr "শহর"
-
-msgid "City name"
-msgstr "শহরের নাম"
-
-#, fuzzy
-msgid "City sky"
-msgstr "শহর"
-
-msgid "Close-up"
-msgstr "ক্লোজ-আপ"
-
-msgid "Collects %.0f times more light than the eye"
-msgstr "চোখের চেয়ে %.0f গুণ বেশি আলো সংগ্রহ করে"
-
-#, fuzzy
 msgid "Coma Berenices"
-msgstr "কোমা বেরেনিসিডস"
-
-msgid "Coma Berenicids"
 msgstr "কোমা বেরেনিসিডস"
 
 msgid "Coma Pinwheel"
 msgstr "কোমা পিনহুইল"
 
-msgid "Comet brightness is hard to predict: a comet can be brighter or fainter than expected."
-msgstr "ধূমকেতুর উজ্জ্বলতা ভবিষ্যদ্বাণী করা কঠিন: একটি ধূমকেতু প্রত্যাশার চেয়ে উজ্জ্বল বা ক্ষীণ হতে পারে।"
-
-msgid "Comets brighter than magnitude 12, computed from the orbital elements of the Minor Planet Center (updated every day)."
-msgstr "ধূমকেতু 12 মাত্রার চেয়ে উজ্জ্বল, মাইনর প্ল্যানেট সেন্টারের অরবিটাল উপাদান থেকে গণনা করা হয় (প্রতিদিন আপডেট করা হয়)।"
-
-msgid "Complete guide"
-msgstr "সম্পূর্ণ গাইড"
-
-msgid "Constellation (approx.): %s"
-msgstr "নক্ষত্রপুঞ্জ (প্রায়): %s"
-
 msgid "Crab Nebula"
 msgstr "ক্র্যাব নেবুলা"
-
-msgid "Craters and mountains are most spectacular near the terminator, the line between day and night."
-msgstr "দিন এবং রাতের মধ্যবর্তী লাইন, টার্মিনেটরের কাছে ক্রেটার এবং পর্বতগুলি সবচেয়ে দর্শনীয়।"
 
 msgid "Cygnus"
 msgstr "সিগনাস"
 
-msgid "Dark sky from %s to %s"
-msgstr "%s থেকে %s পর্যন্ত অন্ধকার আকাশ"
-
-#, fuzzy
-msgid "Dark sky from %s to %s  (%dh %02dm)"
-msgstr "%s থেকে %s পর্যন্ত অন্ধকার আকাশ (প্রকৃত অন্ধকারের %dh %02dm)"
-
-msgid "Day page"
-msgstr "দিনের পাতা"
-
-msgid "Daylight %dh %02dm"
-msgstr "দিবালোক %dh %02dm"
-
-#, fuzzy
-msgid "Debug log"
-msgstr "ডিবাগ লগ দেখান"
-
-msgid "Dec"
-msgstr "ডিসেম্বর"
-
-msgid "December"
-msgstr "ডিসেম্বর"
-
-msgid "December solstice"
-msgstr "ডিসেম্বর অয়নকাল"
-
-msgid "Deep sky tonight (Messier)"
-msgstr "গভীর আকাশ আজ রাতে (মেসিয়ার)"
-
-msgid "Deep-sky object"
-msgstr "গভীর আকাশের বস্তু"
-
-msgid "Default news feed"
-msgstr "ডিফল্ট নিউজ ফিড"
-
-msgid "Detect position"
-msgstr "অবস্থান সনাক্ত করুন"
-
-msgid "Detecting position..."
-msgstr "অবস্থান শনাক্ত করা হচ্ছে..."
-
-msgid "Distance %s km"
-msgstr "দূরত্ব %s কিমি"
-
-msgid "Distance:    %s"
-msgstr "দূরত্ব: %s"
-
-msgid "Do you like AstroSky? Buy me a coffee"
-msgstr "আপনি AstroSky পছন্দ করেন? আমাকে একটা কফি কিনে দাও"
-
-msgid "Double star"
-msgstr "ডাবল স্টার"
-
-#, fuzzy
 msgid "Draco"
-msgstr "ড্রাকনিডস"
-
-msgid "Draconids"
 msgstr "ড্রাকনিডস"
 
 msgid "Dumbbell Nebula"
 msgstr "ডাম্বেল নেবুলা"
 
-msgid "During totality the Moon turns copper red."
-msgstr "সামগ্রিকতার সময় চাঁদ তামাটে লাল হয়ে যায়।"
-
-msgid "E"
-msgstr "ই"
-
-msgid "EXCELLENT"
-msgstr "চমৎকার"
-
-#, fuzzy
 msgid "Eagle Nebula"
 msgstr "লেগুন নেবুলা (M8)"
 
-msgid "Earth"
-msgstr "পৃথিবী"
-
-msgid "Earth - you are here"
-msgstr "পৃথিবী - তুমি এখানে"
-
-msgid "Earth globe"
-msgstr "পৃথিবীর গ্লোব"
-
-msgid "Earth globe: the Earth centred on your position with live day and night."
-msgstr "আর্থ গ্লোব: পৃথিবী লাইভ দিন এবং রাতের সাথে আপনার অবস্থানকে কেন্দ্র করে।"
-
-msgid "Earth neighbourhood"
-msgstr "পৃথিবী পাড়া"
-
-msgid "Earth-Moon system"
-msgstr "পৃথিবী-চাঁদ সিস্টেম"
-
-#, fuzzy
-msgid "Eclipse details"
-msgstr "গ্রহন এবং ঋতু"
-
-#, fuzzy
-msgid "Eclipses"
-msgstr "গ্রহন এবং ঋতু"
-
-msgid "Eclipses & seasons"
-msgstr "গ্রহন এবং ঋতু"
-
-msgid "Elnath"
-msgstr "এলনাথ"
-
-msgid "Elongation:  %.1f° %s"
-msgstr "প্রসারণ: %.1f° %s"
-
-msgid "Emission nebula"
-msgstr "নির্গমন নীহারিকা"
-
-msgid "Enter your telescope (aperture, focal length, eyepieces) and binoculars: AstroSky calculates magnification, true field, exit pupil, faintest star and resolving power."
-msgstr "আপনার টেলিস্কোপ (অ্যাপারচার, ফোকাল লেন্থ, আইপিস) এবং দূরবীন লিখুন: অ্যাস্ট্রোস্কাই ম্যাগনিফিকেশন, ট্রু ফিল্ড, এক্সিট পিউপিল, ক্ষীণতম তারা এবং সমাধান করার ক্ষমতা গণনা করে।"
-
-msgid "Error: %s"
-msgstr "ত্রুটি: %s"
-
-msgid "Errors and failed downloads, newest first. Send this file to the developer when something does not work."
-msgstr "ত্রুটি এবং ব্যর্থ ডাউনলোড, নতুন প্রথম। কিছু কাজ না হলে এই ফাইলটি বিকাশকারীকে পাঠান।"
-
-msgid "Eta Aquariids"
-msgstr "এবং Aquariids"
-
-msgid "Eta Lyrids"
-msgstr "এবং Lyrids"
-
-msgid "Events list"
-msgstr "ইভেন্ট তালিকা"
-
-msgid "Events: days ahead"
-msgstr "ঘটনা: সামনের দিন"
-
-msgid "Every day one of the best is chosen as the 'object of the night' and shown on the main screen."
-msgstr "প্রতিদিন সেরাদের একটিকে 'রাতের অবজেক্ট' হিসেবে বেছে নিয়ে মূল পর্দায় দেখানো হয়।"
-
-msgid "Everything about one day: the sky that evening, the Moon photo for that phase, all events with explanations and NASA photos related to the main event."
-msgstr "একদিন সম্পর্কে সবকিছু: সেই সন্ধ্যায় আকাশ, সেই পর্বের জন্য চাঁদের ছবি, ব্যাখ্যা সহ সমস্ত ইভেন্ট এবং মূল ইভেন্টের সাথে সম্পর্কিত নাসার ফটো।"
-
-msgid "Excellent dark site"
-msgstr "চমৎকার অন্ধকার সাইট"
-
-msgid "Exit"
-msgstr "প্রস্থান করুন"
-
-msgid "Eyepiece %g mm: %.0fx, field %.2f° (%.0f'), exit pupil %.1f mm%s"
-msgstr "আইপিস %g মিমি: %.0fx, ক্ষেত্র %.2f° (%.0f'), প্রস্থান ছাত্র %.1f মিমি%s"
-
-msgid "Eyepiece apparent field (°)"
-msgstr "আইপিস আপাত ক্ষেত্র (°)"
-
-msgid "Eyepieces (mm)"
-msgstr "আইপিস (মিমি)"
-
-msgid "Eyepieces: focal lengths in mm separated by commas, e.g. 25, 10, 6"
-msgstr "আইপিস: কমা দ্বারা পৃথক মিমি ফোকাল দৈর্ঘ্য, যেমন 25, 10, 6"
-
-msgid "FAIR"
-msgstr ""
-
-msgid "Faint object: it needs a dark sky far from city lights and without the Moon."
-msgstr "ক্ষীণ বস্তু: এটি শহরের আলো থেকে দূরে এবং চাঁদ ছাড়া একটি অন্ধকার আকাশ প্রয়োজন।"
-
-msgid "Faintest star: about magnitude %.1f"
-msgstr "ক্ষীণতম তারা: প্রায় %.1f মাত্রা"
-
-msgid "Feb"
-msgstr "ফেব্রুয়ারী"
-
-msgid "February"
-msgstr "ফেব্রুয়ারি"
-
-msgid "Feed not available: %s"
-msgstr "ফিড উপলব্ধ নেই: %s"
-
-msgid "Filter: %s"
-msgstr "ফিল্টার: %s"
-
-msgid "First Quarter"
-msgstr "প্রথম কোয়ার্টার"
-
-msgid "First start: detecting your position..."
-msgstr "প্রথম শুরু: আপনার অবস্থান সনাক্ত করা..."
-
-msgid "For a solar eclipse: start, maximum and end times for your position, how much of the Sun is covered and where to look. For a lunar eclipse: how high the Moon is."
-msgstr "একটি সূর্যগ্রহণের জন্য: আপনার অবস্থানের জন্য শুরু, সর্বাধিক এবং শেষের সময়, সূর্যের কতটা আচ্ছাদিত এবং কোথায় দেখতে হবে। চন্দ্রগ্রহণের জন্য: চাঁদ কতটা উঁচু।"
-
-msgid "For each comet: magnitude, distance, best time and direction tonight, days to perihelion and the instrument you need."
-msgstr "প্রতিটি ধূমকেতুর জন্য: মাত্রা, দূরত্ব, সেরা সময় এবং দিকনির্দেশ আজ রাতে, পেরিহিলিয়নের দিন এবং আপনার প্রয়োজনীয় যন্ত্র।"
-
-msgid "For each object: best time, direction, height, magnitude and the instrument you need (naked eye, binoculars, small telescope)."
-msgstr "প্রতিটি বস্তুর জন্য: সেরা সময়, দিক, উচ্চতা, মাত্রা এবং আপনার প্রয়োজনীয় যন্ত্র (খালি চোখ, দূরবীন, ছোট টেলিস্কোপ)।"
-
-msgid "Forecast max next 24h: Kp %.0f  -  %s"
-msgstr "পরবর্তী 24 ঘণ্টার সর্বোচ্চ পূর্বাভাস: Kp %.0f - %s"
-
-msgid "Fri"
-msgstr "শুক্র"
-
-#, fuzzy
-msgid "From %s to %s, Moon %d° high%s"
-msgstr "%s এ সেরা: %s, %d° উচ্চ"
-
-msgid "From now"
-msgstr "এখন থেকে"
-
-msgid "From sunset"
-msgstr "সূর্যাস্ত থেকে"
-
-msgid "Full Moon"
-msgstr "পূর্ণিমা"
-
-msgid "Full text and picture of the article. If the feed only has a summary, AstroSky downloads the whole page."
-msgstr "নিবন্ধের সম্পূর্ণ পাঠ্য এবং ছবি। যদি ফিডে শুধুমাত্র একটি সারাংশ থাকে, AstroSky পুরো পৃষ্ঠাটি ডাউনলোড করে।"
-
-msgid "GEOMAGNETIC ACTIVITY"
-msgstr "জিওম্যাগনেটিক ক্রিয়াকলাপ"
-
-msgid "GOOD"
-msgstr "ভাল"
-
-msgid "GREEN / YELLOW: previous / next source"
-msgstr "সবুজ / হলুদ: পূর্ববর্তী / পরবর্তী উত্স"
-
-msgid "GREEN: filter (all, naked eye and binoculars, galaxies, clusters, nebulae)"
-msgstr "সবুজ: ফিল্টার (সমস্ত, খালি চোখ এবং দূরবীন, ছায়াপথ, ক্লাস্টার, নীহারিকা)"
-
-msgid "GREEN: filter by type (all, Moon, planets, meteors, eclipses and seasons)"
-msgstr "সবুজ: প্রকার অনুসারে ফিল্টার করুন (সমস্ত, চন্দ্র, গ্রহ, উল্কা, গ্রহন এবং ঋতু)"
-
-msgid "GREEN: instrument (naked eye, binoculars, telescope)"
-msgstr "সবুজ: যন্ত্র (খালি চোখ, দূরবীন, টেলিস্কোপ)"
-
-msgid "GREEN: list of all events"
-msgstr "সবুজ: সমস্ত ইভেন্টের তালিকা"
-
-msgid "GREEN: next image (aurora oval, Sun, CMEs)  -  UP/DOWN: scroll"
-msgstr "সবুজ: পরবর্তী ছবি (অরোরা ডিম্বাকৃতি, সূর্য, CMEs) - UP/DOWN: স্ক্রোল"
-
-msgid "GREEN: now  -  YELLOW: play/pause the animation  -  BLUE: animation speed"
-msgstr "সবুজ: এখন - হলুদ: অ্যানিমেশন চালান/পজ করুন - নীল: অ্যানিমেশন গতি"
-
-#, fuzzy
-msgid "GREEN: only visible passes / all passes"
-msgstr "দৃশ্যমান ISS/স্যাটেলাইট পাসের জন্য সতর্কতা"
-
-msgid "GREEN: save  -  RED: cancel"
-msgstr "সবুজ: সংরক্ষণ করুন - লাল: বাতিল করুন"
-
-msgid "GREEN: sky map at 21:00, midnight or 05:00"
-msgstr "সবুজ: আকাশের মানচিত্র 21:00, মধ্যরাত বা 05:00 এ"
-
-msgid "GREEN: space weather  -  YELLOW: news  -  BLUE: live images  -  RED/EXIT: close"
-msgstr "সবুজ: মহাকাশ আবহাওয়া - হলুদ: সংবাদ - নীল: লাইভ ছবি - লাল/প্রস্থান: বন্ধ"
-
-msgid "Galaxies"
-msgstr "ছায়াপথ"
-
-msgid "Galaxy"
-msgstr "গ্যালাক্সি"
-
-msgid "Gamma Normids"
-msgstr "গামা নিয়ম"
-
 msgid "Gemini"
 msgstr "মিথুন"
-
-msgid "Geminids"
-msgstr "জেমিনিডস"
-
-msgid "Geomagnetic activity (Kp index), solar wind, solar flux, solar flares of the last 7 days and asteroids passing near the Earth. Data from NOAA and NASA."
-msgstr "ভূ-চৌম্বকীয় কার্যকলাপ (Kp সূচক), সৌর বায়ু, সৌর প্রবাহ, গত 7 দিনের সৌর শিখা এবং পৃথিবীর কাছাকাছি চলে যাওয়া গ্রহাণুগুলি। NOAA এবং NASA থেকে ডেটা।"
-
-msgid "Geomagnetic storm: Kp %.1f. %s"
-msgstr "ভূ-চৌম্বকীয় ঝড়: Kp %.1f. %s"
-
-msgid "Globe: the Earth at maximum eclipse. A lunar eclipse can be seen from the whole night side."
-msgstr "গ্লোব: সর্বোচ্চ গ্রহণের সময় পৃথিবী। সারা রাত থেকে চন্দ্রগ্রহণ দেখা যাবে।"
-
-msgid "Globe: the Earth at maximum eclipse. A solar eclipse can only be seen from the day side."
-msgstr "গ্লোব: সর্বোচ্চ গ্রহণের সময় পৃথিবী। একটি সূর্যগ্রহণ শুধুমাত্র দিনের দিক থেকে দেখা যায়।"
-
-#, fuzzy
-msgid "Globular cluster"
-msgstr "সূর্যগ্রহণ"
-
-msgid "Green lines go from the Earth to the planets you can see; red dashed lines to those too close to the Sun. The blue sector is the night side of the Earth."
-msgstr "সবুজ রেখাগুলি পৃথিবী থেকে আপনি দেখতে পাচ্ছেন এমন গ্রহগুলিতে যায়; সূর্যের খুব কাছাকাছি যারা লাল ড্যাশ রেখা. নীল সেক্টর পৃথিবীর রাতের দিক।"
-
-msgid "Heliopause and Voyager probes"
-msgstr "হেলিওপজ এবং ভয়েজার প্রোব"
-
-msgid "Help"
-msgstr "সাহায্য"
 
 msgid "Hercules"
 msgstr "হারকিউলিস"
@@ -790,612 +985,44 @@ msgstr "হারকিউলিস"
 msgid "Hercules Globular Cluster"
 msgstr "হারকিউলিস গ্লোবুলার ক্লাস্টার"
 
-msgid "Here it is now %s"
-msgstr "এখানে এখন %s"
-
-msgid "Horizon view"
-msgstr "দিগন্তের দৃশ্য"
-
-msgid "Horizon view: what is above the horizon (visible) and what is below it (hidden by the Earth). East on the left, west on the right."
-msgstr "দিগন্তের দৃশ্য: দিগন্তের উপরে কী আছে (দৃশ্যমান) এবং এর নীচে কী রয়েছে (পৃথিবী দ্বারা লুকানো)। বামে পূর্ব, ডানে পশ্চিম।"
-
 msgid "Hydra"
 msgstr "হাইড্রা"
 
-msgid "IMAGES"
-msgstr "ছবি"
-
-msgid "INFO: Earth-Moon system, then the whole Earth"
-msgstr "তথ্য: পৃথিবী-চাঁদ সিস্টেম, তারপর পুরো পৃথিবী"
-
-msgid "INFO: about, credits and support (QR codes)"
-msgstr "তথ্য: সম্পর্কে, ক্রেডিট এবং সমর্থন (QR কোড)"
-
-msgid "ISS now"
-msgstr "এখন আইএসএস"
-
-msgid "Illuminated: %d%%"
-msgstr "আলোকিত: %d%%"
-
-msgid "In %d minutes: %s"
-msgstr "%d মিনিটের মধ্যে: %s"
-
-msgid "Inner Oort cloud and Sedna"
-msgstr "ইনার ওর্ট ক্লাউড এবং সেডনা"
-
-msgid "Inner planets"
-msgstr "অভ্যন্তরীণ গ্রহ"
-
-msgid "Inner planets and asteroid belt"
-msgstr "অভ্যন্তরীণ গ্রহ এবং গ্রহাণু বেল্ট"
-
-msgid "Inner-city sky"
-msgstr "শহরের ভিতরের আকাশ"
-
-msgid "Instrument used for the suggestions"
-msgstr "পরামর্শের জন্য ব্যবহৃত যন্ত্র"
-
-msgid "Instrument: %s"
-msgstr "যন্ত্র: %s"
-
-msgid "Invalid coordinates"
-msgstr "অবৈধ স্থানাঙ্ক"
-
-msgid "Jan"
-msgstr "জান"
-
-msgid "January"
-msgstr "জানুয়ারি"
-
-msgid "Jul"
-msgstr "জুল"
-
-msgid "July"
-msgstr "জুলাই"
-
-msgid "Jun"
-msgstr "জুন"
-
-msgid "June"
-msgstr "জুন"
-
-msgid "June Bootids"
-msgstr "জুন বুটিডস"
-
-msgid "June solstice"
-msgstr "জুন অয়ন"
-
-msgid "Jupiter"
-msgstr "বৃহস্পতি"
-
-msgid "KEYS"
-msgstr "কী"
-
-msgid "Kappa Cygnids"
-msgstr "কাপ্পা সিগনিডস"
-
-msgid "Kp %.1f - %s"
-msgstr ""
-
-msgid "Kp 5 or more means a geomagnetic storm: with Kp 7+ the aurora can be seen even from Italy."
-msgstr "Kp 5 বা তার বেশি মানে একটি ভূ-চৌম্বকীয় ঝড়: Kp 7+ দিয়ে অরোরা এমনকি ইতালি থেকেও দেখা যায়।"
-
-msgid "Kp index now: %.1f  -  %s"
-msgstr "Kp সূচক এখন: %.1f - %s"
-
-msgid "Kp: loading..."
-msgstr "Kp: লোড হচ্ছে..."
-
-msgid "Kuiper belt and dwarf planets"
-msgstr "কুইপার বেল্ট এবং বামন গ্রহ"
-
-msgid "LD = lunar distance (384,400 km)"
-msgstr "LD = চন্দ্র দূরত্ব (384,400 কিমি)"
-
-msgid "LEFT/RIGHT or YELLOW/BLUE: one day back / forward  -  GREEN: today"
-msgstr "বাম/ডান বা হলুদ/নীল: একদিন পিছনে/আগামী - সবুজ: আজ"
-
-msgid "LEFT/RIGHT or numbers: change a value  -  GREEN: save  -  RED: cancel"
-msgstr "বাম/ডান বা সংখ্যা: একটি মান পরিবর্তন করুন - সবুজ: সংরক্ষণ করুন - লাল: বাতিল করুন৷"
-
-msgid "LEFT/RIGHT: change the left view"
-msgstr "বাম/ডান: বাম দৃশ্য পরিবর্তন করুন"
-
-msgid "LEFT/RIGHT: one day back / forward"
-msgstr "বাম/ডান: একদিন পিছনে/আগামী"
-
-msgid "LEFT/RIGHT: previous / next day"
-msgstr "বাম/ডান: আগের/পরের দিন"
-
-#, fuzzy
 msgid "Lagoon Nebula"
 msgstr "লেগুন নেবুলা (M8)"
-
-msgid "Lagoon Nebula (M8)"
-msgstr "লেগুন নেবুলা (M8)"
-
-#, fuzzy
-msgid "Last 24h:"
-msgstr "গত ২৪ ঘণ্টা:"
-
-msgid "Last Quarter"
-msgstr "শেষ কোয়ার্টার"
-
-msgid "Latitude (N +, S -)"
-msgstr "অক্ষাংশ (N +, S -)"
-
-msgid "Launches"
-msgstr "লঞ্চ করে"
-
-msgid "Left: the sky above you, live. Three views, change them with LEFT/RIGHT:"
-msgstr "বাম: তোমার উপরে আকাশ, বাঁচো। তিনটি ভিউ, সেগুলিকে বাম/ডান দিয়ে পরিবর্তন করুন:"
 
 msgid "Leo"
 msgstr "লিও"
 
-msgid "Leonids"
-msgstr "লিওনিডস"
-
 msgid "Lepus"
 msgstr "খরগোশ"
-
-msgid "Live images"
-msgstr "লাইভ ইমেজ"
-
-msgid "Loading %s..."
-msgstr "%s লোড হচ্ছে..."
-
-msgid "Loading all feeds..."
-msgstr "সমস্ত ফিড লোড হচ্ছে..."
-
-msgid "Loading comet orbits from the Minor Planet Center..."
-msgstr "মাইনর প্ল্যানেট সেন্টার থেকে ধূমকেতুর কক্ষপথ লোড করা হচ্ছে..."
-
-msgid "Loading data from NOAA SWPC and NASA..."
-msgstr "NOAA SWPC এবং NASA থেকে ডেটা লোড হচ্ছে..."
-
-msgid "Loading photos..."
-msgstr "ফটো লোড হচ্ছে..."
-
-msgid "Loading sky conditions..."
-msgstr "আকাশের অবস্থা লোড হচ্ছে..."
-
-msgid "Loading..."
-msgstr "লোড হচ্ছে..."
-
-msgid "Location set: %s (%.4f, %.4f)"
-msgstr "অবস্থান সেট: %s (%.4f, %.4f)"
-
-msgid "Longitude (E +, W -)"
-msgstr "দ্রাঘিমাংশ (E +, W -)"
-
-msgid "Lunar eclipse"
-msgstr "চন্দ্রগ্রহণ"
 
 msgid "Lyra"
 msgstr "লিরা"
 
-msgid "Lyrids"
-msgstr "লিরিডস"
-
-msgid "MENU: calendar, solar system, satellites, deep sky, eclipses and all the other screens, setup"
-msgstr "মেনু: ক্যালেন্ডার, সৌরজগত, উপগ্রহ, গভীর আকাশ, গ্রহন এবং অন্যান্য সমস্ত পর্দা, সেটআপ"
-
-msgid "MOON"
-msgstr "চাঁদ"
-
-msgid "Mag"
-msgstr "ম্যাগ"
-
-msgid "Mag %.1f - best of the year"
-msgstr "ম্যাগ %.1f - বছরের সেরা"
-
-msgid "Magnitude %.1f  -  apparent size %.0f' (the full Moon is 31')"
-msgstr "মাত্রা %.1f - আপাত আকার %.0f' (পূর্ণিমা 31')"
-
-msgid "Magnitude %.1f (comet brightness forecasts are uncertain)  -  instrument: %s"
-msgstr "মাত্রা %.1f (ধূমকেতুর উজ্জ্বলতার পূর্বাভাস অনিশ্চিত) - যন্ত্র: %s"
-
-msgid "Magnitude %.2f: %d%% of the Sun's disc covered"
-msgstr "মাত্রা %.2f: সূর্যের ডিস্কের %d%% আবৃত"
-
-msgid "Magnitude:   %.1f"
-msgstr "মাত্রা: %.1f"
-
 msgid "Mairan's Nebula"
 msgstr "ময়রানের নীহারিকা"
 
-msgid "Map on the left with the Sun in the centre, list on the right with icon, details and an eye: green = visible tonight, red = not visible."
-msgstr "কেন্দ্রে সূর্য সহ বামদিকে মানচিত্র, আইকন, বিশদ বিবরণ এবং একটি চোখ সহ ডানদিকে তালিকা: সবুজ = আজ রাতে দৃশ্যমান, লাল = দৃশ্যমান নয়।"
-
-msgid "Mar"
-msgstr "মার"
-
-msgid "March"
-msgstr "মার্চ"
-
-msgid "March equinox"
-msgstr "মার্চ বিষুব"
-
-msgid "Mare Crisium"
-msgstr "মহা সংকট"
-
-msgid "Mare Fecunditatis"
-msgstr "উর্বরতার সাগর"
-
-msgid "Mare Frigoris"
-msgstr "শীতল সাগর"
-
-msgid "Mare Humorum"
-msgstr "হাস্যরসের সাগর"
-
-msgid "Mare Imbrium"
-msgstr "বৃষ্টির সাগর"
-
-msgid "Mare Nectaris"
-msgstr "অমৃত সাগর"
-
-msgid "Mare Nubium"
-msgstr "মেঘের সাগর"
-
-msgid "Mare Serenitatis"
-msgstr "প্রশান্তির সাগর"
-
-msgid "Mare Tranquillitatis"
-msgstr "প্রশান্তি সাগর"
-
-msgid "Mare Vaporum"
-msgstr "গ্রেট ভ্যাপোরাম"
-
-msgid "Mars"
-msgstr "মঙ্গল"
-
-msgid "May"
-msgstr "মে"
-
-msgid "May."
-msgstr "মে."
-
-msgid "Mercury"
-msgstr "বুধ"
-
-msgid "Messier catalogue: OpenNGC by Mattia Verga (CC-BY-SA 4.0)"
-msgstr "মেসিয়ার ক্যাটালগ: Mattia Verga দ্বারা OpenNGC (CC-BY-SA 4.0)"
-
-msgid "Meteor showers"
-msgstr "উল্কাবৃষ্টি"
-
-msgid "Middle: dark-sky hours and the night rating (clouds, humidity, seeing)."
-msgstr "মধ্য: অন্ধকার-আকাশের ঘন্টা এবং রাতের রেটিং (মেঘ, আর্দ্রতা, দেখা)।"
-
-msgid "Minimum altitude for 'visible'"
-msgstr "'দৃশ্যমান' এর জন্য সর্বনিম্ন উচ্চতা"
-
-msgid "Minor storm (G1)"
-msgstr "ছোট ঝড় (G1)"
-
-#, fuzzy
-msgid "Minutes before the pass"
-msgstr "পাসের কয়েক মিনিট আগে"
-
-msgid "Mon"
-msgstr "সোম"
-
-#, fuzzy
 msgid "Monoceros"
 msgstr "মনোসেরোটিডস"
-
-msgid "Monocerotids"
-msgstr "মনোসেরোটিডস"
-
-msgid "Month >"
-msgstr "মাস >"
-
-msgid "Moon"
-msgstr "চাঁদ"
-
-msgid ""
-"Moon\n"
-"%s km"
-msgstr ""
-"চাঁদ\n"
-"%s কিমি"
-
-msgid "Moon at apogee"
-msgstr "apogee এ চাঁদ"
-
-msgid "Moon at perigee"
-msgstr "পেরিজিতে চাঁদ"
-
-msgid "Moon at the zenith over %.1f°, %.1f°"
-msgstr "%.1f°, %.1f° এর উপরে শীর্ষে চাঁদ"
-
-msgid "Moon latitude %.2f deg at syzygy"
-msgstr "সিজিজিতে চাঁদের অক্ষাংশ %.2f ডিগ্রি"
-
-#, fuzzy
-msgid "Moon map"
-msgstr "চাঁদ"
-
-msgid "Moon occults %s"
-msgstr "চাঁদ %s জাদুবিদ্যা"
-
-msgid "Moon phases"
-msgstr "চাঁদের পর্যায়গুলি"
-
-msgid "Moon phases: NASA Scientific Visualization Studio"
-msgstr "চাঁদের পর্যায়: নাসা সায়েন্টিফিক ভিজ্যুয়ালাইজেশন স্টুডিও"
-
-msgid "Moon: %s, %d%% lit"
-msgstr "চাঁদ: %s, %d%% লি"
-
-#, fuzzy
-msgid "Moon: %s, %d%% lit, %.1f days"
-msgstr "%d%% lit, %.1f দিন"
-
-msgid "Moon: rises %s  -  sets %s"
-msgstr "চাঁদ: উঠছে %s - অস্ত %s"
-
-msgid "My instrument"
-msgstr "আমার যন্ত্র"
-
-msgid "My instrument and sky quality"
-msgstr "আমার যন্ত্র এবং আকাশ গুণ"
-
-msgid "N"
-msgstr "এন"
-
-msgid "NAVIGATION: arrows move the map  •  OK back to list"
-msgstr "নেভিগেশন: তীর মানচিত্র সরান • ঠিক আছে তালিকায় ফিরে যান"
-
-msgid "NE"
-msgstr "না"
-
-msgid "NEAR-EARTH ASTEROIDS (next 3 days)"
-msgstr "পৃথিবীর কাছাকাছি গ্রহাণু (পরবর্তী 3 দিন)"
-
-msgid "NEVER look at the Sun without certified eclipse glasses or a solar filter!"
-msgstr "প্রত্যয়িত গ্রহন চশমা বা সৌর ফিল্টার ছাড়া কখনই সূর্যের দিকে তাকাবেন না!"
-
-msgid "NOW %s"
-msgstr "এখন %s"
-
-msgid "NW"
-msgstr ""
-
-msgid "Nadir"
-msgstr "নাদির"
-
-msgid "Naked eye and binoculars"
-msgstr "খালি চোখ এবং দূরবীন"
-
-msgid "Nebula"
-msgstr "নীহারিকা"
-
-msgid "Nebulae"
-msgstr "নীহারিকা"
-
-msgid "Neptune"
-msgstr "নেপচুন"
-
-msgid "Never look at the Sun without certified eclipse glasses."
-msgstr "প্রত্যয়িত গ্রহন চশমা ছাড়া সূর্যের দিকে তাকাবেন না।"
-
-msgid "New Moon"
-msgstr "অমাবস্যা"
-
-msgid "News"
-msgstr "খবর"
-
-msgid "News - %s"
-msgstr "খবর - %s"
-
-msgid "News - latest from all sources"
-msgstr "খবর - সব উৎস থেকে সর্বশেষ"
-
-msgid "Next feed"
-msgstr "পরবর্তী ফিড"
-
-msgid "Next image"
-msgstr "পরবর্তী চিত্র"
-
-msgid "Next photo"
-msgstr "পরের ছবি"
-
-#, fuzzy
-msgid "Next source"
-msgstr "সমস্ত সূত্র"
-
-msgid "Night rating: %s  -  clouds %d%%, humidity %d%%, %d°C"
-msgstr "রাতের রেটিং: %s - মেঘ %d%%, আর্দ্রতা %d%%, %d°C"
-
-msgid "No city found"
-msgstr "কোন শহর খুঁজে পাওয়া যায় নি"
-
-msgid "No comet brighter than magnitude 12 at the moment."
-msgstr "এই মুহূর্তে 12 মাত্রার চেয়ে উজ্জ্বল কোনো ধূমকেতু নেই।"
-
-msgid "No events"
-msgstr "কোনো ঘটনা নেই"
-
-msgid "No events on this day."
-msgstr "এই দিনে কোন ঘটনা নেই।"
-
-msgid "No help for this screen."
-msgstr "এই পর্দার জন্য কোন সাহায্য নেই."
-
-msgid "No items"
-msgstr "কোনো আইটেম নেই"
-
-#, fuzzy
-msgid "No objects"
-msgstr "অবজেক্ট"
-
-msgid "No photos found"
-msgstr "কোন ফটো পাওয়া যায়নি"
-
-msgid "No pictures"
-msgstr "কোনো ছবি নেই"
-
-#, fuzzy
-msgid "No space events found for today."
-msgstr "এই দিনে কোন ঘটনা নেই।"
-
-msgid "No special events tonight"
-msgstr "আজ রাতে কোনো বিশেষ অনুষ্ঠান নেই"
-
-#, fuzzy
-msgid "No visible passes in the next 3 days."
-msgstr "পরবর্তী 3 দিনের মধ্যে কোনও দৃশ্যমান পাস নেই৷ সবুজ সব পাস দেখায়।"
-
-msgid "No visible passes in the next 3 days. GREEN shows all passes."
-msgstr "পরবর্তী 3 দিনের মধ্যে কোনও দৃশ্যমান পাস নেই৷ সবুজ সব পাস দেখায়।"
-
-msgid "North is up, as seen with the naked eye or binoculars. Telescopes may flip the image."
-msgstr "খালি চোখে বা দূরবীন দিয়ে দেখা যায়, উত্তর উপরে। টেলিস্কোপ ছবি উল্টাতে পারে।"
-
-msgid "Northern Taurids"
-msgstr "উত্তর টাউরিডস"
-
-#, fuzzy
-msgid "Not visible from %s."
-msgstr "দৃশ্যমান, ম্যাগ %.1f"
-
-msgid "Not visible from %s: the Moon is below the horizon at maximum."
-msgstr "%s থেকে দৃশ্যমান নয়: চাঁদ সর্বোচ্চ দিগন্তের নীচে।"
-
-msgid "Not well placed tonight"
-msgstr "আজ রাতে ভাল স্থাপন করা হয় না"
-
-msgid "Nothing high enough tonight with this instrument."
-msgstr "এই যন্ত্রের সাথে আজ রাতে যথেষ্ট উচ্চ কিছুই নেই।"
-
-msgid "Nov"
-msgstr "নভেম্বর"
-
-msgid "November"
-msgstr "নভেম্বর"
-
-msgid "Now"
-msgstr "এখন"
-
-msgid "OBJECT OF THE NIGHT: %s, mag %.1f, %s %d° at %s - %s"
-msgstr "রাতের উদ্দেশ্য: %s, ম্যাগ %.1f, %s %d° এ %s - %s"
-
-msgid "OK details  •  data: The Space Devs"
-msgstr "ঠিক আছে বিবরণ • ডেটা: স্পেস ডেভস"
-
-#, fuzzy
-msgid "OK details  •  ◄► view  •  MENU  •  INFO about  •  HELP"
-msgstr "ঠিক আছে বিশদ বিবরণ • ◄► দেখুন • তথ্য ক্যালেন্ডার • মেনু আরও৷"
-
-#, fuzzy
-msgid "OK on a deep-sky object: details and photos"
-msgstr "ঠিক আছে: আকাশের মানচিত্র এবং ফটো দিয়ে দিনটি খুলুন"
-
-msgid "OK read"
-msgstr "ঠিক আছে পড়া"
-
-msgid "OK: details and picture  -  YELLOW: today in space history"
-msgstr "ঠিক আছে: বিশদ বিবরণ এবং ছবি - হলুদ: মহাকাশ ইতিহাসে আজ"
-
-msgid "OK: details of the selected object"
-msgstr "ঠিক আছে: নির্বাচিত বস্তুর বিশদ বিবরণ"
-
-msgid "OK: navigation mode - the arrows move the map; OK again to go back to the list"
-msgstr "ঠিক আছে: নেভিগেশন মোড - তীরগুলি মানচিত্রকে সরিয়ে দেয়; তালিকায় ফিরে যেতে আবার ঠিক আছে"
-
-#, fuzzy
-msgid "OK: open the day page with sky map and photos"
-msgstr "ঠিক আছে: আকাশের মানচিত্র এবং ফটো দিয়ে দিনটি খুলুন"
-
-msgid "OK: open the day with sky map and photos"
-msgstr "ঠিক আছে: আকাশের মানচিত্র এবং ফটো দিয়ে দিনটি খুলুন"
-
-msgid "ONLINE DATA"
-msgstr "অনলাইন ডেটা"
-
-msgid "Object"
-msgstr "অবজেক্ট"
-
-#, fuzzy
-msgid "Object details"
-msgstr "অবজেক্ট"
-
-msgid "Object of the night"
-msgstr "রাতের বস্তু"
-
-msgid "Oceanus Procellarum"
-msgstr "ঝড়ের মহাসাগর"
-
-msgid "Oct"
-msgstr "অক্টো"
-
-msgid "October"
-msgstr "অক্টোবর"
-
-msgid "October Camelopardalids"
-msgstr "অক্টোবর ক্যামেলোপার্ডালিস"
-
-msgid "On the right: Sun and Moon times, the events of the selected day with their best visibility, active meteor showers."
-msgstr "ডানদিকে: সূর্য এবং চন্দ্রের সময়, নির্বাচিত দিনের ইভেন্টগুলি তাদের সেরা দৃশ্যমানতা, সক্রিয় উল্কাবৃষ্টি।"
-
-msgid "Only visible"
-msgstr "শুধুমাত্র দৃশ্যমান"
-
-msgid "Open cluster"
-msgstr "ক্লাস্টার খুলুন"
 
 msgid "Ophiuchus"
 msgstr "ওফিউকাস"
 
-#, fuzzy
-msgid "Orbit: %s"
-msgstr "ফিল্টার: %s"
-
-msgid "Original"
-msgstr "আসল"
-
 msgid "Orion"
 msgstr "ওরিয়ন"
 
-#, fuzzy
 msgid "Orion Nebula"
 msgstr "লেগুন নেবুলা (M8)"
-
-msgid "Orionids"
-msgstr "অরিওনিডস"
 
 msgid "Owl Nebula"
 msgstr "পেঁচা নীহারিকা"
 
-msgid "POOR"
-msgstr "দরিদ্র"
-
-msgid "Passes of the ISS, the Chinese station Tiangong and the Hubble telescope over your position in the next 3 days."
-msgstr "পরবর্তী 3 দিনের মধ্যে আপনার অবস্থানের উপরে ISS, চীনা স্টেশন তিয়ানগং এবং হাবল টেলিস্কোপের পাস।"
-
 msgid "Pegasus"
 msgstr "পেগাসাস"
 
-msgid "Penumbral: only a slight darkening of the Moon, hard to notice."
-msgstr "Penumbral: চাঁদের সামান্য অন্ধকার, লক্ষ্য করা কঠিন।"
-
-msgid "Perseids"
-msgstr "পারসিডস"
-
-#, fuzzy
 msgid "Perseus"
 msgstr "পারসিডস"
-
-msgid "Photo >"
-msgstr "ছবি >"
-
-msgid "Photos: NASA Image Library"
-msgstr "ছবি: নাসা ইমেজ লাইব্রেরি"
-
-msgid "Pictures updated by the observatories every few minutes: the Sun in different wavelengths (SDO), coronal mass ejections (SOHO) and the aurora forecast."
-msgstr "প্রতি কয়েক মিনিট পর্যবেক্ষকদের দ্বারা আপডেট করা ছবি: বিভিন্ন তরঙ্গদৈর্ঘ্যে সূর্য (SDO), করোনাল ভর ইজেকশন (SOHO) এবং অরোরা পূর্বাভাস।"
 
 msgid "Pinwheel Galaxy"
 msgstr "পিনহুইল গ্যালাক্সি"
@@ -1403,129 +1030,17 @@ msgstr "পিনহুইল গ্যালাক্সি"
 msgid "Pisces"
 msgstr "মাছ"
 
-#, fuzzy
-msgid "Plan of the evening"
-msgstr "সন্ধ্যার সতর্কতার সময়"
-
-msgid "Planet icons: Astronomy plugin"
-msgstr "গ্রহের আইকন: জ্যোতির্বিদ্যা প্লাগইন"
-
-msgid "Planetary nebula"
-msgstr "গ্রহের নীহারিকা"
-
-msgid "Planets"
-msgstr "গ্রহ"
-
-msgid "Planets, the Moon and the best Messier objects are placed when they are high; satellite passes and sky events keep their exact time."
-msgstr "গ্রহ, চাঁদ এবং সেরা মেসিয়ার বস্তুগুলিকে স্থাপন করা হয় যখন তারা উচ্চ হয়; স্যাটেলাইট পাস এবং আকাশ ঘটনা তাদের সঠিক সময় রাখা."
-
-msgid "Play / Pause"
-msgstr "খেলা / বিরতি"
-
 msgid "Pleiades"
 msgstr "প্লিয়েডস"
-
-msgid "Pleiades (M45)"
-msgstr ""
-
-msgid "Pollux"
-msgstr "পোলাক্স"
-
-msgid "Pop-up alerts while watching TV"
-msgstr "টিভি দেখার সময় পপ-আপ সতর্কতা"
-
-msgid "Preparing your evening..."
-msgstr "তোমার সন্ধ্যার প্রস্তুতি নিচ্ছি..."
-
-msgid "Press HELP in any screen for its guide."
-msgstr "গাইডের জন্য যেকোনো স্ক্রিনে HELP টিপুন।"
-
-msgid "Press HELP in any screen to read its guide. MENU > Complete guide shows all of them."
-msgstr "নির্দেশিকা পড়তে যেকোনো স্ক্রিনে HELP টিপুন। মেনু > সম্পূর্ণ গাইড তাদের সব দেখায়।"
-
-msgid "Previous feed"
-msgstr "আগের ফিড"
-
-#, fuzzy
-msgid "Previous source"
-msgstr "আগের ফিড"
 
 msgid "Ptolemy's Cluster"
 msgstr "টলেমির ক্লাস্টার"
 
-msgid "Puppid-Velids"
-msgstr "পপিড-ভেলিডস"
-
-#, fuzzy
 msgid "Puppis"
 msgstr "পপিড-ভেলিডস"
 
-msgid "Quadrantids"
-msgstr "চতুর্ভুজ"
-
-msgid "Quiet"
-msgstr "শান্ত"
-
-msgid "RA / Dec:    %02dh %02dm  /  %+.1f°"
-msgstr "RA / ডিসেম্বর: %02dh %02dm / %+.1f°"
-
-msgid "Reflection nebula"
-msgstr "প্রতিফলন নীহারিকা"
-
-msgid "Regulus"
-msgstr "রেগুলাস"
-
-msgid "Reload"
-msgstr "পুনরায় লোড করুন"
-
-msgid "Resolving power: %.1f arcseconds"
-msgstr "সমাধান করার ক্ষমতা: %.1f আর্কসেকেন্ড"
-
 msgid "Ring Nebula"
 msgstr "রিং নীহারিকা"
-
-msgid "Rise"
-msgstr "উত্থান"
-
-msgid "Rise %s  Set %s  -  best %s %d° %s"
-msgstr "উত্থান %s সেট %s - সেরা %s %d° %s"
-
-msgid "Rise %s  Set %s  -  not visible tonight"
-msgstr "উঠুন %s সেট করুন %s - আজ রাতে দেখা যাবে না"
-
-msgid "Rise %s  Set %s  -  visible %s-%s, best %s %d° %s"
-msgstr "উত্থান %s সেট %s - দৃশ্যমান %s-%s, সেরা %s %d° %s"
-
-msgid "Rise:        %s"
-msgstr "উত্থান: %s"
-
-#, fuzzy
-msgid "Rocket launches"
-msgstr "আসন্ন লঞ্চ"
-
-msgid "Rural sky"
-msgstr "গ্রামীণ আকাশ"
-
-msgid "Rural/suburban transition"
-msgstr "গ্রামীণ / শহরতলির রূপান্তর"
-
-msgid "S"
-msgstr "এস"
-
-msgid "SE"
-msgstr "এসই"
-
-msgid "SOLAR FLARES (last 7 days)"
-msgstr "সোলার ফ্লেয়ার (গত ৭ দিন)"
-
-msgid "SOLAR WIND"
-msgstr "সোলার উইন্ড"
-
-msgid "SUN (live SDO)"
-msgstr "সান (লাইভ এসডিও)"
-
-msgid "SW"
-msgstr ""
 
 msgid "Sagitta"
 msgstr "তীর"
@@ -1533,354 +1048,32 @@ msgstr "তীর"
 msgid "Sagittarius"
 msgstr "ধনু"
 
-msgid "Sat"
-msgstr "শনি"
-
-#, fuzzy
-msgid "Satellites"
-msgstr "উপগ্রহ: আইএসএস পাস"
-
-msgid "Satellites: ISS passes"
-msgstr "উপগ্রহ: আইএসএস পাস"
-
-msgid "Satellites: SGP4 by Brandon Rhodes (MIT licence)"
-msgstr "উপগ্রহ: ব্র্যান্ডন রোডস দ্বারা SGP4 (MIT লাইসেন্স)"
-
-msgid "Satellites: visible passes"
-msgstr "উপগ্রহ: দৃশ্যমান পাস"
-
-msgid "Saturn"
-msgstr "শনি"
-
-msgid "Save"
-msgstr "সংরক্ষণ করুন"
-
-msgid ""
-"Scan a QR code with your phone camera.\n"
-"Thank you for supporting free plugins for Enigma2!"
-msgstr "আপনার ফোনের ক্যামেরা দিয়ে একটি QR কোড স্ক্যান করুন।\nEnigma2 এর জন্য বিনামূল্যে প্লাগইন সমর্থন করার জন্য আপনাকে ধন্যবাদ!"
-
 msgid "Scorpius"
 msgstr "বৃশ্চিক"
 
 msgid "Scutum"
 msgstr "ঢাল"
 
-msgid "Search city"
-msgstr "শহর অনুসন্ধান করুন"
-
-msgid "Searching %s..."
-msgstr "%s অনুসন্ধান করা হচ্ছে..."
-
-msgid "Searching NASA photos: %s..."
-msgstr "NASA ফটোগুলি অনুসন্ধান করা হচ্ছে: %s..."
-
-msgid "Select your location"
-msgstr "আপনার অবস্থান নির্বাচন করুন"
-
-msgid "Sep"
-msgstr "সেপ্টেম্বর"
-
-msgid "Separation %.1f deg"
-msgstr "বিচ্ছেদ %.1f ডিগ্রী"
-
-msgid "September"
-msgstr "সেপ্টেম্বর"
-
-msgid "September Epsilon Perseids"
-msgstr "সেপ্টেম্বর এপসিলন পারসিডস"
-
-msgid "September equinox"
-msgstr "সেপ্টেম্বর বিষুব"
-
 msgid "Serpens"
 msgstr "একটি সাপ"
-
-msgid "Set"
-msgstr "সেট"
-
-msgid "Set:         %s"
-msgstr "সেট: %s"
-
-msgid "Setup"
-msgstr "সেটআপ"
-
-msgid "Setup / position"
-msgstr "সেটআপ / অবস্থান"
-
-msgid "Severe storm (G3+): aurora possible in Italy"
-msgstr "তীব্র ঝড় (G3+): ইতালিতে অরোরা সম্ভব"
-
-msgid "Show constellation lines"
-msgstr "নক্ষত্র রেখা দেখান"
-
-msgid "Show debug log"
-msgstr "ডিবাগ লগ দেখান"
-
-msgid "Show in extensions menu (restart GUI)"
-msgstr "এক্সটেনশন মেনুতে দেখান (GUI পুনরায় চালু করুন)"
-
-msgid "Sigma Hydrids"
-msgstr "সিগমা হাইড্রিডস"
-
-msgid "Sky at %s"
-msgstr "%s এ আকাশ"
-
-msgid "Sky conditions not available"
-msgstr "আকাশের অবস্থা উপলব্ধ নয়"
-
-msgid "Sky dome"
-msgstr "আকাশ গম্বুজ"
-
-msgid "Sky dome: the whole sky as seen lying on your back, north at the top, east on the left. Planets, Moon, bright stars and constellation lines move every minute."
-msgstr "আকাশের গম্বুজ: পুরো আকাশটি আপনার পিঠে, শীর্ষে উত্তরে, বাম দিকে পূর্বে দেখা যায়। গ্রহ, চাঁদ, উজ্জ্বল নক্ষত্র এবং নক্ষত্র রেখা প্রতি মিনিটে নড়াচড়া করে।"
-
-#, fuzzy
-msgid "Sky events"
-msgstr "আকাশ ঘটনা তালিকা"
-
-msgid "Sky events list"
-msgstr "আকাশ ঘটনা তালিকা"
-
-msgid "Sky now (%s). Above the horizon: %s"
-msgstr "আকাশ এখন (%s)। দিগন্তের উপরে: %s"
-
-msgid "Sky quality (Bortle)"
-msgstr "আকাশের গুণমান (বোর্টল)"
-
-msgid "Sky quality: Bortle 1 is a perfectly dark sky, 9 is a city centre. 'Automatic' reads it from the world light-pollution atlas for your position."
-msgstr "আকাশের গুণমান: বোর্টল 1 একটি পুরোপুরি অন্ধকার আকাশ, 9 হল একটি শহরের কেন্দ্র। 'স্বয়ংক্রিয়' আপনার অবস্থানের জন্য বিশ্বের আলো-দূষণ অ্যাটলাস থেকে এটি পড়ে।"
-
-msgid "Sky time"
-msgstr "আকাশ সময়"
-
-msgid "Sky: Bortle %d (%s), naked-eye limit mag %.1f"
-msgstr "আকাশ: বোর্টল %d (%s), খালি চোখে সীমা ম্যাগ %.1f"
 
 msgid "Small Sgr Star Cloud"
 msgstr "ছোট Sgr তারকা মেঘ"
 
-msgid "Solar and lunar eclipses of the next 5 years, with their type and whether you can see them from your position."
-msgstr "আগামী 5 বছরের সূর্য এবং চন্দ্রগ্রহণ, তাদের ধরন সহ এবং আপনি তাদের অবস্থান থেকে দেখতে পারবেন কিনা।"
-
-msgid "Solar eclipse"
-msgstr "সূর্যগ্রহণ"
-
-msgid "Solar flux F10.7: %s sfu"
-msgstr "সোলার ফ্লাক্স F10.7: %s sfu"
-
-msgid "Solar system"
-msgstr "সৌরজগত"
-
-msgid "Solar system (Sun at the centre)"
-msgstr "সৌরজগত (কেন্দ্রে সূর্য)"
-
 msgid "Sombrero Galaxy"
 msgstr "গ্যালাক্সি হাট"
-
-msgid "Some sources unavailable: %s"
-msgstr "কিছু উৎস অনুপলব্ধ: %s"
-
-msgid "Southern Delta Aquariids"
-msgstr "সাউদার্ন ডেল্টা অ্যাকুয়ারিডস"
 
 msgid "Southern Pinwheel Galaxy"
 msgstr "দক্ষিণ পিনহুইল গ্যালাক্সি"
 
-msgid "Southern Taurids"
-msgstr "দক্ষিণ Taurids"
-
-msgid "Space and astronomy events that happened on this day in past years (from Wikipedia)."
-msgstr "মহাকাশ এবং জ্যোতির্বিদ্যার ঘটনা যা গত বছরগুলিতে এই দিনে ঘটেছিল (উইকিপিডিয়া থেকে)।"
-
-#, fuzzy
-msgid "Space gallery"
-msgstr "মহাকাশ আবহাওয়া"
-
-msgid "Space weather"
-msgstr "মহাকাশ আবহাওয়া"
-
-msgid "Speed"
-msgstr "গতি"
-
-msgid "Speed: %d days per step"
-msgstr "গতি: প্রতি ধাপে %d দিন"
-
-msgid "Speed: %s km/s"
-msgstr "গতি: %s কিমি/সেকেন্ড"
-
-msgid "Spica"
-msgstr "স্পিকা"
-
 msgid "Spindle Galaxy"
 msgstr "স্পিন্ডল গ্যালাক্সি"
-
-msgid "Star cloud"
-msgstr "তারার মেঘ"
-
-msgid "Star cluster with nebula"
-msgstr "নীহারিকা সহ তারা ক্লাস্টার"
-
-msgid "Star clusters"
-msgstr "স্টার ক্লাস্টার"
-
-msgid "Strong storm (G2): aurora possible in N. Italy"
-msgstr "শক্তিশালী ঝড় (G2): উত্তর ইতালিতে অরোরা সম্ভব"
-
-msgid "Suburban sky"
-msgstr "শহরতলির আকাশ"
-
-msgid "Suburban/urban transition"
-msgstr "শহরতলির/শহুরে রূপান্তর"
-
-msgid "Sun"
-msgstr "সূর্য"
-
-msgid "Sun at the zenith over %.1f°, %.1f°"
-msgstr "সূর্য %.1f°, %.1f° এর উপরে শীর্ষস্থানে"
-
-msgid "Sun, Moon and planets: algorithms of Paul Schlyter and Jean Meeus"
-msgstr "সূর্য, চাঁদ এবং গ্রহ: পল স্লাইটার এবং জিন মিউসের অ্যালগরিদম"
-
-msgid "Sun."
-msgstr "সূর্য"
-
-msgid "Sun:  rises %s  -  sets %s"
-msgstr "সূর্য: উদয় %s - অস্ত %s"
 
 msgid "Sunflower Galaxy"
 msgstr "সূর্যমুখী গ্যালাক্সি"
 
-msgid "Sunrise %s"
-msgstr "সূর্যোদয় %s"
-
-msgid "Sunset %s"
-msgstr "সূর্যাস্ত %s"
-
-msgid "Supernova remnant"
-msgstr "সুপারনোভা অবশিষ্টাংশ"
-
-msgid "TELESCOPE %d mm  f/%.1f"
-msgstr "টেলিস্কোপ %d মিমি f/%.1f"
-
-msgid "TONIGHT: %s"
-msgstr "আজ রাতে: %s"
-
-msgid "Table: rise, set, magnitude, best time and direction for the Moon and every planet. Green = visible tonight."
-msgstr "সারণী: চাঁদ এবং প্রতিটি গ্রহের জন্য উত্থান, সেট, মাত্রা, সেরা সময় এবং দিকনির্দেশ। সবুজ = আজ রাতে দৃশ্যমান।"
-
 msgid "Taurus"
 msgstr "বৃষ"
-
-#, fuzzy
-msgid "Telescope aperture (mm)"
-msgstr "টেলিস্কোপ দরকার"
-
-msgid "Telescope focal length (mm)"
-msgstr "টেলিস্কোপ ফোকাল দৈর্ঘ্য (মিমি)"
-
-msgid "Telescope needed"
-msgstr "টেলিস্কোপ দরকার"
-
-msgid "The 110 objects of the Messier catalogue that rise above 20 degrees in tonight's dark hours: galaxies, star clusters and nebulae, best ones first."
-msgstr "মেসিয়ার ক্যাটালগের 110টি বস্তু যা আজকের রাতের অন্ধকার সময়ে 20 ডিগ্রির উপরে উঠে: ছায়াপথ, তারার ক্লাস্টার এবং নীহারিকা, প্রথমটি সেরা।"
-
-msgid "The ISS is now over latitude %.1f°, longitude %.1f°, at %.0f km altitude, travelling at about 27,600 km/h."
-msgstr "ISS এখন অক্ষাংশ %.1f°, দ্রাঘিমাংশ %.1f°, %.0f কিমি উচ্চতায়, প্রায় 27,600 কিমি/ঘন্টা বেগে ভ্রমণ করছে।"
-
-msgid "The Moon with the main seas, craters and the Apollo landing sites, and the shadow of tonight's phase."
-msgstr "প্রধান সমুদ্র, গর্ত এবং অ্যাপোলো অবতরণ স্থান সহ চাঁদ, এবং আজকের রাতের পর্বের ছায়া।"
-
-msgid "The box at the bottom explains the selected event."
-msgstr "নীচের বাক্সটি নির্বাচিত ইভেন্ট ব্যাখ্যা করে।"
-
-msgid "The globe shows the Earth at the moment of the eclipse: solar eclipses are seen from the day side, lunar eclipses from the night side."
-msgstr "পৃথিবী গ্রহনের মুহুর্তে পৃথিবীকে দেখায়: দিনের দিক থেকে সূর্যগ্রহণ দেখা যায়, রাতের দিক থেকে চন্দ্রগ্রহণ দেখা যায়।"
-
-msgid "The instrument and the sky quality decide which objects the plan of the evening and the deep-sky list suggest."
-msgstr "যন্ত্র এবং আকাশের গুণমান নির্ধারণ করে যে সন্ধ্যার পরিকল্পনা এবং গভীর-আকাশের তালিকাটি কোন বস্তুর পরামর্শ দেয়।"
-
-msgid "The latest pictures from Hubble, Webb, ESO and NASA and the raw images of the Mars rovers Perseverance and Curiosity."
-msgstr "হাবল, ওয়েব, ইএসও এবং নাসা থেকে সর্বশেষ ছবি এবং মঙ্গল গ্রহের রোভারের অধ্যবসায় এবং কৌতূহলের কাঁচা চিত্র।"
-
-msgid "The log is empty"
-msgstr "লগ খালি"
-
-msgid "The month at a glance: every day shows the Moon (% lit) and up to two events. The green frame is the selected day, today's number is yellow."
-msgstr "এক নজরে মাস: প্রতিদিন চাঁদ দেখায় (% lit) এবং দুটি ইভেন্ট পর্যন্ত। সবুজ ফ্রেমে নির্বাচিত দিন, আজকের সংখ্যা হলুদ।"
-
-msgid "The next rocket launches in the world with a live countdown, rocket, launch pad, orbit and mission."
-msgstr "লাইভ কাউন্টডাউন, রকেট, লঞ্চ প্যাড, কক্ষপথ এবং মিশন সহ পরবর্তী রকেটটি পৃথিবীতে উৎক্ষেপণ করে।"
-
-msgid "The text below tells you where it appears, how high it climbs, where it disappears and how bright it is."
-msgstr "নীচের পাঠ্যটি আপনাকে বলে যে এটি কোথায় উপস্থিত হয়, এটি কতটা উঁচুতে ওঠে, কোথায় অদৃশ্য হয়ে যায় এবং এটি কতটা উজ্জ্বল।"
-
-msgid "The whole Earth"
-msgstr "সমগ্র পৃথিবী"
-
-msgid "Thu"
-msgstr "বৃহ"
-
-#, fuzzy
-msgid "Time of the evening alert"
-msgstr "সন্ধ্যার সতর্কতার সময়"
-
-msgid "Times and magnitudes are approximate (a few minutes)."
-msgstr "সময় এবং মাত্রা আনুমানিক (কয়েক মিনিট)।"
-
-#, fuzzy
-msgid "Tip: a fist at arm's length covers about 10 degrees of sky."
-msgstr "টিপ: হাতের দৈর্ঘ্যে একটি মুষ্টি প্রায় 10° আকাশ জুড়ে।"
-
-msgid "Tip: a fist at arm's length covers about 10° of sky."
-msgstr "টিপ: হাতের দৈর্ঘ্যে একটি মুষ্টি প্রায় 10° আকাশ জুড়ে।"
-
-#, fuzzy
-msgid "Today"
-msgstr "আজ"
-
-msgid "Today in space history"
-msgstr "মহাকাশের ইতিহাসে আজ"
-
-msgid "Tonight"
-msgstr "আজ রাতে"
-
-msgid "Tonight in the sky:"
-msgstr "আজ রাতে আকাশে:"
-
-msgid "Tonight's sky (main screen)"
-msgstr "আজ রাতের আকাশ (প্রধান পর্দা)"
-
-#, fuzzy
-msgid ""
-"Tonight's sky, planets, events, satellites, eclipses,\n"
-"space weather and astronomy news"
-msgstr "আজকের রাতের আকাশ, গ্রহ, ঘটনা, মহাকাশের আবহাওয়া এবং খবর"
-
-msgid "Tonight's sky, planets, events, space weather and news"
-msgstr "আজকের রাতের আকাশ, গ্রহ, ঘটনা, মহাকাশের আবহাওয়া এবং খবর"
-
-msgid "Too close to the Sun"
-msgstr "সূর্যের খুব কাছাকাছি"
-
-msgid "Too low / twilight"
-msgstr "খুব কম / গোধূলি"
-
-msgid "Top right: Moon card (phase photo, rise/set, distance) and live Sun picture with the Kp index."
-msgstr "উপরে ডানদিকে: মুন কার্ড (ফেজ ফটো, উত্থান/সেট, দূরত্ব) এবং কেপি সূচক সহ সূর্যের লাইভ ছবি।"
-
-msgid "Transit:     %s"
-msgstr "ট্রানজিট: %s"
-
-msgid "Translate"
-msgstr "অনুবাদ করুন"
-
-msgid "Translate news automatically"
-msgstr "স্বয়ংক্রিয়ভাবে সংবাদ অনুবাদ করুন"
-
-#, fuzzy
-msgid "Translating..."
-msgstr "গণনা করা হচ্ছে..."
 
 msgid "Triangulum"
 msgstr "ত্রিভুজ"
@@ -1891,92 +1084,8 @@ msgstr "ত্রিভুজ গ্যালাক্সি"
 msgid "Trifid Nebula"
 msgstr "ট্রিফিড নেবুলা"
 
-msgid "Truly dark site"
-msgstr "সত্যিই অন্ধকার সাইট"
-
-msgid "Tue"
-msgstr "মঙ্গল"
-
-msgid "Type here: %s"
-msgstr "এখানে টাইপ করুন: %s"
-
-msgid "Type, constellation, magnitude, size, where to look tonight and the instrument you need, with photos from the NASA library."
-msgstr "প্রকার, নক্ষত্রমণ্ডল, মাত্রা, আকার, আজ রাতে কোথায় দেখতে হবে এবং NASA লাইব্রেরি থেকে ফটো সহ আপনার প্রয়োজনীয় যন্ত্র।"
-
-msgid "Type: %s  -  constellation: %s"
-msgstr "প্রকার: %s - নক্ষত্রপুঞ্জ: %s"
-
-msgid "UP/DOWN or CH+/CH-: scroll the text"
-msgstr "UP/DOWN বা CH+/CH-: পাঠ্যটি স্ক্রোল করুন"
-
-msgid "UP/DOWN: choose  -  GREEN: reload"
-msgstr "উপরে/নীচে: চয়ন করুন - সবুজ: পুনরায় লোড করুন"
-
-msgid "UP/DOWN: choose  -  OK: NASA photos"
-msgstr "UP/DOWN: বেছে নিন - ঠিক আছে: NASA ফটো"
-
-msgid "UP/DOWN: choose  -  OK: details and NASA photos"
-msgstr "UP/DOWN: চয়ন করুন - ঠিক আছে: বিশদ বিবরণ এবং NASA ফটো"
-
-msgid "UP/DOWN: choose  -  OK: local times, magnitude and globe"
-msgstr "UP/DOWN: বেছে নিন - ঠিক আছে: স্থানীয় সময়, মাত্রা এবং গ্লোব"
-
-msgid "UP/DOWN: choose  -  OK: read the article"
-msgstr "UP/DOWN: চয়ন করুন - ঠিক আছে: নিবন্ধটি পড়ুন"
-
-msgid "UP/DOWN: choose a picture  -  OK: description"
-msgstr "UP/DOWN: একটি ছবি বেছে নিন - ঠিক আছে: বর্ণনা"
-
-msgid "UP/DOWN: choose an event  -  OK: open that day"
-msgstr "UP/DOWN: একটি ইভেন্ট বেছে নিন - ঠিক আছে: সেই দিন খুলুন"
-
-msgid "UP/DOWN: choose an object (the map centres on it from zoom 6)"
-msgstr "UP/DOWN: একটি অবজেক্ট বেছে নিন (মানচিত্রটি জুম 6 থেকে এর উপর কেন্দ্র করে)"
-
-msgid "UP/DOWN: choose an object in the table (the box at the bottom left tells you where to look)"
-msgstr "UP/DOWN: টেবিলে একটি বস্তু বেছে নিন (নীচে বাম দিকের বাক্সটি আপনাকে কোথায় দেখতে হবে তা বলে)"
-
-msgid "UP/DOWN: scroll  -  OK/EXIT: back"
-msgstr "UP/DOWN: scroll - OK/exit: back"
-
-msgid "Up to Jupiter"
-msgstr "বৃহস্পতি পর্যন্ত"
-
-msgid "Up to Pluto"
-msgstr "প্লুটো পর্যন্ত"
-
-msgid "Upcoming launches"
-msgstr "আসন্ন লঞ্চ"
-
-msgid "Updated %s  -  data: NOAA, NASA, Open-Meteo, 7Timer"
-msgstr "আপডেট করা হয়েছে %s - ডেটা: NOAA, NASA, Open-Meteor, 7Timer"
-
-msgid "Uranus"
-msgstr "ইউরেনাস"
-
 msgid "Ursa Major"
 msgstr "উর্সা মেজর"
-
-msgid "Ursa Minor"
-msgstr "উর্সা মাইনর"
-
-msgid "Ursids"
-msgstr "উরসিডস"
-
-msgid "Use 7Timer seeing forecast"
-msgstr "পূর্বাভাস দেখে 7টাইমার ব্যবহার করুন"
-
-msgid "Useful magnification: from %.0fx to %.0fx"
-msgstr "দরকারী বিবর্ধন: %.0fx থেকে %.0fx পর্যন্ত"
-
-msgid "VISIBLE FROM %s"
-msgstr "%s থেকে দৃশ্যমান"
-
-msgid "VISIBLE FROM %s: the Moon is %d° high at maximum."
-msgstr "%s থেকে দৃশ্যমান: চাঁদ সর্বোচ্চ %d° উচ্চ।"
-
-msgid "Venus"
-msgstr "শুক্র"
 
 msgid "Virgo"
 msgstr "কুমারী"
@@ -1984,298 +1093,1341 @@ msgstr "কুমারী"
 msgid "Virgo Galaxy"
 msgstr "কন্যা গ্যালাক্সি"
 
-msgid "Visible %s-%s"
-msgstr "দৃশ্যমান %s-%s"
-
-msgid "Visible with binoculars"
-msgstr "দূরবীন দিয়ে দৃশ্যমান"
-
 msgid "Vulpecula"
 msgstr "শিয়াল"
-
-msgid "W"
-msgstr "ডব্লিউ"
-
-msgid "WHAT YOU SEE"
-msgstr "আপনি কি দেখতে"
-
-msgid "WHERE TO LOOK"
-msgstr "কোথায় তাকান"
-
-msgid "Waning Crescent"
-msgstr "ক্ষয়প্রাপ্ত ক্রিসেন্ট"
-
-msgid "Waning Gibbous"
-msgstr "ওয়েনিং গিবস"
-
-msgid "Waxing Crescent"
-msgstr "ওয়াক্সিং ক্রিসেন্ট"
-
-msgid "Waxing Gibbous"
-msgstr ""
-
-msgid "Wed"
-msgstr "বুধ"
-
-msgid "Where to look now and at the best time of the night, rise/transit/set, magnitude, distance, phase, constellation and a short description."
-msgstr "এখন কোথায় দেখতে হবে এবং রাতের সেরা সময়ে, উত্থান/ট্রানজিট/সেট, মাত্রা, দূরত্ব, পর্যায়, নক্ষত্রমণ্ডল এবং একটি সংক্ষিপ্ত বিবরণ।"
 
 msgid "Whirlpool Galaxy"
 msgstr ""
 
-msgid "Whole planetary system"
-msgstr "পুরো গ্রহ ব্যবস্থা"
-
-msgid "Whole system (log scale)"
-msgstr "পুরো সিস্টেম (লগ স্কেল)"
-
 msgid "Winnecke 4"
 msgstr "উইনেকে 4"
-
-msgid "With the %g mm eyepiece the full Moon (0.5°) %s."
-msgstr "%g মিমি আইপিস দিয়ে পূর্ণিমা (0.5°) %s।"
-
-msgid "With the instrument chosen above you can look for objects down to magnitude %.1f."
-msgstr "উপরে নির্বাচিত যন্ত্রের সাহায্যে আপনি %.1f মাত্রার অবজেক্টগুলি দেখতে পারেন।"
-
-msgid "YELLOW / BLUE: previous / next month"
-msgstr "হলুদ / নীল: আগের / পরের মাসে"
-
-msgid "YELLOW / BLUE: previous / next photo"
-msgstr "হলুদ / নীল: আগের / পরের ছবি"
-
-msgid "YELLOW: next photo  -  UP/DOWN: scroll  -  OK/EXIT: back"
-msgstr "হলুদ: পরের ছবি - উপরে/নীচে: স্ক্রোল - ঠিক আছে/প্রস্থান: পিছনে"
-
-msgid "YELLOW: plan from sunset / from now"
-msgstr "হলুদ: সূর্যাস্ত থেকে পরিকল্পনা / এখন থেকে"
-
-msgid "YELLOW: search a city  -  BLUE: detect the position from internet"
-msgstr "হলুদ: একটি শহর অনুসন্ধান করুন - নীল: ইন্টারনেট থেকে অবস্থান সনাক্ত করুন৷"
-
-msgid ""
-"YELLOW: search a city.  BLUE: detect position from internet (approximate).\n"
-"For a precise position edit latitude/longitude, e.g. from Google Maps (right click on your balcony > copy coordinates).  Decimal degrees: 41.9028"
-msgstr ""
-"হলুদ: একটি শহর অনুসন্ধান করুন. নীল: ইন্টারনেট থেকে অবস্থান সনাক্ত করুন (আনুমানিক)।\n"
-"একটি সুনির্দিষ্ট অবস্থানের জন্য অক্ষাংশ/দ্রাঘিমাংশ সম্পাদনা করুন, যেমন Google Maps থেকে (আপনার ব্যালকনিতে ডান ক্লিক করুন > স্থানাঙ্ক কপি করুন)। দশমিক ডিগ্রী: 41.9028"
-
-msgid "YELLOW: where the ISS is right now"
-msgstr "ইয়েলো: আইএসএস এখন কোথায়"
-
-msgid "Yellow line: tonight's events and the events of the coming days, it changes every few seconds."
-msgstr "হলুদ লাইন: আজকের রাতের ঘটনা এবং আগামী দিনের ঘটনা, এটি প্রতি কয়েক সেকেন্ডে পরিবর্তিত হয়।"
-
-msgid "Yellow names are near the terminator, where long shadows make craters and mountains stand out: the best targets tonight. Green = lit, grey = in the dark."
-msgstr "হলুদ নামগুলি টার্মিনেটরের কাছাকাছি, যেখানে দীর্ঘ ছায়াগুলি গর্ত এবং পর্বতগুলিকে আলাদা করে তোলে: আজকের রাতের সেরা লক্ষ্যগুলি৷ সবুজ = আলোকিত, ধূসর = অন্ধকারে।"
-
-msgid "You are here: %s  %.2f°, %.2f°"
-msgstr "আপনি এখানে আছেন: %s %.2f°, %.2f°৷"
-
-msgid "Your position is used for every calculation. For the best precision enter the coordinates of your observing place (for example from Google Maps: right click > copy coordinates)."
-msgstr "আপনার অবস্থান প্রতিটি গণনার জন্য ব্যবহৃত হয়. সর্বোত্তম নির্ভুলতার জন্য আপনার পর্যবেক্ষণ স্থানের স্থানাঙ্কগুলি প্রবেশ করান (উদাহরণস্বরূপ Google মানচিত্র থেকে: ডান ক্লিক > স্থানাঙ্কগুলি অনুলিপি করুন)।"
-
-msgid "ZHR %d, Moon %d%%, conditions %s. Parent: %s. Active %02d/%02d - %02d/%02d"
-msgstr "ZHR %d, চাঁদ %d%%, শর্ত %s। অভিভাবক: %s সক্রিয় %02d/%02d - %02d/%02d"
-
-msgid "ZOOM (number keys 1-8 or CH+/CH-)"
-msgstr "জুম (সংখ্যা কী 1-8 বা CH+/CH-)"
-
-msgid "Zenith"
-msgstr "জেনিথ"
-
-msgid "Zoom %d/8: %s"
-msgstr "জুম %d/8: %s"
-
-msgid "about %.0f AU from the Sun (%.1f light hours)"
-msgstr "সূর্য থেকে প্রায় %.0f AU (%.1f আলোক ঘন্টা)"
-
-msgid "about %s fists above the horizon (arm stretched)"
-msgstr "দিগন্তের উপরে প্রায় %s মুষ্টি (হাত প্রসারিত)"
-
-msgid "annular"
-msgstr "বৃত্তাকার"
-
-#, fuzzy
-msgid "asteroids and dwarf planets"
-msgstr "কুইপার বেল্ট এবং বামন গ্রহ"
-
-msgid "asteroids, photos"
-msgstr "গ্রহাণু, ছবি"
-
-msgid "automatic (light-pollution atlas)"
-msgstr "স্বয়ংক্রিয় (আলো-দূষণ এটলাস)"
-
-#, fuzzy
-msgid "below the horizon"
-msgstr "%s দিগন্তের নীচে"
-
-#, fuzzy
-msgid "binoculars"
-msgstr "দূরবীন দিয়ে দৃশ্যমান"
-
-msgid "brighter than magnitude 12  •  OK photos"
-msgstr "12 মাত্রার চেয়ে উজ্জ্বল • ঠিক আছে ফটো৷"
-
-msgid "clouds and seeing"
-msgstr "মেঘ এবং দেখা"
-
-msgid "day"
-msgstr "দিন"
-
-msgid "does not fit in the field"
-msgstr "মাঠে মানায় না"
-
-msgid "east (evening)"
-msgstr "পূর্ব (সন্ধ্যা)"
-
-msgid "evening (E)"
-msgstr "সন্ধ্যা (ই)"
-
-msgid "excellent"
-msgstr "চমৎকার"
-
-msgid "fair"
-msgstr "ন্যায্য"
-
-msgid "fits in the field"
-msgstr "মাঠে ফিট করে"
-
-msgid "in %d days"
-msgstr "%d দিনে"
-
-msgid "just above the horizon"
-msgstr "ঠিক দিগন্তের উপরে"
-
-#, fuzzy
-msgid "live Sun images"
-msgstr "লাইভ ইমেজ"
-
-msgid "mag %.1f"
-msgstr "%.1f হতে পারে"
-
-msgid "morning (W)"
-msgstr "সকাল (W)"
-
-msgid "naked eye"
-msgstr "খালি চোখ"
-
-msgid "news"
-msgstr "খবর"
-
-msgid "next %s days"
-msgstr "পরবর্তী %s দিন"
-
-msgid "next 3 days"
-msgstr "পরবর্তী 3 দিন"
-
-msgid "next 5 years  •  OK details"
-msgstr "পরবর্তী 5 বছর • ঠিক আছে বিশদ বিবরণ"
-
-msgid "night"
-msgstr "রাত"
-
-msgid "not visible"
-msgstr "দৃশ্যমান নয়"
-
-#, fuzzy
-msgid "not visible from here"
-msgstr "দৃশ্যমান নয়"
-
-msgid "partial"
-msgstr "আংশিক"
-
-msgid "penumbral"
-msgstr ""
-
-#, fuzzy
-msgid "perihelion %d days ago"
-msgstr "%d দিনে"
-
-#, fuzzy
-msgid "perihelion in %d days"
-msgstr "%d দিনে"
-
-msgid "poor (moonlight)"
-msgstr "দরিদ্র (চাঁদের আলো)"
-
-#, fuzzy
-msgid "rocket launches"
-msgstr "আসন্ন লঞ্চ"
-
-msgid "satellite orbits"
-msgstr "স্যাটেলাইট কক্ষপথ"
-
-msgid "sky too bright"
-msgstr "আকাশ খুব উজ্জ্বল"
-
-msgid "small telescope"
-msgstr "ছোট টেলিস্কোপ"
-
-msgid "source: Wikipedia"
-msgstr "সূত্র: উইকিপিডিয়া"
-
-#, fuzzy
-msgid "space weather, aurora"
-msgstr "মহাকাশ আবহাওয়া"
-
-#, fuzzy
-msgid "telescope"
-msgstr "টেলিস্কোপ দরকার"
-
-msgid "telescope 150 mm+"
-msgstr "টেলিস্কোপ 150 মিমি+"
-
-msgid "today"
-msgstr "আজ"
 
 msgid "total"
 msgstr "মোট"
 
-msgid "visible from here"
-msgstr "এখান থেকে দৃশ্যমান"
+msgid "partial"
+msgstr "আংশিক"
 
-msgid "visible, mag %.1f"
-msgstr "দৃশ্যমান, ম্যাগ %.1f"
+msgid "annular"
+msgstr "বৃত্তাকার"
 
-msgid "west (morning)"
-msgstr "পশ্চিম (সকালে)"
+msgid "penumbral"
+msgstr ""
 
-msgid "yellow = best near the terminator"
-msgstr "হলুদ = টার্মিনেটরের কাছে সেরা"
+msgid "Excellent dark site"
+msgstr "চমৎকার অন্ধকার সাইট"
 
-msgid "↑↓ scroll"
-msgstr "↑↓ স্ক্রোল"
+msgid "Truly dark site"
+msgstr "সত্যিই অন্ধকার সাইট"
 
-msgid "▲▼ object  •  ◄► day  •  CH+/- or 1-8 zoom  •  OK navigate  •  INFO Earth"
-msgstr "▲▼ অবজেক্ট • ◄► দিন • CH+/- বা 1-8 জুম • ঠিক আছে নেভিগেট করুন • তথ্য আর্থ"
+msgid "Rural sky"
+msgstr "গ্রামীণ আকাশ"
+
+msgid "Rural/suburban transition"
+msgstr "গ্রামীণ / শহরতলির রূপান্তর"
+
+msgid "Suburban sky"
+msgstr "শহরতলির আকাশ"
+
+msgid "Bright suburban sky"
+msgstr "উজ্জ্বল শহরতলির আকাশ"
+
+msgid "Suburban/urban transition"
+msgstr "শহরতলির/শহুরে রূপান্তর"
+
+msgid "City sky"
+msgstr "শহর"
+
+msgid "Inner-city sky"
+msgstr "শহরের ভিতরের আকাশ"
+
+msgid "Mare Imbrium"
+msgstr "বৃষ্টির সাগর"
+
+msgid "Mare Serenitatis"
+msgstr "প্রশান্তির সাগর"
+
+msgid "Mare Tranquillitatis"
+msgstr "প্রশান্তি সাগর"
+
+msgid "Mare Crisium"
+msgstr "মহা সংকট"
+
+msgid "Mare Fecunditatis"
+msgstr "উর্বরতার সাগর"
+
+msgid "Mare Nectaris"
+msgstr "অমৃত সাগর"
+
+msgid "Mare Nubium"
+msgstr "মেঘের সাগর"
+
+msgid "Oceanus Procellarum"
+msgstr "ঝড়ের মহাসাগর"
+
+msgid "Mare Frigoris"
+msgstr "শীতল সাগর"
+
+msgid "Mare Humorum"
+msgstr "হাস্যরসের সাগর"
+
+msgid "Mare Vaporum"
+msgstr "গ্রেট ভ্যাপোরাম"
+
+msgid "Apollo 11"
+msgstr "অ্যাপোলো 11"
+
+msgid "Apollo 15"
+msgstr "অ্যাপোলো 15"
+
+msgid "Apollo 17"
+msgstr "অ্যাপোলো 17"
+
+msgid "Moon occults %s"
+msgstr "চাঁদ %s জাদুবিদ্যা"
+
+msgid "From %s to %s, Moon %d° high%s"
+msgstr ""
+
+msgid " (not visible)"
+msgstr ""
+
+msgid "naked eye"
+msgstr "খালি চোখ"
+
+msgid "binoculars"
+msgstr "দূরবীন দিয়ে দৃশ্যমান"
+
+msgid "small telescope"
+msgstr "ছোট টেলিস্কোপ"
+
+msgid "telescope 150 mm+"
+msgstr "টেলিস্কোপ 150 মিমি+"
+
+msgid "Galaxy"
+msgstr "গ্যালাক্সি"
+
+msgid "Globular cluster"
+msgstr "সূর্যগ্রহণ"
+
+msgid "Open cluster"
+msgstr "ক্লাস্টার খুলুন"
+
+msgid "Planetary nebula"
+msgstr "গ্রহের নীহারিকা"
+
+msgid "Nebula"
+msgstr "নীহারিকা"
+
+msgid "Emission nebula"
+msgstr "নির্গমন নীহারিকা"
+
+msgid "Star cluster with nebula"
+msgstr "নীহারিকা সহ তারা ক্লাস্টার"
+
+msgid "Supernova remnant"
+msgstr "সুপারনোভা অবশিষ্টাংশ"
+
+msgid "Reflection nebula"
+msgstr "প্রতিফলন নীহারিকা"
+
+msgid "Star cloud"
+msgstr "তারার মেঘ"
+
+msgid "Double star"
+msgstr "ডাবল স্টার"
+
+msgid "Asterism"
+msgstr "নক্ষত্রবাদ"
+
+msgid "Naked eye and binoculars"
+msgstr "খালি চোখ এবং দূরবীন"
+
+msgid "Galaxies"
+msgstr "ছায়াপথ"
+
+msgid "Star clusters"
+msgstr "স্টার ক্লাস্টার"
+
+msgid "Nebulae"
+msgstr "নীহারিকা"
+
+msgid "Inner Oort cloud and Sedna"
+msgstr "ইনার ওর্ট ক্লাউড এবং সেডনা"
+
+msgid "Heliopause and Voyager probes"
+msgstr "হেলিওপজ এবং ভয়েজার প্রোব"
+
+msgid "Kuiper belt and dwarf planets"
+msgstr "কুইপার বেল্ট এবং বামন গ্রহ"
+
+msgid "Up to Pluto"
+msgstr "প্লুটো পর্যন্ত"
+
+msgid "Whole planetary system"
+msgstr "পুরো গ্রহ ব্যবস্থা"
+
+msgid "Inner planets"
+msgstr "অভ্যন্তরীণ গ্রহ"
+
+msgid "Close-up"
+msgstr "ক্লোজ-আপ"
+
+msgid "Bootes"
+msgstr "নৌকা"
+
+msgid "Aquila"
+msgstr "আকুইলা"
+
+msgid "Ursa Minor"
+msgstr "উর্সা মাইনর"
+
+msgid "Aldebaran"
+msgstr "অ্যালডেবারান"
+
+msgid "Regulus"
+msgstr "রেগুলাস"
+
+msgid "Spica"
+msgstr "স্পিকা"
+
+msgid "Antares"
+msgstr "আন্তারেস"
+
+msgid "Pollux"
+msgstr "পোলাক্স"
+
+msgid "Elnath"
+msgstr "এলনাথ"
+
+msgid "Mon"
+msgstr "সোম"
+
+msgid "Tue"
+msgstr "মঙ্গল"
+
+msgid "Wed"
+msgstr "বুধ"
+
+msgid "Thu"
+msgstr "বৃহ"
+
+msgid "Fri"
+msgstr "শুক্র"
+
+msgid "Sat"
+msgstr "শনি"
+
+msgid "Sun."
+msgstr "সূর্য"
+
+msgid "Jan"
+msgstr "জান"
+
+msgid "Feb"
+msgstr "ফেব্রুয়ারী"
+
+msgid "Mar"
+msgstr "মার"
+
+msgid "Apr"
+msgstr "এপ্রিল"
+
+msgid "May"
+msgstr "মে"
+
+msgid "Jun"
+msgstr "জুন"
+
+msgid "Jul"
+msgstr "জুল"
+
+msgid "Aug"
+msgstr "অগাস্ট"
+
+msgid "Sep"
+msgstr "সেপ্টেম্বর"
+
+msgid "Oct"
+msgstr "অক্টো"
+
+msgid "Nov"
+msgstr "নভেম্বর"
+
+msgid "Dec"
+msgstr "ডিসেম্বর"
+
+msgid "January"
+msgstr "জানুয়ারি"
+
+msgid "February"
+msgstr "ফেব্রুয়ারি"
+
+msgid "March"
+msgstr "মার্চ"
+
+msgid "April"
+msgstr "এপ্রিল"
+
+msgid "May."
+msgstr "মে."
+
+msgid "June"
+msgstr "জুন"
+
+msgid "July"
+msgstr "জুলাই"
+
+msgid "August"
+msgstr "আগস্ট"
+
+msgid "September"
+msgstr "সেপ্টেম্বর"
+
+msgid "October"
+msgstr "অক্টোবর"
+
+msgid "November"
+msgstr "নভেম্বর"
+
+msgid "December"
+msgstr "ডিসেম্বর"
+
+msgid "Tonight's sky, planets, events, space weather and news"
+msgstr "আজকের রাতের আকাশ, গ্রহ, ঘটনা, মহাকাশের আবহাওয়া এবং খবর"
+
+msgid "just above the horizon"
+msgstr "ঠিক দিগন্তের উপরে"
+
+msgid "about %s fists above the horizon (arm stretched)"
+msgstr "দিগন্তের উপরে প্রায় %s মুষ্টি (হাত প্রসারিত)"
+
+msgid "WHERE TO LOOK"
+msgstr "কোথায় তাকান"
+
+msgid "Times and magnitudes are approximate (a few minutes)."
+msgstr "সময় এবং মাত্রা আনুমানিক (কয়েক মিনিট)।"
+
+msgid "Sky: Bortle %d (%s), naked-eye limit mag %.1f"
+msgstr "আকাশ: বোর্টল %d (%s), খালি চোখে সীমা ম্যাগ %.1f"
+
+msgid "%s passes over at %s (max %d°), but it cannot be seen: daylight or Earth's shadow."
+msgstr "%s %s (সর্বোচ্চ %d°) অতিক্রম করে, কিন্তু এটি দেখা যায় না: দিনের আলো বা পৃথিবীর ছায়া।"
+
+msgid "Exit"
+msgstr "প্রস্থান করুন"
+
+msgid "%s is below the horizon"
+msgstr "%s দিগন্তের নীচে"
+
+msgid "Calculating..."
+msgstr "গণনা করা হচ্ছে..."
+
+msgid "Above the horizon: visible"
+msgstr "দিগন্তের উপরে: দৃশ্যমান"
+
+msgid "Below the horizon: hidden by the Earth"
+msgstr "দিগন্তের নীচে: পৃথিবীর দ্বারা লুকানো"
+
+msgid "OK details  •  ◄► view  •  MENU  •  INFO about  •  HELP"
+msgstr "ঠিক আছে বিশদ বিবরণ • ◄► দেখুন • তথ্য ক্যালেন্ডার • মেনু আরও৷"
+
+msgid "Kp: loading..."
+msgstr "Kp: লোড হচ্ছে..."
+
+msgid "Sun:  rises %s  -  sets %s"
+msgstr "সূর্য: উদয় %s - অস্ত %s"
+
+msgid "Moon: rises %s  -  sets %s"
+msgstr "চাঁদ: উঠছে %s - অস্ত %s"
+
+msgid "Moon: %s, %d%% lit"
+msgstr "চাঁদ: %s, %d%% লি"
+
+msgid "No events on this day."
+msgstr "এই দিনে কোন ঘটনা নেই।"
+
+msgid "Loading photos..."
+msgstr "ফটো লোড হচ্ছে..."
+
+msgid "Sky time"
+msgstr "আকাশ সময়"
+
+msgid "< Photo"
+msgstr "< ছবি"
+
+msgid "Photo >"
+msgstr "ছবি >"
 
 msgid "◄► day  •  CH+/- scroll"
 msgstr "◄► দিন • CH+/- স্ক্রোল"
 
+msgid "< Month"
+msgstr "< মাস"
+
+msgid "Month >"
+msgstr "মাস >"
+
+msgid "Arrows: day  •  CH+/- scroll"
+msgstr "তীরচিহ্ন: দিন • CH+/- স্ক্রোল"
+
+msgid "Now"
+msgstr "এখন"
+
+msgid "Play / Pause"
+msgstr "খেলা / বিরতি"
+
+msgid "Speed"
+msgstr "গতি"
+
+msgid "↑↓ scroll"
+msgstr "↑↓ স্ক্রোল"
+
+msgid "AstroSky - debug log"
+msgstr "AstroSky - ডিবাগ লগ"
+
+msgid "Type: %s  -  constellation: %s"
+msgstr "প্রকার: %s - নক্ষত্রপুঞ্জ: %s"
+
+msgid "Magnitude %.1f  -  apparent size %.0f' (the full Moon is 31')"
+msgstr "মাত্রা %.1f - আপাত আকার %.0f' (পূর্ণিমা 31')"
+
+msgid "Catalogue: %s"
+msgstr "ক্যাটালগ: %s"
+
+msgid "Best at %s: %s (%d°), %d° high"
+msgstr ""
+
+msgid "Above 20° from %s to %s"
+msgstr "%s থেকে %s পর্যন্ত 20° এর উপরে"
+
+msgid "Instrument: %s"
+msgstr "যন্ত্র: %s"
+
+msgid "Faint object: it needs a dark sky far from city lights and without the Moon."
+msgstr "ক্ষীণ বস্তু: এটি শহরের আলো থেকে দূরে এবং চাঁদ ছাড়া একটি অন্ধকার আকাশ প্রয়োজন।"
+
+msgid "Next photo"
+msgstr "পরের ছবি"
+
+msgid "Photos: NASA Image Library"
+msgstr "ছবি: নাসা ইমেজ লাইব্রেরি"
+
+msgid "Globe: the Earth at maximum eclipse. A solar eclipse can only be seen from the day side."
+msgstr "গ্লোব: সর্বোচ্চ গ্রহণের সময় পৃথিবী। একটি সূর্যগ্রহণ শুধুমাত্র দিনের দিক থেকে দেখা যায়।"
+
+msgid "A lunar eclipse is safe to watch with the naked eye."
+msgstr "একটি চন্দ্রগ্রহণ খালি চোখে দেখতে নিরাপদ।"
+
+msgid "Globe: the Earth at maximum eclipse. A lunar eclipse can be seen from the whole night side."
+msgstr "গ্লোব: সর্বোচ্চ গ্রহণের সময় পৃথিবী। সারা রাত থেকে চন্দ্রগ্রহণ দেখা যাবে।"
+
+msgid "next 5 years  •  OK details"
+msgstr "পরবর্তী 5 বছর • ঠিক আছে বিশদ বিবরণ"
+
+msgid "Tonight's sky, planets, events, satellites, eclipses,\nspace weather and astronomy news"
+msgstr "আজকের রাতের আকাশ, গ্রহ, ঘটনা, মহাকাশের আবহাওয়া এবং খবর"
+
+msgid "Scan a QR code with your phone camera.\nThank you for supporting free plugins for Enigma2!"
+msgstr "আপনার ফোনের ক্যামেরা দিয়ে একটি QR কোড স্ক্যান করুন।\nEnigma2 এর জন্য বিনামূল্যে প্লাগইন সমর্থন করার জন্য আপনাকে ধন্যবাদ!"
+
+msgid "Preparing your evening..."
+msgstr "তোমার সন্ধ্যার প্রস্তুতি নিচ্ছি..."
+
+msgid "From now"
+msgstr "এখন থেকে"
+
+msgid "Loading comet orbits from the Minor Planet Center..."
+msgstr "মাইনর প্ল্যানেট সেন্টার থেকে ধূমকেতুর কক্ষপথ লোড করা হচ্ছে..."
+
+msgid "brighter than magnitude 12  •  OK photos"
+msgstr "12 মাত্রার চেয়ে উজ্জ্বল • ঠিক আছে ফটো৷"
+
+msgid "Eyepieces: focal lengths in mm separated by commas, e.g. 25, 10, 6"
+msgstr "আইপিস: কমা দ্বারা পৃথক মিমি ফোকাল দৈর্ঘ্য, যেমন 25, 10, 6"
+
+msgid "Save"
+msgstr "সংরক্ষণ করুন"
+
+msgid "Cancel"
+msgstr "বাতিল করুন"
+
+msgid "Loading..."
+msgstr "লোড হচ্ছে..."
+
+msgid "OK details  •  data: The Space Devs"
+msgstr "ঠিক আছে বিবরণ • ডেটা: স্পেস ডেভস"
+
+msgid "source: Wikipedia"
+msgstr "সূত্র: উইকিপিডিয়া"
+
+msgid "Previous source"
+msgstr "আগের ফিড"
+
+msgid "Next source"
+msgstr "সমস্ত সূত্র"
+
+msgid "Today"
+msgstr "আজ"
+
+msgid "- 1 day"
+msgstr "- 1 দিন"
+
+msgid "+ 1 day"
+msgstr "+ 1 দিন"
+
+msgid "yellow = best near the terminator"
+msgstr "হলুদ = টার্মিনেটরের কাছে সেরা"
+
+msgid "BEST TONIGHT (near the terminator, long shadows):"
+msgstr "সেরা আজকের রাত (টার্মিনেটরের কাছে, লম্বা ছায়া):"
+
+msgid "Also lit:"
+msgstr "এছাড়াও আলোকিত:"
+
+msgid "Craters and mountains are most spectacular near the terminator, the line between day and night."
+msgstr "দিন এবং রাতের মধ্যবর্তী লাইন, টার্মিনেটরের কাছে ক্রেটার এবং পর্বতগুলি সবচেয়ে দর্শনীয়।"
+
+msgid "At full Moon there are no shadows: the bright ray systems of Tycho and Copernicus stand out."
+msgstr "পূর্ণিমায় কোন ছায়া নেই: টাইকো এবং কোপার্নিকাসের উজ্জ্বল রশ্মি সিস্টেমগুলি আলাদা।"
+
+msgid "North is up, as seen with the naked eye or binoculars. Telescopes may flip the image."
+msgstr "খালি চোখে বা দূরবীন দিয়ে দেখা যায়, উত্তর উপরে। টেলিস্কোপ ছবি উল্টাতে পারে।"
+
+msgid "%s: look %s at %s, it climbs to %d° in the %s at %s, disappears %s at %s. Magnitude %.1f%s"
+msgstr ""
+
+msgid "Satellites: visible passes"
+msgstr "উপগ্রহ: দৃশ্যমান পাস"
+
+msgid "Calculating passes (ISS, Tiangong, Hubble)..."
+msgstr "পাস গণনা করা হচ্ছে (ISS, Tiangong, Hubble)..."
+
+msgid "All passes"
+msgstr "সব পাস"
+
+msgid "ISS now"
+msgstr "এখন আইএসএস"
+
+msgid "next 3 days"
+msgstr "পরবর্তী 3 দিন"
+
+msgid "Tip: a fist at arm's length covers about 10° of sky."
+msgstr "টিপ: হাতের দৈর্ঘ্যে একটি মুষ্টি প্রায় 10° আকাশ জুড়ে।"
+
+msgid "AstroSky - Sky events"
+msgstr "AstroSky - আকাশ ঘটনা"
+
+msgid "today"
+msgstr "আজ"
+
+msgid "AstroSky - Space weather"
+msgstr "AstroSky - মহাকাশ আবহাওয়া"
+
+msgid "Loading data from NOAA SWPC and NASA..."
+msgstr "NOAA SWPC এবং NASA থেকে ডেটা লোড হচ্ছে..."
+
+msgid "Next image"
+msgstr "পরবর্তী চিত্র"
+
+msgid "AstroSky - News"
+msgstr "AstroSky - খবর"
+
+msgid "Previous feed"
+msgstr "আগের ফিড"
+
+msgid "Next feed"
+msgstr "পরবর্তী ফিড"
+
+msgid "Launches"
+msgstr "লঞ্চ করে"
+
+msgid "OK read"
+msgstr "ঠিক আছে পড়া"
+
+msgid "Upcoming launches"
+msgstr "আসন্ন লঞ্চ"
+
+msgid "Translate"
+msgstr "অনুবাদ করুন"
+
+msgid "Translating..."
+msgstr "গণনা করা হচ্ছে..."
+
+msgid "Original"
+msgstr "আসল"
+
+msgid "AstroSky - Live images"
+msgstr "AstroSky - লাইভ ইমেজ"
+
+msgid "Reload"
+msgstr "পুনরায় লোড করুন"
+
+msgid "AstroSky - Setup"
+msgstr "AstroSky - সেটআপ"
+
+msgid "YELLOW: search a city.  BLUE: detect position from internet (approximate).\nFor a precise position edit latitude/longitude, e.g. from Google Maps (right click on your balcony > copy coordinates).  Decimal degrees: 41.9028"
+msgstr "হলুদ: একটি শহর অনুসন্ধান করুন. নীল: ইন্টারনেট থেকে অবস্থান সনাক্ত করুন (আনুমানিক)।\nএকটি সুনির্দিষ্ট অবস্থানের জন্য অক্ষাংশ/দ্রাঘিমাংশ সম্পাদনা করুন, যেমন Google Maps থেকে (আপনার ব্যালকনিতে ডান ক্লিক করুন > স্থানাঙ্ক কপি করুন)। দশমিক ডিগ্রী: 41.9028"
+
+msgid "Search city"
+msgstr "শহর অনুসন্ধান করুন"
+
+msgid "Detect position"
+msgstr "অবস্থান সনাক্ত করুন"
+
+msgid "Detecting position..."
+msgstr "অবস্থান শনাক্ত করা হচ্ছে..."
+
+msgid "telescope"
+msgstr "টেলিস্কোপ দরকার"
+
+msgid "Sun"
+msgstr "সূর্য"
+
+msgid "Moon"
+msgstr "চাঁদ"
+
+msgid "Mercury"
+msgstr "বুধ"
+
+msgid "Venus"
+msgstr "শুক্র"
+
+msgid "Mars"
+msgstr "মঙ্গল"
+
+msgid "Jupiter"
+msgstr "বৃহস্পতি"
+
+msgid "Saturn"
+msgstr "শনি"
+
+msgid "Uranus"
+msgstr "ইউরেনাস"
+
+msgid "Neptune"
+msgstr "নেপচুন"
+
+msgid "Zenith"
+msgstr "জেনিথ"
+
+msgid "Nadir"
+msgstr "নাদির"
+
+msgid "Solar system (Sun at the centre)"
+msgstr "সৌরজগত (কেন্দ্রে সূর্য)"
+
+msgid "Satellites: ISS passes"
+msgstr "উপগ্রহ: আইএসএস পাস"
+
+msgid "Sky events list"
+msgstr "আকাশ ঘটনা তালিকা"
+
+msgid "My instrument and sky quality"
+msgstr "আমার যন্ত্র এবং আকাশ গুণ"
+
+msgid "Setup / position"
+msgstr "সেটআপ / অবস্থান"
+
+msgid "Complete guide"
+msgstr "সম্পূর্ণ গাইড"
+
+msgid "Show debug log"
+msgstr "ডিবাগ লগ দেখান"
+
+msgid "AstroSky menu"
+msgstr "AstroSky মেনু"
+
+msgid "First start: detecting your position..."
+msgstr "প্রথম শুরু: আপনার অবস্থান সনাক্ত করা..."
+
+msgid "Calculating positions for %s..."
+msgstr "%s এর জন্য অবস্থান গণনা করা হচ্ছে..."
+
+msgid "Updated %s  -  data: NOAA, NASA, Open-Meteo, 7Timer"
+msgstr "আপডেট করা হয়েছে %s - ডেটা: NOAA, NASA, Open-Meteor, 7Timer"
+
+msgid "Daylight %dh %02dm"
+msgstr "দিবালোক %dh %02dm"
+
+msgid "Kp %.1f - %s"
+msgstr ""
+
+msgid "EXCELLENT"
+msgstr "চমৎকার"
+
+msgid "Night rating: %s  -  clouds %d%%, humidity %d%%, %d°C"
+msgstr "রাতের রেটিং: %s - মেঘ %d%%, আর্দ্রতা %d%%, %d°C"
+
+msgid "No special events tonight"
+msgstr "আজ রাতে কোনো বিশেষ অনুষ্ঠান নেই"
+
+msgid "Active meteor showers: %s"
+msgstr "সক্রিয় উল্কাপাত: %s"
+
+msgid "Searching NASA photos: %s..."
+msgstr "NASA ফটোগুলি অনুসন্ধান করা হচ্ছে: %s..."
+
+msgid "Sky at %s"
+msgstr "%s এ আকাশ"
+
+msgid "No photos found"
+msgstr "কোন ফটো পাওয়া যায়নি"
+
+msgid "Astronomical calendar - %s %d"
+msgstr "জ্যোতির্বিজ্ঞানের ক্যালেন্ডার - %s %d"
+
+msgid "NAVIGATION: arrows move the map  •  OK back to list"
+msgstr "নেভিগেশন: তীর মানচিত্র সরান • ঠিক আছে তালিকায় ফিরে যান"
+
+msgid "▲▼ object  •  ◄► day  •  CH+/- or 1-8 zoom  •  OK navigate  •  INFO Earth"
+msgstr "▲▼ অবজেক্ট • ◄► দিন • CH+/- বা 1-8 জুম • ঠিক আছে নেভিগেট করুন • তথ্য আর্থ"
+
+msgid "Speed: %d days per step"
+msgstr "গতি: প্রতি ধাপে %d দিন"
+
+msgid "%.2f AU from Sun  -  %.2f AU from Earth (light %.1f min)  -  elong. %.0f° %s"
+msgstr "সূর্য থেকে %.2f AU - পৃথিবী থেকে %.2f AU (আলো %.1f মিনিট) - দীর্ঘ। %.0f° %s"
+
 msgid "☀ Sun this way"
 msgstr "☀ সূর্য এভাবে"
 
-#~ msgid "Earth's only natural satellite. Mean distance 384,400 km, diameter 3,474 km. Best observed near the terminator, around first and last quarter."
-#~ msgstr "পৃথিবীর একমাত্র প্রাকৃতিক উপগ্রহ। গড় দূরত্ব 384,400 কিমি, ব্যাস 3,474 কিমি। প্রথম এবং শেষ ত্রৈমাসিকের কাছাকাছি, টার্মিনেটরের কাছে সবচেয়ে ভাল পর্যবেক্ষণ করা হয়।"
+msgid "The log is empty"
+msgstr "লগ খালি"
 
-#~ msgid "Closest planet to the Sun. Only visible low in twilight, near greatest elongation."
-#~ msgstr "সূর্যের নিকটতম গ্রহ। শুধুমাত্র গোধূলিতে কম দৃশ্যমান, সর্বাধিক প্রসারণের কাছাকাছি।"
+msgid "Filter: %s"
+msgstr "ফিল্টার: %s"
 
-#~ msgid "The brightest planet. Shows phases like the Moon in a small telescope."
-#~ msgstr "উজ্জ্বলতম গ্রহ। একটি ছোট টেলিস্কোপে চাঁদের মতো পর্যায়গুলি দেখায়।"
+msgid "No objects"
+msgstr "অবজেক্ট"
 
-#~ msgid "The red planet. Its apparent size changes a lot: best around opposition."
-#~ msgstr "লাল গ্রহ। এর আপাত আকার অনেক পরিবর্তন: বিরোধিতার চারপাশে সেরা।"
+msgid "NEVER look at the Sun without certified eclipse glasses or a solar filter!"
+msgstr "প্রত্যয়িত গ্রহন চশমা বা সৌর ফিল্টার ছাড়া কখনই সূর্যের দিকে তাকাবেন না!"
 
-#~ msgid "Largest planet. Even binoculars show the four Galilean moons; a telescope shows cloud belts and the Great Red Spot."
-#~ msgstr "সবচেয়ে বড় গ্রহ। এমনকি দূরবীন চারটি গ্যালিলিয়ান চাঁদ দেখায়; একটি টেলিস্কোপ ক্লাউড বেল্ট এবং গ্রেট রেড স্পট দেখায়।"
+msgid "During totality the Moon turns copper red."
+msgstr "সামগ্রিকতার সময় চাঁদ তামাটে লাল হয়ে যায়।"
 
-#~ msgid "The ringed planet. Rings visible at 30x; Titan visible as a star nearby."
-#~ msgstr "বৃত্তাকার গ্রহ। 30x এ দৃশ্যমান রিং; টাইটান কাছাকাছি একটি তারকা হিসাবে দৃশ্যমান।"
+msgid "Do you like AstroSky? Buy me a coffee"
+msgstr "আপনি AstroSky পছন্দ করেন? আমাকে একটা কফি কিনে দাও"
 
-#~ msgid "Ice giant at the edge of naked-eye visibility (mag ~5.7). Binoculars show it as a star."
-#~ msgstr "খালি চোখে দৃশ্যমানতার প্রান্তে বরফের দৈত্য (mag ~5.7)। বাইনোকুলার এটি একটি তারকা হিসাবে দেখায়।"
+msgid "From sunset"
+msgstr "সূর্যাস্ত থেকে"
 
-#~ msgid "Outermost planet, mag ~7.8: needs binoculars or a telescope and a finder chart."
-#~ msgstr "সবচেয়ে বাইরের গ্রহ, ম্যাগ ~7.8: দূরবীন বা টেলিস্কোপ এবং একটি ফাইন্ডার চার্ট প্রয়োজন।"
+msgid "Nothing high enough tonight with this instrument."
+msgstr "এই যন্ত্রের সাথে আজ রাতে যথেষ্ট উচ্চ কিছুই নেই।"
+
+msgid "below the horizon"
+msgstr ""
+
+msgid "No comet brighter than magnitude 12 at the moment."
+msgstr "এই মুহূর্তে 12 মাত্রার চেয়ে উজ্জ্বল কোনো ধূমকেতু নেই।"
+
+msgid "perihelion in %d days"
+msgstr "%d দিনে"
+
+msgid "perihelion %d days ago"
+msgstr "%d দিনে"
+
+msgid "Instrument used for the suggestions"
+msgstr "পরামর্শের জন্য ব্যবহৃত যন্ত্র"
+
+msgid "Telescope aperture (mm)"
+msgstr "টেলিস্কোপ দরকার"
+
+msgid "Telescope focal length (mm)"
+msgstr "টেলিস্কোপ ফোকাল দৈর্ঘ্য (মিমি)"
+
+msgid "Eyepieces (mm)"
+msgstr "আইপিস (মিমি)"
+
+msgid "Eyepiece apparent field (°)"
+msgstr "আইপিস আপাত ক্ষেত্র (°)"
+
+msgid "Binoculars"
+msgstr "দূরবীন দিয়ে দৃশ্যমান"
+
+msgid "Sky quality (Bortle)"
+msgstr "আকাশের গুণমান (বোর্টল)"
+
+msgid "TELESCOPE %d mm  f/%.1f"
+msgstr "টেলিস্কোপ %d মিমি f/%.1f"
+
+msgid "Collects %.0f times more light than the eye"
+msgstr "চোখের চেয়ে %.0f গুণ বেশি আলো সংগ্রহ করে"
+
+msgid "Faintest star: about magnitude %.1f"
+msgstr "ক্ষীণতম তারা: প্রায় %.1f মাত্রা"
+
+msgid "Resolving power: %.1f arcseconds"
+msgstr "সমাধান করার ক্ষমতা: %.1f আর্কসেকেন্ড"
+
+msgid "Useful magnification: from %.0fx to %.0fx"
+msgstr "দরকারী বিবর্ধন: %.0fx থেকে %.0fx পর্যন্ত"
+
+msgid "  (too high: blurry image)"
+msgstr ""
+
+msgid "With the instrument chosen above you can look for objects down to magnitude %.1f."
+msgstr "উপরে নির্বাচিত যন্ত্রের সাহায্যে আপনি %.1f মাত্রার অবজেক্টগুলি দেখতে পারেন।"
+
+msgid "No space events found for today."
+msgstr "এই দিনে কোন ঘটনা নেই।"
+
+msgid "Loading %s..."
+msgstr "%s লোড হচ্ছে..."
+
+msgid "No pictures"
+msgstr "কোনো ছবি নেই"
+
+msgid "Moon: %s, %d%% lit, %.1f days"
+msgstr ""
+
+msgid "Only visible"
+msgstr "শুধুমাত্র দৃশ্যমান"
+
+msgid "No visible passes in the next 3 days. GREEN shows all passes."
+msgstr "পরবর্তী 3 দিনের মধ্যে কোনও দৃশ্যমান পাস নেই৷ সবুজ সব পাস দেখায়।"
+
+msgid "Not well placed tonight"
+msgstr "আজ রাতে ভাল স্থাপন করা হয় না"
+
+msgid "Rise:        %s"
+msgstr "উত্থান: %s"
+
+msgid "Transit:     %s"
+msgstr "ট্রানজিট: %s"
+
+msgid "Set:         %s"
+msgstr "সেট: %s"
+
+msgid "Best view:   %s at %.0f° %s"
+msgstr "সেরা ভিউ: %s এ %.0f° %s"
+
+msgid "Magnitude:   %.1f"
+msgstr "মাত্রা: %.1f"
+
+msgid "Illuminated: %d%%"
+msgstr "আলোকিত: %d%%"
+
+msgid "Distance:    %s"
+msgstr "দূরত্ব: %s"
+
+msgid "Elongation:  %.1f° %s"
+msgstr "প্রসারণ: %.1f° %s"
+
+msgid "RA / Dec:    %02dh %02dm  /  %+.1f°"
+msgstr "RA / ডিসেম্বর: %02dh %02dm / %+.1f°"
+
+msgid "Constellation (approx.): %s"
+msgstr "নক্ষত্রপুঞ্জ (প্রায়): %s"
+
+msgid "next %s days"
+msgstr "পরবর্তী %s দিন"
+
+msgid "No events"
+msgstr "কোনো ঘটনা নেই"
+
+msgid "in %d days"
+msgstr "%d দিনে"
+
+msgid "GEOMAGNETIC ACTIVITY"
+msgstr "জিওম্যাগনেটিক ক্রিয়াকলাপ"
+
+msgid "SOLAR WIND"
+msgstr "সোলার উইন্ড"
+
+msgid "SOLAR FLARES (last 7 days)"
+msgstr "সোলার ফ্লেয়ার (গত ৭ দিন)"
+
+msgid "NEAR-EARTH ASTEROIDS (next 3 days)"
+msgstr "পৃথিবীর কাছাকাছি গ্রহাণু (পরবর্তী 3 দিন)"
+
+msgid "LD = lunar distance (384,400 km)"
+msgstr "LD = চন্দ্র দূরত্ব (384,400 কিমি)"
+
+msgid "News - latest from all sources"
+msgstr "খবর - সব উৎস থেকে সর্বশেষ"
+
+msgid "Loading all feeds..."
+msgstr "সমস্ত ফিড লোড হচ্ছে..."
+
+msgid "News - %s"
+msgstr "খবর - %s"
+
+msgid "No items"
+msgstr "কোনো আইটেম নেই"
+
+msgid "Feed not available: %s"
+msgstr "ফিড উপলব্ধ নেই: %s"
+
+msgid "City name"
+msgstr "শহরের নাম"
+
+msgid "Latitude (N +, S -)"
+msgstr "অক্ষাংশ (N +, S -)"
+
+msgid "Longitude (E +, W -)"
+msgstr "দ্রাঘিমাংশ (E +, W -)"
+
+msgid "Minimum altitude for 'visible'"
+msgstr "'দৃশ্যমান' এর জন্য সর্বনিম্ন উচ্চতা"
+
+msgid "Events: days ahead"
+msgstr "ঘটনা: সামনের দিন"
+
+msgid "Default news feed"
+msgstr "ডিফল্ট নিউজ ফিড"
+
+msgid "Use 7Timer seeing forecast"
+msgstr "পূর্বাভাস দেখে 7টাইমার ব্যবহার করুন"
+
+msgid "Show constellation lines"
+msgstr "নক্ষত্র রেখা দেখান"
+
+msgid "Translate news automatically"
+msgstr "স্বয়ংক্রিয়ভাবে সংবাদ অনুবাদ করুন"
+
+msgid "Pop-up alerts while watching TV"
+msgstr "টিভি দেখার সময় পপ-আপ সতর্কতা"
+
+msgid "  Alert for visible ISS / satellite passes"
+msgstr ""
+
+msgid "  Minutes before the pass"
+msgstr ""
+
+msgid "  Alert for geomagnetic storms (aurora)"
+msgstr ""
+
+msgid "  Alert for tonight's sky events"
+msgstr ""
+
+msgid "  Time of the evening alert"
+msgstr ""
+
+msgid "Show in extensions menu (restart GUI)"
+msgstr "এক্সটেনশন মেনুতে দেখান (GUI পুনরায় চালু করুন)"
+
+msgid "City"
+msgstr "শহর"
+
+msgid "No city found"
+msgstr "কোন শহর খুঁজে পাওয়া যায় নি"
+
+msgid "Select your location"
+msgstr "আপনার অবস্থান নির্বাচন করুন"
+
+msgid "All sources"
+msgstr "সমস্ত সূত্র"
+
+msgid "automatic (light-pollution atlas)"
+msgstr "স্বয়ংক্রিয় (আলো-দূষণ এটলাস)"
+
+msgid "Error: %s"
+msgstr "ত্রুটি: %s"
+
+msgid "%s: look %s (%d°), %d° high"
+msgstr "%s: দেখুন %s (%d°), %d° উঁচু"
+
+msgid "NOW %s"
+msgstr "এখন %s"
+
+msgid "Sky now (%s). Above the horizon: %s"
+msgstr "আকাশ এখন (%s)। দিগন্তের উপরে: %s"
+
+msgid "MOON"
+msgstr "চাঁদ"
+
+msgid "SUN (live SDO)"
+msgstr "সান (লাইভ এসডিও)"
+
+msgid "Dark sky from %s to %s  (%dh %02dm)"
+msgstr "%s থেকে %s পর্যন্ত অন্ধকার আকাশ (প্রকৃত অন্ধকারের %dh %02dm)"
+
+msgid "GOOD"
+msgstr "ভাল"
+
+msgid "  -  seeing %.0f/8"
+msgstr ""
+
+msgid "Sky conditions not available"
+msgstr "আকাশের অবস্থা উপলব্ধ নয়"
+
+msgid "Loading sky conditions..."
+msgstr "আকাশের অবস্থা লোড হচ্ছে..."
+
+msgid "TONIGHT: %s"
+msgstr "আজ রাতে: %s"
+
+msgid "OBJECT OF THE NIGHT: %s, mag %.1f, %s %d° at %s - %s"
+msgstr "রাতের উদ্দেশ্য: %s, ম্যাগ %.1f, %s %d° এ %s - %s"
+
+msgid "Object"
+msgstr "অবজেক্ট"
+
+msgid "Rise"
+msgstr "উত্থান"
+
+msgid "Set"
+msgstr "সেট"
+
+msgid "Mag"
+msgstr "ম্যাগ"
+
+msgid "Best view"
+msgstr "সেরা দৃশ্য"
+
+msgid "Tonight"
+msgstr "আজ রাতে"
+
+msgid "Visible %s-%s"
+msgstr "দৃশ্যমান %s-%s"
+
+msgid "Below horizon"
+msgstr "দিগন্তের নিচে"
+
+msgid "Too low / twilight"
+msgstr "খুব কম / গোধূলি"
+
+msgid "OK: open the day with sky map and photos"
+msgstr "ঠিক আছে: আকাশের মানচিত্র এবং ফটো দিয়ে দিনটি খুলুন"
+
+msgid "Earth"
+msgstr "পৃথিবী"
+
+msgid "Zoom %d/8: %s"
+msgstr "জুম %d/8: %s"
+
+msgid "  -  bar = 1 AU"
+msgstr ""
+
+msgid "Moon\n%s km"
+msgstr "চাঁদ\n%s কিমি"
+
+msgid "Help"
+msgstr "সাহায্য"
+
+msgid "VISIBLE FROM %s"
+msgstr "%s থেকে দৃশ্যমান"
+
+msgid "Type here: %s"
+msgstr "এখানে টাইপ করুন: %s"
+
+msgid "Begins %s  -  maximum %s  -  ends %s"
+msgstr "%s থেকে শুরু হয় - সর্বোচ্চ %s - শেষ হয় %s এ"
+
+msgid "Magnitude %.2f: %d%% of the Sun's disc covered"
+msgstr "মাত্রা %.2f: সূর্যের ডিস্কের %d%% আবৃত"
+
+msgid "At maximum the Sun is %d° high, towards %s"
+msgstr "সর্বাধিক সূর্য %d° উচ্চ, %s এর দিকে"
+
+msgid "Not visible from %s."
+msgstr ""
+
+msgid "VISIBLE FROM %s: the Moon is %d° high at maximum."
+msgstr "%s থেকে দৃশ্যমান: চাঁদ সর্বোচ্চ %d° উচ্চ।"
+
+msgid "Not visible from %s: the Moon is below the horizon at maximum."
+msgstr "%s থেকে দৃশ্যমান নয়: চাঁদ সর্বোচ্চ দিগন্তের নীচে।"
+
+msgid "Penumbral: only a slight darkening of the Moon, hard to notice."
+msgstr "Penumbral: চাঁদের সামান্য অন্ধকার, লক্ষ্য করা কঠিন।"
+
+msgid "AUTHOR"
+msgstr "লেখক"
+
+msgid "CALCULATIONS (everything runs on the receiver)"
+msgstr "গণনা (সবকিছু রিসিভারে চলে)"
+
+msgid "Sun, Moon and planets: algorithms of Paul Schlyter and Jean Meeus"
+msgstr "সূর্য, চাঁদ এবং গ্রহ: পল স্লাইটার এবং জিন মিউসের অ্যালগরিদম"
+
+msgid "Satellites: SGP4 by Brandon Rhodes (MIT licence)"
+msgstr "উপগ্রহ: ব্র্যান্ডন রোডস দ্বারা SGP4 (MIT লাইসেন্স)"
+
+msgid "Messier catalogue: OpenNGC by Mattia Verga (CC-BY-SA 4.0)"
+msgstr "মেসিয়ার ক্যাটালগ: Mattia Verga দ্বারা OpenNGC (CC-BY-SA 4.0)"
+
+msgid "ONLINE DATA"
+msgstr "অনলাইন ডেটা"
+
+msgid "IMAGES"
+msgstr "ছবি"
+
+msgid "Moon phases: NASA Scientific Visualization Studio"
+msgstr "চাঁদের পর্যায়: নাসা সায়েন্টিফিক ভিজ্যুয়ালাইজেশন স্টুডিও"
+
+msgid "Planet icons: Astronomy plugin"
+msgstr "গ্রহের আইকন: জ্যোতির্বিদ্যা প্লাগইন"
+
+msgid "Press HELP in any screen for its guide."
+msgstr "গাইডের জন্য যেকোনো স্ক্রিনে HELP টিপুন।"
+
+msgid "  (exit pupil larger than the eye)"
+msgstr ""
+
+msgid "Eyepiece %g mm: %.0fx, field %.2f° (%.0f'), exit pupil %.1f mm%s"
+msgstr "আইপিস %g মিমি: %.0fx, ক্ষেত্র %.2f° (%.0f'), প্রস্থান ছাত্র %.1f মিমি%s"
+
+msgid "With the %g mm eyepiece the full Moon (0.5°) %s."
+msgstr "%g মিমি আইপিস দিয়ে পূর্ণিমা (0.5°) %s।"
+
+msgid "BINOCULARS %sx%s: field about %.1f°, faintest star about magnitude %.1f"
+msgstr "বাইনোকুলার %sx%s: ক্ষেত্র প্রায় %.1f°, ক্ষীণতম তারকা %.1f মাত্রার"
+
+msgid " - brighter than Jupiter!"
+msgstr ""
+
+msgid "The ISS is now over latitude %.1f°, longitude %.1f°, at %.0f km altitude, travelling at about 27,600 km/h."
+msgstr "ISS এখন অক্ষাংশ %.1f°, দ্রাঘিমাংশ %.1f°, %.0f কিমি উচ্চতায়, প্রায় 27,600 কিমি/ঘন্টা বেগে ভ্রমণ করছে।"
+
+msgid "Geomagnetic storm: Kp %.1f. %s"
+msgstr "ভূ-চৌম্বকীয় ঝড়: Kp %.1f. %s"
+
+msgid "Kp index now: %.1f  -  %s"
+msgstr "Kp সূচক এখন: %.1f - %s"
+
+msgid "Last 24h: "
+msgstr ""
+
+msgid "Forecast max next 24h: Kp %.0f  -  %s"
+msgstr "পরবর্তী 24 ঘণ্টার সর্বোচ্চ পূর্বাভাস: Kp %.0f - %s"
+
+msgid "Solar flux F10.7: %s sfu"
+msgstr "সোলার ফ্লাক্স F10.7: %s sfu"
+
+msgid "Some sources unavailable: %s"
+msgstr "কিছু উৎস অনুপলব্ধ: %s"
+
+msgid "Searching %s..."
+msgstr "%s অনুসন্ধান করা হচ্ছে..."
+
+msgid "Location set: %s (%.4f, %.4f)"
+msgstr "অবস্থান সেট: %s (%.4f, %.4f)"
+
+msgid "Invalid coordinates"
+msgstr "অবৈধ স্থানাঙ্ক"
+
+msgid "Best at %s: %s, %d° high"
+msgstr "%s এ সেরা: %s, %d° উচ্চ"
+
+msgid "%d%% lit, %.1f days"
+msgstr "%d%% lit, %.1f দিন"
+
+msgid "Distance %s km"
+msgstr "দূরত্ব %s কিমি"
+
+msgid "Sunset %s"
+msgstr "সূর্যাস্ত %s"
+
+msgid "Sunrise %s"
+msgstr "সূর্যোদয় %s"
+
+msgid "FAIR"
+msgstr ""
+
+msgid "POOR"
+msgstr "দরিদ্র"
+
+msgid "%s active"
+msgstr "%s সক্রিয়"
+
+msgid "%s visible at %s from %s, mag %.1f"
+msgstr "%s %s থেকে %s এ দৃশ্যমান, ম্যাগ %.1f"
+
+msgid "Best visibility: %s, %s %d° high"
+msgstr "সেরা দৃশ্যমানতা: %s, %s %d° উচ্চ"
+
+msgid "+%d more"
+msgstr "+%d আরো"
+
+msgid "Earth - you are here"
+msgstr "পৃথিবী - তুমি এখানে"
+
+msgid "Rise %s  Set %s  -  best %s %d° %s"
+msgstr "উত্থান %s সেট %s - সেরা %s %d° %s"
+
+msgid "Rise %s  Set %s  -  visible %s-%s, best %s %d° %s"
+msgstr "উত্থান %s সেট %s - দৃশ্যমান %s-%s, সেরা %s %d° %s"
+
+msgid "Rise %s  Set %s  -  not visible tonight"
+msgstr "উঠুন %s সেট করুন %s - আজ রাতে দেখা যাবে না"
+
+msgid "mag %.1f"
+msgstr "%.1f হতে পারে"
+
+msgid "%.2f AU from Sun  -  %.2f AU from Earth  -  elong. %.0f°"
+msgstr "সূর্য থেকে %.2f AU - পৃথিবী থেকে %.2f AU - দীর্ঘ। %.0f°"
+
+msgid "Too close to the Sun"
+msgstr "সূর্যের খুব কাছাকাছি"
+
+msgid "  (space probe)"
+msgstr ""
+
+msgid "about %.0f AU from the Sun (%.1f light hours)"
+msgstr "সূর্য থেকে প্রায় %.0f AU (%.1f আলোক ঘন্টা)"
+
+msgid "Approximate position, travelling %.1f AU per year"
+msgstr "আনুমানিক অবস্থান, প্রতি বছর %.1f AU ভ্রমণ"
+
+msgid "space weather, aurora"
+msgstr "মহাকাশ আবহাওয়া"
+
+msgid "live Sun images"
+msgstr "লাইভ ইমেজ"
+
+msgid "asteroids, photos"
+msgstr "গ্রহাণু, ছবি"
+
+msgid "asteroids and dwarf planets"
+msgstr "কুইপার বেল্ট এবং বামন গ্রহ"
+
+msgid "satellite orbits"
+msgstr "স্যাটেলাইট কক্ষপথ"
+
+msgid "clouds and seeing"
+msgstr "মেঘ এবং দেখা"
+
+msgid "rocket launches"
+msgstr "আসন্ন লঞ্চ"
+
+msgid "news"
+msgstr "খবর"
+
+msgid "Magnitude %.1f (comet brightness forecasts are uncertain)  -  instrument: %s"
+msgstr "মাত্রা %.1f (ধূমকেতুর উজ্জ্বলতার পূর্বাভাস অনিশ্চিত) - যন্ত্র: %s"
+
+msgid "%.2f AU from the Sun, %.2f AU from Earth, %.0f° from the Sun"
+msgstr "সূর্য থেকে %.2f AU - পৃথিবী থেকে %.2f AU - দীর্ঘ। %.0f°"
+
+msgid " - as bright as a bright star"
+msgstr ""
+
+msgid "Tonight in the sky:"
+msgstr "আজ রাতে আকাশে:"
+
+msgid "At best time %s"
+msgstr "সেরা সময়ে %s"
+
+msgid "Speed: %s km/s"
+msgstr "গতি: %s কিমি/সেকেন্ড"
+
+msgid "Bz: %s nT  (negative = favours aurora)"
+msgstr "Bz: %s nT (নেতিবাচক = অরোরার পক্ষে)"
+
+msgid "%s  -  %.1f LD  -  ~%d m  -  %d km/h%s"
+msgstr "%s - %.1f LD - ~%d m - %d km/h%s৷"
+
+msgid "You are here: %s  %.2f°, %.2f°"
+msgstr "আপনি এখানে আছেন: %s %.2f°, %.2f°৷"
+
+msgid "Here it is now %s"
+msgstr "এখানে এখন %s"
+
+msgid "Sun at the zenith over %.1f°, %.1f°"
+msgstr "সূর্য %.1f°, %.1f° এর উপরে শীর্ষস্থানে"
+
+msgid "Moon at the zenith over %.1f°, %.1f°"
+msgstr "%.1f°, %.1f° এর উপরে শীর্ষে চাঁদ"
+
+msgid "%s  %.2f°, %.2f°"
+msgstr "%s %.2f°, %.2f°"
+
+msgid "%.3f AU from the Sun  -  light %.1f min"
+msgstr "সূর্য থেকে %.3f AU - আলো %.1f মিনিট"
+
+msgid "%s km from Earth  -  %d%% lit"
+msgstr "পৃথিবী থেকে %s কিমি - %d%% লিটার"
+
+msgid "  (dwarf planet)"
+msgstr ""
+
+msgid "  (asteroid)"
+msgstr ""
+
+msgid "Visible with binoculars"
+msgstr "দূরবীন দিয়ে দৃশ্যমান"
+
+msgid "Telescope needed"
+msgstr "টেলিস্কোপ দরকার"
+
+msgid "visible from here"
+msgstr "এখান থেকে দৃশ্যমান"
+
+msgid "not visible from here"
+msgstr "দৃশ্যমান নয়"
+
+msgid "%.2f AU from Earth"
+msgstr ""
+
+msgid "fits in the field"
+msgstr "মাঠে ফিট করে"
+
+msgid "does not fit in the field"
+msgstr "মাঠে মানায় না"
+
+msgid "%s %s → max %d° %s → %s %s"
+msgstr "%s %s → সর্বোচ্চ %d° %s → %s %s"
+
+msgid "not visible"
+msgstr "দৃশ্যমান নয়"
+
+msgid "In %d minutes: %s"
+msgstr "%d মিনিটের মধ্যে: %s"
+
+msgid "day"
+msgstr "দিন"
+
+msgid "night"
+msgstr "রাত"
+
+msgid "%s passes over"
+msgstr "%s পেরিয়ে গেছে"
+
+msgid "visible, mag %.1f"
+msgstr "দৃশ্যমান, ম্যাগ %.1f"
+
+msgid "sky too bright"
+msgstr "আকাশ খুব উজ্জ্বল"
+
+msgid "Orbit: %s"
+msgstr "ফিল্টার: %s"
+
+msgid "Sky events"
+msgstr "আকাশ ঘটনা তালিকা"
+
+msgid "No visible passes in the next 3 days."
+msgstr "পরবর্তী 3 দিনের মধ্যে কোনও দৃশ্যমান পাস নেই৷ সবুজ সব পাস দেখায়।"
+
+msgid "Dark sky from %s to %s"
+msgstr "%s থেকে %s পর্যন্ত অন্ধকার আকাশ"
+
+msgid "Object of the night"
+msgstr "রাতের বস্তু"
+
+msgid "Earth's only natural satellite. Mean distance 384,400 km, diameter 3,474 km. Best observed near the terminator, around first and last quarter."
+msgstr ""
+
+msgid "Closest planet to the Sun. Only visible low in twilight, near greatest elongation."
+msgstr ""
+
+msgid "The brightest planet. Shows phases like the Moon in a small telescope."
+msgstr ""
+
+msgid "The red planet. Its apparent size changes a lot: best around opposition."
+msgstr ""
+
+msgid "Largest planet. Even binoculars show the four Galilean moons; a telescope shows cloud belts and the Great Red Spot."
+msgstr ""
+
+msgid "The ringed planet. Rings visible at 30x; Titan visible as a star nearby."
+msgstr ""
+
+msgid "Ice giant at the edge of naked-eye visibility (mag ~5.7). Binoculars show it as a star."
+msgstr ""
+
+msgid "Outermost planet, mag ~7.8: needs binoculars or a telescope and a finder chart."
+msgstr ""
+
