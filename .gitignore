@@ -221,3 +221,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+usr/lib/enigma2/python/Plugins/Extensions/AstroSky/locale/translation_cache.json
+usr/lib/enigma2/python/Plugins/Extensions/AstroSky/translation_cache.json
