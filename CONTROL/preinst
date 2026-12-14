@@ -1,0 +1,11 @@
+#!/bin/sh
+echo "Checking for an older version of AstroSky in the system..."
+if [ -d /usr/lib/enigma2/python/Plugins/Extensions/AstroSky ]
+then
+rm -rf /usr/lib/enigma2/python/Plugins/Extensions/AstroSky > /dev/null 2>&1
+echo "An older version of AstroSky was found and removed"
+echo "Proceeding to installation..."
+else
+echo "AstroSky was not found in the system"
+fi
+exit 0

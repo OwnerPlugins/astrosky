@@ -1,0 +1,11 @@
+Package: enigma2-plugin-extensions-astrosky
+Version: 1.0
+Section: extra
+OE: 2.0
+License: *
+Priority: optional
+Architecture: all
+Maintainer: @lululla
+Description: AstroSky for Enigma2 - hybrid HD/FHD/WQHD skin
+Source: enigma2-plugin-extensions-astrosky
+Homepage: www.tivustream.com
