@@ -1,6 +1,6 @@
 <h1 align="center">🔭 AstroSky – Astronomy for Enigma2
 
-![Version](https://img.shields.io/badge/version-1.0-blue)
+![Version](https://img.shields.io/badge/version-1.1-blue)
 [![Enigma2](https://img.shields.io/badge/Enigma2-Plugin-ff6600.svg)](https://www.enigma2.net)
 ![Python](https://img.shields.io/badge/Python3-only-orange.svg)
 ![Skin](https://img.shields.io/badge/skin-HD%20%7C%20FHD%20%7C%20WQHD-9cf)
@@ -97,6 +97,7 @@ Internet is used only for live data (weather, space weather, news, pictures, orb
 
 ### Solar system
 - Navigable map with the Sun in the centre: **zoom 1–8** (from the Oort cloud to a close-up), panning, animation
+- **Live mode**: the list follows the real clock every second – altitude and azimuth in your sky, distance in km, light time
 - Asteroids, dwarf planets (JPL data) and the Voyager / New Horizons probes
 - Detailed list with planet icons and a **green/red eye** for tonight's visibility
 - Earth–Moon system and the whole Earth
@@ -113,6 +114,7 @@ Internet is used only for live data (weather, space weather, news, pictures, orb
 - **HELP** key on every screen, complete guide in the menu
 - **Web page** in OpenWebif
 - Automatic position from the internet, city search or exact coordinates
+- **Automatic updates** from GitHub: daily check, install the new version from the About screen (INFO → YELLOW)
 
 ---
 
@@ -130,6 +132,14 @@ opkg install --force-reinstall /tmp/enigma2-plugin-extensions-astrosky_*_all.ipk
 ```
 
 Restart the GUI after the installation.
+
+### Updates
+From version 1.1 AstroSky updates itself: open **INFO (About)** – if a new version is on GitHub,
+**YELLOW** installs it and restarts the GUI. A daily check shows a pop-up when a new version is out
+(Setup → *Check for updates automatically*). The receiver needs `ca-certificates` for the secure download.
+
+### What's new in 1.1
+See **[CHANGES.txt](CHANGES.txt)**.
 
 ---
 
@@ -156,6 +166,8 @@ Every screen has its own **HELP** page. The complete guide is also online: **[GU
 - **Sky quality (Bortle)**: automatic or manual
 - **My instrument**: telescope, eyepieces and binoculars
 - **Alerts**: ISS passes, geomagnetic storms, evening summary
+- **Solar system live refresh**: every second (default) up to every 5 minutes, or off
+- **Automatic update check** (daily)
 - Constellation lines, news feed, automatic translation
 
 Debug log: `/home/root/logs/AstroSky.log` (or `/tmp/AstroSky/` if the folder does not exist).

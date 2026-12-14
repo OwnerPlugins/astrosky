@@ -135,9 +135,10 @@ The same guide is inside the plugin: press **HELP** on any screen, or open **MEN
 
 - UP/DOWN: choose an object (the map centres on it from zoom 6)
 - LEFT/RIGHT: one day back / forward
+- GREEN: back to now and to live mode. In live mode the numbers of the list follow the real clock (Setup: Solar system: live refresh, default every second): altitude and azimuth in your sky, distance in km and light time. The map is redrawn once a minute.
 - OK: navigation mode - the arrows move the map; OK again to go back to the list
 - INFO: Earth-Moon system, then the whole Earth
-- GREEN: now  -  YELLOW: play/pause the animation  -  BLUE: animation speed
+- YELLOW: play/pause the animation  -  BLUE: animation speed
 
 ## Satellites
 
@@ -289,9 +290,11 @@ The same guide is inside the plugin: press **HELP** on any screen, or open **MEN
 - Default news feed: the source opened first in the news.
 - Use 7Timer seeing forecast: adds seeing and transparency to the night rating.
 - Show constellation lines: the figures in the sky dome.
+- Solar system: live refresh: how often the numbers of the solar system list follow the real clock (off, every second up to every 5 minutes).
 - Sky quality (Bortle): automatic from the atlas or chosen by you.
 - Translate news automatically: articles are translated into the language of the receiver.
 - Pop-up alerts: see the Alerts page of this guide.
+- Check for updates automatically: once a day AstroSky looks for a new version on GitHub and tells you with a pop-up.
 - Show in extensions menu: AstroSky also in the blue-button menu (needs a GUI restart).
 
 **KEYS**
@@ -316,6 +319,16 @@ The same guide is inside the plugin: press **HELP** on any screen, or open **MEN
 ## About AstroSky
 
 - Version, author, credits for the data and the calculations, and the QR codes to support the development.
+
+**UPDATES**
+
+- When the screen opens AstroSky checks GitHub for a newer version. If there is one, it shows what is new and YELLOW installs it: only the plugin folder is replaced, then the GUI restarts.
+- AstroSky also checks once a day by itself and shows a pop-up when a new version is out (Setup: Check for updates automatically).
+- The receiver needs the CA certificates for the secure download: opkg install ca-certificates
+
+**KEYS**
+
+- GREEN: check now  -  YELLOW: install the new version  -  UP/DOWN: scroll the credits  -  OK/EXIT: back
 
 ## Debug log
 

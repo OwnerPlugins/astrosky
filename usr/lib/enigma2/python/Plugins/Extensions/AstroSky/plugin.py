@@ -51,6 +51,7 @@ cfg.event_days = ConfigSelection(default="60", choices=[("30", "30"), ("60", "60
 cfg.feed = ConfigSelection(default="all", choices=[("all", _("All sources"))] + [(str(i), n) for i, (n, u) in enumerate(S.NEWS_FEEDS)])
 cfg.use_7timer = ConfigYesNo(default=True)
 cfg.ext_menu = ConfigYesNo(default=True)
+cfg.update_check = ConfigYesNo(default=True)
 cfg.located = ConfigYesNo(default=False)
 cfg.const_lines = ConfigYesNo(default=True)
 cfg.alerts = ConfigYesNo(default=True)
@@ -65,6 +66,7 @@ cfg.focal = ConfigInteger(default=900, limits=(100, 6000))
 cfg.eyepieces = ConfigText(default="25,10,6", fixed_size=False)
 cfg.afov = ConfigSelection(default="52", choices=[(x, x + "°") for x in ("40", "45", "52", "60", "68", "72", "82", "100")])
 cfg.binocular = ConfigText(default="10x50", fixed_size=False)
+cfg.solar_live = ConfigSelection(default="1", choices=[("0", _("off")), ("1", _("every second"))] + [(str(x), _("every %d seconds") % x) for x in (2, 5, 10, 20, 30, 60, 120, 300)])
 cfg.alert_iss = ConfigYesNo(default=True)
 cfg.alert_min = ConfigSelection(default="10", choices=[("5", "5"), ("10", "10"), ("15", "15"), ("30", "30")])
 cfg.alert_kp = ConfigYesNo(default=True)
@@ -1364,6 +1366,9 @@ def _pix(path):
         return LoadPixmap(path)
 
 
+AU_KM = 149597870.7
+
+
 class AstroSolar(AstroBase):
     """Navigable solar-system map (zoom 1-8, pan) with a detailed object list."""
 
@@ -1413,6 +1418,16 @@ class AstroSolar(AstroBase):
         self.pos = {}
         self._anim = start_timer(self.tick, 300)
         self._anim.stop()
+        # live mode: follow the real clock; the list numbers refresh every N seconds,
+        # the map itself (heavier PNG rendering) once a minute
+        self.live = True
+        self._live_sec = int(cfg.solar_live.value or 0)
+        self._live_acc = 0
+        self._live = start_timer(self.live_tick, 1000)
+        self._live.stop()
+        if self._live_sec:
+            self._live.start(self._live_sec * 1000, False)
+        self.onClose.append(self._stop_timers)
         self.em_loader = ePicLoad()
         self.eg_loader = ePicLoad()
         for ld, cb in ((self.em_loader, self._em_paint), (self.eg_loader, self._eg_paint)):
@@ -1482,6 +1497,7 @@ class AstroSolar(AstroBase):
             self.draw()
         else:
             self.ts -= 86400
+            self.live = False
             self.draw()
 
     def key_right(self):
@@ -1490,6 +1506,7 @@ class AstroSolar(AstroBase):
             self.draw()
         else:
             self.ts += 86400
+            self.live = False
             self.draw()
 
     def key_up(self):
@@ -1508,11 +1525,41 @@ class AstroSolar(AstroBase):
 
     def now(self):
         self.ts = time.time()
+        self.live = True
         self.draw()
+
+    def live_tick(self):
+        if self.closed() or not self.live or self.playing:
+            return
+        self.ts = time.time()
+        self._live_acc += self._live_sec
+        if self._live_acc >= 60 or self.earthview:
+            if self._live_acc >= 60 or not self.earthview:
+                self._live_acc = 0
+                self.draw()
+            return
+        self.set_when()
+        if self.tonight:
+            self.build_list()
+
+    def set_when(self):
+        if self.live and self._live_sec:
+            lt = time.localtime(self.ts)
+            self["when"].setText(day_str(self.ts, year=True, clock=False) + u"  %02d:%02d:%02d  \u25cf " % (lt.tm_hour, lt.tm_min, lt.tm_sec) + _("LIVE"))
+        else:
+            self["when"].setText(day_str(self.ts, year=True, clock=False) + (u"  \u25b6" if self.playing else ""))
+
+    def _stop_timers(self):
+        for t in (self._anim, self._live):
+            try:
+                t.stop()
+            except Exception:
+                pass
 
     def play(self):
         self.playing = not self.playing
         if self.playing:
+            self.live = False
             self._anim.start(300, False)
         else:
             self._anim.stop()
@@ -1645,7 +1692,7 @@ class AstroSolar(AstroBase):
             p = self.pos["pr:" + pr[0]]
             x, y = SD.xy(p["lon"], p["r"], self.level, pan)
             self._place("pr_%d" % i, "prl_%d" % i, x, y, 10)
-        self["when"].setText(day_str(self.ts, year=True, clock=False) + (u"  ▶" if self.playing else ""))
+        self.set_when()
         self["zoomname"].setText(_("Zoom %d/8: %s") % (self.level + 1, _(SD.LEVELS[self.level][0])) +
                                  (_("  -  bar = 1 AU") if SD.LEVELS[self.level][1] == "lin" else ""))
         for w in ("em_bg", "earth_s", "earth_l", "em_moon", "em_moonlab", "em_sun"):
@@ -1729,8 +1776,8 @@ class AstroSolar(AstroBase):
         row = [{"key": key},
                MultiContentEntryPixmapAlphaBlend(pos=(sc(6), sc(10)), size=(sc(76), sc(76)),
                                                  png=_pix(icon), flags=PIX_FLAGS),
-               C(96, 520, title, 0, COL_ACC, h=36, y=2),
-               C(620, 200, mag, 1, COL_DIM, RT_HALIGN_RIGHT, h=36, y=2),
+               C(96, 610, title, 0, COL_ACC, h=36, y=2),
+               C(710, 110, mag, 1, COL_DIM, RT_HALIGN_RIGHT, h=36, y=2),
                C(96, 780, l2, 1, COL_FG, h=28, y=38),
                C(96, 780, l3, 1, COL_DIM, h=28, y=64)]
         if eye is not None:
@@ -1744,23 +1791,33 @@ class AstroSolar(AstroBase):
         img = "%s/images/planets/%%s.png" % PLUGIN_PATH
         rows = []
         lat, lon = lat_lon()
+
+        def now_pos(body):
+            try:
+                p = A.position(body, self.ts, lat, lon)
+            except Exception:
+                return ""
+            return u"  \u00b7  " + _("alt %.2f°  az %.2f°") % (p["alt"], p["az"])
+
+        def km(x):
+            return "{:,}".format(int(round(x))).replace(",", ".")
         for b in ("Mercury", "Venus", "Earth", "Moon", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune"):
             t = self.tonight.get(b)
             if b == "Earth":
                 er = A.heliocentric("Earth", d)[1]
                 rows.append(self._row("Earth", img % "earth", _("Earth - you are here"), "",
                                       _("%s  %.2f°, %.2f°") % (cfg.city.value, lat, lon),
-                                      _("%.3f AU from the Sun  -  light %.1f min") % (er, er * 8.317), None))
+                                      _("%s km from the Sun (%.5f AU)  -  light %.2f min") % (km(er * AU_KM), er, er * 8.317), None))
                 continue
             if b == "Moon":
                 ml = A.moon_ecliptic(d)
                 ph = A.moon_phase(d)
                 l2 = (_("Rise %s  Set %s  -  best %s %d° %s") % (hm(t["rise"]), hm(t["set"]), hm(t["best_time"]),
                                                                  t["best_alt"], _(A.compass(t["best_az"])))) if t else ""
-                rows.append(self._row("Earth", img % "moon", body_name("Moon") + "  -  " + _(A.moon_phase_name(ph["age_deg"])),
+                rows.append(self._row("Earth", img % "moon", body_name("Moon").upper() + now_pos("Moon"),
                                       _("mag %.1f") % A.magnitude("Moon", d), l2,
-                                      _("%s km from Earth  -  %d%% lit") % ("{:,}".format(int(ml[2] * 6378.14)).replace(",", "."),
-                                                                         round(ph["illum"] * 100)),
+                                      _("%s km from Earth  -  %.1f%% lit  -  %s") % (
+                                          km(ml[2] * 6378.14), ph["illum"] * 100, _(A.moon_phase_name(ph["age_deg"]))),
                                       t["visible"] if t else None))
                 continue
             r = self.pos[b]["r"]
@@ -1775,9 +1832,9 @@ class AstroSolar(AstroBase):
                     l2 = _("Rise %s  Set %s  -  not visible tonight") % (hm(t["rise"]), hm(t["set"]))
             else:
                 l2 = _("Calculating...")
-            l3 = _("%.2f AU from Sun  -  %.2f AU from Earth (light %.1f min)  -  elong. %.0f° %s") % (
-                r, dist, dist * 8.317, abs(el), _("E") if el > 0 else _("W"))
-            rows.append(self._row(b, img % b.lower(), body_name(b).upper(), _("mag %.1f") % A.magnitude(b, d),
+            l3 = _("%s km from Earth (light %.2f min)  -  %.2f AU from Sun  -  elong. %.1f° %s") % (
+                km(dist * AU_KM), dist * 8.317, r, abs(el), _("E") if el > 0 else _("W"))
+            rows.append(self._row(b, img % b.lower(), body_name(b).upper() + now_pos(b), _("mag %.1f") % A.magnitude(b, d),
                                   l2, l3, t["visible"] if t else None))
         for el in self.smalls:
             p = self.pos.get("sb:" + el["name"])
@@ -2201,9 +2258,111 @@ class AstroAbout(AstroBase):
             "",
             _("Press HELP in any screen for its guide."),
         ]))
+        self["upd"] = Label("")
+        self["key_green"].setText(_("Check for updates"))
         self["actions"] = ActionMap(["OkCancelActions", "ColorActions", "DirectionActions"], {
             "ok": self.close, "cancel": self.close, "red": self.close,
+            "green": self.check, "yellow": self.install,
             "up": self["credits"].pageUp, "down": self["credits"].pageDown}, -1)
+        self.busy = False
+        self.step = ""
+        self._step_t = start_timer(self._show_step, 300)
+        self._step_t.stop()
+        self.onClose.append(self._step_t.stop)
+        self.onLayoutFinish.append(self._start_check)
+
+    # ------------------------------------------------------------ updates (GitHub)
+    def _start_check(self):
+        from . import updater as U
+        info = U.STATE["info"]
+        if info and time.time() - info.get("checked", 0) < 3600:
+            self._show_info(info)
+        else:
+            self.check()
+
+    def check(self):
+        from . import updater as U
+        if self.busy:
+            return
+        self.busy = True
+        self["key_yellow"].setText("")
+        self["upd"].setText(_("Checking for updates on GitHub..."))
+        d = deferToThread(U.check)
+        d.addCallback(self._checked)
+        d.addErrback(self._check_failed)
+
+    def _checked(self, info):
+        self.busy = False
+        if not self.closed():
+            self._show_info(info)
+
+    def _check_failed(self, failure):
+        self.busy = False
+        if not self.closed():
+            self["upd"].setText(_("Update check failed: %s\nGREEN: try again.") % failure.getErrorMessage()[:120])
+
+    def _show_info(self, info):
+        from . import __version__
+        if info.get("newer"):
+            rows = [_("NEW VERSION %s AVAILABLE  (installed: %s)") % (info["version"], __version__)]
+            rows += [u"\u2022  %s" % c for c in info.get("changes", [])[:4]]
+            rows.append(_("YELLOW: install now"))
+            self["key_yellow"].setText(_("Install %s") % info["version"])
+        else:
+            rows = [_("You have the latest version (%s).") % __version__,
+                    _("Checked on %s.") % time.strftime("%d/%m %H:%M", time.localtime(info.get("checked", 0))),
+                    _("AstroSky checks GitHub by itself once a day (Setup).")]
+            self["key_yellow"].setText("")
+        self["upd"].setText(u"\n".join(rows))
+
+    def install(self):
+        from . import updater as U
+        info = U.STATE["info"]
+        if self.busy or not info or not info.get("newer"):
+            return
+        self.session.openWithCallback(self._confirmed, MessageBox,
+                                      _("Install AstroSky %s?\nThe GUI restarts at the end.") % info["version"],
+                                      MessageBox.TYPE_YESNO)
+
+    def _confirmed(self, yes):
+        from . import updater as U
+        if not yes or self.closed():
+            return
+        self.busy = True
+        self.step = _("Preparing the update...")
+        self._step_t.start(300, False)
+        d = deferToThread(U.install, U.STATE["info"]["version"], self._progress)
+        d.addCallback(self._installed)
+        d.addErrback(self._install_failed)
+
+    def _progress(self, text):
+        self.step = text  # from the thread: the timer shows it
+
+    def _show_step(self):
+        if not self.closed():
+            self["upd"].setText(self.step)
+
+    def _installed(self, version):
+        self.busy = False
+        self._step_t.stop()
+        if self.closed():
+            return
+        self["upd"].setText(_("Version %s installed.") % version)
+        self["key_yellow"].setText("")
+        self.session.openWithCallback(self._restart, MessageBox,
+                                      _("AstroSky %s installed.\nRestart the GUI now?") % version, MessageBox.TYPE_YESNO)
+
+    def _restart(self, yes):
+        if yes:
+            from Screens.Standby import TryQuitMainloop
+            self.session.open(TryQuitMainloop, 3)
+
+    def _install_failed(self, failure):
+        self.busy = False
+        self._step_t.stop()
+        log("update failed: %s" % failure.getErrorMessage())
+        if not self.closed():
+            self["upd"].setText(_("Update failed: %s\nThe installed plugin was not touched.") % failure.getErrorMessage()[:120])
 
 
 # ================================================================ observing: sky quality, instrument
@@ -2938,7 +3097,34 @@ def sessionstart(reason, session=None, **kwargs):
             ALERTS.append(AstroAlerts(session))
         except Exception:
             log("alerts start", tb=True)
+    if reason == 0 and session is not None and not _UPD["timer"]:
+        _UPD["timer"] = start_timer(_auto_update_check, 120 * 1000, repeat=False)
 
+
+# ================================================================ daily update check
+_UPD = {"timer": None, "notified": None}
+
+
+def _auto_update_check():
+    from . import updater as U
+    _UPD["timer"].start(24 * 3600 * 1000, True)  # again tomorrow
+    if not cfg.update_check.value:
+        return
+    d = deferToThread(U.check)
+    d.addCallback(_auto_update_result)
+    d.addErrback(lambda f: log("update check: %s" % f.getErrorMessage()))
+
+
+def _auto_update_result(info):
+    if not info or not info.get("newer") or _UPD["notified"] == info["version"]:
+        return
+    _UPD["notified"] = info["version"]
+    try:
+        from Tools import Notifications
+        Notifications.AddPopup(text=_("AstroSky %s is available.\nOpen AstroSky, press INFO and then YELLOW to install it.") % info["version"],
+                               type=MessageBox.TYPE_INFO, timeout=15, id="AstroSkyUpdate")
+    except Exception:
+        log("update notice", tb=True)
 
 
 # ================================================================ body detail
@@ -3341,6 +3527,7 @@ class AstroSetup(ConfigListScreen, AstroBase):
             getConfigListEntry(_("Default news feed"), cfg.feed),
             getConfigListEntry(_("Use 7Timer seeing forecast"), cfg.use_7timer),
             getConfigListEntry(_("Show constellation lines"), cfg.const_lines),
+            getConfigListEntry(_("Solar system: live refresh"), cfg.solar_live),
             getConfigListEntry(_("Sky quality (Bortle)"), cfg.bortle),
             getConfigListEntry(_("Translate news automatically"), cfg.auto_translate),
             getConfigListEntry(_("Pop-up alerts while watching TV"), cfg.alerts),
@@ -3349,6 +3536,7 @@ class AstroSetup(ConfigListScreen, AstroBase):
             getConfigListEntry(_("  Alert for geomagnetic storms (aurora)"), cfg.alert_kp),
             getConfigListEntry(_("  Alert for tonight's sky events"), cfg.alert_events),
             getConfigListEntry(_("  Time of the evening alert"), cfg.alert_hour),
+            getConfigListEntry(_("Check for updates automatically"), cfg.update_check),
             getConfigListEntry(_("Show in extensions menu (restart GUI)"), cfg.ext_menu),
         ]
         ConfigListScreen.__init__(self, lst, session=session)

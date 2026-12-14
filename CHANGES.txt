@@ -1,0 +1,4 @@
+Solar system: live mode, the numbers of the list follow the real clock every second (altitude, azimuth, distance in km, light time)
+Setup: live refresh interval for the solar system (off, 1 s to 5 min)
+About: automatic update check on GitHub, install the new version with the YELLOW button
+Daily update check with a pop-up when a new version is out (can be turned off in Setup)

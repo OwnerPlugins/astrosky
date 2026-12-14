@@ -6,7 +6,9 @@
  <widget name="logo" position="80,140" size="300,180" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/plugin.png" alphatest="blend" scale="1"/>
  <widget name="version" position="400,160" size="500,60" font="Regular;40" foregroundColor="#00ffcc66" backgroundColor="#000a0f1e" transparent="1" valign="center"/>
  <widget name="tagline" position="400,225" size="520,90" font="Regular;24" foregroundColor="#008a94b0" backgroundColor="#000a0f1e" transparent="1" />
- <widget name="credits" position="80,340" size="840,630" font="Regular;24" foregroundColor="#00e8ecf5" backgroundColor="#000a0f1e" scrollbarMode="showOnDemand" scrollbarWidth="8" transparent="1"/>
+ <eLabel position="80,336" size="6,190" backgroundColor="#00ffcc66"/>
+ <widget name="upd" position="100,336" size="820,190" font="Regular;25" foregroundColor="#00e8ecf5" backgroundColor="#000a0f1e" transparent="1" valign="center"/>
+ <widget name="credits" position="80,545" size="840,425" font="Regular;24" foregroundColor="#00e8ecf5" backgroundColor="#000a0f1e" scrollbarMode="showOnDemand" scrollbarWidth="8" transparent="1"/>
  <eLabel position="960,130" size="900,840" backgroundColor="#00141b30" zPosition="-1"/>
  <eLabel position="960,130" size="6,840" backgroundColor="#00ffcc66"/>
  <widget name="coffee" position="1000,170" size="820,90" font="Regular;30" halign="center" valign="center" foregroundColor="#00ffcc66" backgroundColor="#00141b30" transparent="1"/>
@@ -20,5 +22,9 @@
  <eLabel position="0,990" size="1920,90" backgroundColor="#00141b30" zPosition="-1"/>
  <eLabel position="60,1012" size="8,46" backgroundColor="#00e03030"/>
  <widget name="key_red" position="80,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="360,1012" size="8,46" backgroundColor="#0030b040"/>
+ <widget name="key_green" position="380,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
+ <eLabel position="660,1012" size="8,46" backgroundColor="#00e0c020"/>
+ <widget name="key_yellow" position="680,1005" size="270,60" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
  <widget name="hint" position="1270,1005" size="590,60" font="Regular;22" foregroundColor="#008a94b0" backgroundColor="#00141b30" transparent="1" halign="right" valign="center"/>
 </screen>

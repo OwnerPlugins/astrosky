@@ -340,14 +340,17 @@ msgstr "AUF/AB: Wählen Sie ein Objekt aus (bei Zoom 6 wird die Karte darauf zen
 msgid "LEFT/RIGHT: one day back / forward"
 msgstr "LINKS/RECHTS: einen Tag zurück / vorwärts"
 
+msgid "GREEN: back to now and to live mode. In live mode the numbers of the list follow the real clock (Setup: Solar system: live refresh, default every second): altitude and azimuth in your sky, distance in km and light time. The map is redrawn once a minute."
+msgstr ""
+
 msgid "OK: navigation mode - the arrows move the map; OK again to go back to the list"
 msgstr "OK: Navigationsmodus – die Pfeile bewegen die Karte; Nochmals OK, um zur Liste zurückzukehren"
 
 msgid "INFO: Earth-Moon system, then the whole Earth"
 msgstr "INFO: Erde-Mond-System, dann die ganze Erde"
 
-msgid "GREEN: now  -  YELLOW: play/pause the animation  -  BLUE: animation speed"
-msgstr "GRÜN: jetzt - GELB: Animation abspielen/pausieren - BLAU: Animationsgeschwindigkeit"
+msgid "YELLOW: play/pause the animation  -  BLUE: animation speed"
+msgstr ""
 
 msgid "Passes of the ISS, the Chinese station Tiangong and the Hubble telescope over your position in the next 3 days."
 msgstr "Überflüge der ISS, der chinesischen Station Tiangong und des Hubble-Teleskops über Ihrer Position in den nächsten 3 Tagen."
@@ -517,6 +520,9 @@ msgstr ""
 msgid "Show constellation lines: the figures in the sky dome."
 msgstr ""
 
+msgid "Solar system: live refresh: how often the numbers of the solar system list follow the real clock (off, every second up to every 5 minutes)."
+msgstr ""
+
 msgid "Sky quality (Bortle): automatic from the atlas or chosen by you."
 msgstr ""
 
@@ -524,6 +530,9 @@ msgid "Translate news automatically: articles are translated into the language o
 msgstr ""
 
 msgid "Pop-up alerts: see the Alerts page of this guide."
+msgstr ""
+
+msgid "Check for updates automatically: once a day AstroSky looks for a new version on GitHub and tells you with a pop-up."
 msgstr ""
 
 msgid "Show in extensions menu: AstroSky also in the blue-button menu (needs a GUI restart)."
@@ -560,6 +569,21 @@ msgid "The page is registered when Enigma2 starts: after installing AstroSky res
 msgstr ""
 
 msgid "Version, author, credits for the data and the calculations, and the QR codes to support the development."
+msgstr ""
+
+msgid "UPDATES"
+msgstr ""
+
+msgid "When the screen opens AstroSky checks GitHub for a newer version. If there is one, it shows what is new and YELLOW installs it: only the plugin folder is replaced, then the GUI restarts."
+msgstr ""
+
+msgid "AstroSky also checks once a day by itself and shows a pop-up when a new version is out (Setup: Check for updates automatically)."
+msgstr ""
+
+msgid "The receiver needs the CA certificates for the secure download: opkg install ca-certificates"
+msgstr ""
+
+msgid "GREEN: check now  -  YELLOW: install the new version  -  UP/DOWN: scroll the credits  -  OK/EXIT: back"
 msgstr ""
 
 msgid "Errors and failed downloads, newest first. Send this file to the developer when something does not work."
@@ -1408,6 +1432,9 @@ msgstr "WO SIE SUCHEN KÖNNEN"
 msgid "Times and magnitudes are approximate (a few minutes)."
 msgstr "Zeiten und Größen sind ungefähre Angaben (einige Minuten)."
 
+msgid "Preparing the update..."
+msgstr ""
+
 msgid "Sky: Bortle %d (%s), naked-eye limit mag %.1f"
 msgstr "Himmel: Bortle %d (%s), maximale Vergrößerung mit bloßem Auge %.1f"
 
@@ -1530,6 +1557,12 @@ msgstr "Der heutige Nachthimmel, Planeten, Ereignisse, Weltraumwetter und Nachri
 
 msgid "Scan a QR code with your phone camera.\nThank you for supporting free plugins for Enigma2!"
 msgstr "Scannen Sie einen QR-Code mit Ihrer Telefonkamera.\nVielen Dank für die Unterstützung kostenloser Plugins für Enigma2!"
+
+msgid "Check for updates"
+msgstr ""
+
+msgid "Checking for updates on GitHub..."
+msgstr ""
 
 msgid "Preparing your evening..."
 msgstr "Bereiten Sie Ihren Abend vor..."
@@ -1786,8 +1819,8 @@ msgstr "▲▼ Objekt • ◄► Tag • CH+/- oder 1-8 Zoom • OK navigieren �
 msgid "Speed: %d days per step"
 msgstr "Geschwindigkeit: %d Tage pro Schritt"
 
-msgid "%.2f AU from Sun  -  %.2f AU from Earth (light %.1f min)  -  elong. %.0f° %s"
-msgstr "%.2f AU von der Sonne – %.2f AU von der Erde (leicht %.1f min) – Elongation. %.0f° %s"
+msgid "%s km from Earth (light %.2f min)  -  %.2f AU from Sun  -  elong. %.1f° %s"
+msgstr ""
 
 msgid "☀ Sun this way"
 msgstr "☀ Sonne hier entlang"
@@ -1809,6 +1842,21 @@ msgstr "Während der Totalität verfärbt sich der Mond kupferrot."
 
 msgid "Do you like AstroSky? Buy me a coffee"
 msgstr "Gefällt dir AstroSky? Kauf mir einen Kaffee"
+
+msgid "YELLOW: install now"
+msgstr ""
+
+msgid "AstroSky checks GitHub by itself once a day (Setup)."
+msgstr ""
+
+msgid "Install AstroSky %s?\nThe GUI restarts at the end."
+msgstr ""
+
+msgid "Version %s installed."
+msgstr ""
+
+msgid "AstroSky %s installed.\nRestart the GUI now?"
+msgstr ""
 
 msgid "From sunset"
 msgstr "Ab Sonnenuntergang"
@@ -1984,6 +2032,9 @@ msgstr "Verwenden Sie die 7Timer-Sehvorhersage"
 msgid "Show constellation lines"
 msgstr "Konstellationslinien anzeigen"
 
+msgid "Solar system: live refresh"
+msgstr ""
+
 msgid "Translate news automatically"
 msgstr "Nachrichten automatisch übersetzen"
 
@@ -2005,6 +2056,9 @@ msgstr ""
 msgid "  Time of the evening alert"
 msgstr ""
 
+msgid "Check for updates automatically"
+msgstr ""
+
 msgid "Show in extensions menu (restart GUI)"
 msgstr "Im Erweiterungsmenü anzeigen (GUI neu starten)"
 
@@ -2022,6 +2076,12 @@ msgstr "Alle Quellen"
 
 msgid "automatic (light-pollution atlas)"
 msgstr "automatisch (Lichtverschmutzungsatlas)"
+
+msgid "off"
+msgstr ""
+
+msgid "every second"
+msgstr ""
 
 msgid "Error: %s"
 msgstr "Fehler: %s"
@@ -2095,10 +2155,16 @@ msgstr "OK: Eröffnen Sie den Tag mit einer Himmelskarte und Fotos"
 msgid "Earth"
 msgstr "Erde"
 
+msgid "LIVE"
+msgstr ""
+
 msgid "Zoom %d/8: %s"
 msgstr ""
 
 msgid "  -  bar = 1 AU"
+msgstr ""
+
+msgid "alt %.2f°  az %.2f°"
 msgstr ""
 
 msgid "Moon\n%s km"
@@ -2164,6 +2230,24 @@ msgstr "Planetensymbole: Astronomie-Plugin"
 msgid "Press HELP in any screen for its guide."
 msgstr "Drücken Sie in einem beliebigen Bildschirm auf HILFE, um die Anleitung anzuzeigen."
 
+msgid "Update check failed: %s\nGREEN: try again."
+msgstr ""
+
+msgid "NEW VERSION %s AVAILABLE  (installed: %s)"
+msgstr ""
+
+msgid "Install %s"
+msgstr ""
+
+msgid "You have the latest version (%s)."
+msgstr ""
+
+msgid "Checked on %s."
+msgstr ""
+
+msgid "Update failed: %s\nThe installed plugin was not touched."
+msgstr ""
+
 msgid "  (exit pupil larger than the eye)"
 msgstr ""
 
@@ -2183,6 +2267,9 @@ msgid "The ISS is now over latitude %.1f°, longitude %.1f°, at %.0f km altitud
 msgstr "Die ISS befindet sich jetzt über einem Breitengrad von %.1f°, einem Längengrad von %.1f°, auf einer Höhe von %.0f km und einer Geschwindigkeit von etwa 27.600 km/h."
 
 msgid "Geomagnetic storm: Kp %.1f. %s"
+msgstr ""
+
+msgid "AstroSky %s is available.\nOpen AstroSky, press INFO and then YELLOW to install it."
 msgstr ""
 
 msgid "Kp index now: %.1f  -  %s"
@@ -2208,6 +2295,9 @@ msgstr "Standortsatz: %s (%.4f, %.4f)"
 
 msgid "Invalid coordinates"
 msgstr "Ungültige Koordinaten"
+
+msgid "every %d seconds"
+msgstr ""
 
 msgid "Best at %s: %s, %d° high"
 msgstr "Am besten bei %s: %s, %d° hoch"
@@ -2335,11 +2425,11 @@ msgstr "Mond im Zenit über %.1f°, %.1f°"
 msgid "%s  %.2f°, %.2f°"
 msgstr "%s %.2f°, %.2f°"
 
-msgid "%.3f AU from the Sun  -  light %.1f min"
-msgstr "%.3f AU von der Sonne - Licht %.1f min"
+msgid "%s km from the Sun (%.5f AU)  -  light %.2f min"
+msgstr ""
 
-msgid "%s km from Earth  -  %d%% lit"
-msgstr "%s km von der Erde entfernt – %d%% lit"
+msgid "%s km from Earth  -  %.1f%% lit  -  %s"
+msgstr ""
 
 msgid "  (dwarf planet)"
 msgstr ""
@@ -2394,6 +2484,36 @@ msgstr "Himmel zu hell"
 
 msgid "Orbit: %s"
 msgstr "Umlaufbahn: %s"
+
+msgid "invalid address"
+msgstr ""
+
+msgid "download too large"
+msgstr ""
+
+msgid "no version found on GitHub"
+msgstr ""
+
+msgid "the archive does not contain AstroSky"
+msgstr ""
+
+msgid "empty download"
+msgstr ""
+
+msgid "Installing..."
+msgstr ""
+
+msgid "Downloading version %s..."
+msgstr ""
+
+msgid "the GitHub certificate cannot be checked on this receiver (install the package ca-certificates)"
+msgstr ""
+
+msgid "the archive contains a misplaced file: %s"
+msgstr ""
+
+msgid "unreadable archive: %s"
+msgstr ""
 
 msgid "Sky events"
 msgstr "Liste der Himmelsereignisse"

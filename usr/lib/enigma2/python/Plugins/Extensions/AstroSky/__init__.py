@@ -15,7 +15,7 @@ from enigma import getDesktop
 
 __author__ = "Lululla"
 __license__ = "GPL-v2"
-__version__ = "1.0"
+__version__ = "1.1"
 
 PluginLanguageDomain = 'AstroSky'
 PluginLanguagePath = 'Extensions/AstroSky/locale'
