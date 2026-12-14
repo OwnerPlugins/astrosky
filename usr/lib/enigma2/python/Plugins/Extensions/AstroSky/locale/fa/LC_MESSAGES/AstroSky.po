@@ -1,0 +1,1146 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: PACKAGE VERSION\n"
+"PO-Revision-Date: 2026-12-14 12:16+0100\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
+"Language-Team: Persian\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
+
+msgid "%.1f deg, %s sky"
+msgstr "%.1f درجه، %s آسمان"
+
+msgid "%.2f AU from Sun  -  %.2f AU from Earth  -  elong. %.0f°"
+msgstr "%.2f AU از خورشید - %.2f AU از زمین - دراز. %.0f°"
+
+msgid "%.2f AU from Sun  -  %.2f AU from Earth (light %.1f min)  -  elong. %.0f° %s"
+msgstr "%2f AU از خورشید - %2f AU از زمین (نور %1f دقیقه) - طول. %.0f° %s"
+
+msgid "%.3f AU from the Sun  -  light %.1f min"
+msgstr "%.3f AU از خورشید - نور %.1f دقیقه"
+
+msgid "%d km from Earth"
+msgstr "%d کیلومتر از زمین"
+
+msgid "%d%% lit, %.1f days"
+msgstr "%d%% روشن، %1f روز"
+
+msgid "%s  %.2f°, %.2f°"
+msgstr "%s %.2f°، %.2f°"
+
+msgid "%s  -  %.1f LD  -  ~%d m  -  %d km/h%s"
+msgstr "%s - %.1f LD - ~%d متر - %d کیلومتر/ساعت%s"
+
+msgid "%s %s → max %d° %s → %s %s"
+msgstr "%s %s → حداکثر %d° %s → %s %s"
+
+msgid "%s (somewhere on Earth)"
+msgstr "%s (جایی روی زمین)"
+
+msgid "%s - %s conjunction"
+msgstr "%s - %s پیوند"
+
+msgid "%s active"
+msgstr "%s فعال است"
+
+msgid "%s at opposition"
+msgstr "%s در مقابل"
+
+msgid "%s at quadrature"
+msgstr "%s در چهارچوب"
+
+msgid "%s greatest elongation"
+msgstr "%s بیشترین کشیدگی"
+
+msgid "%s is below the horizon"
+msgstr "%s زیر افق است"
+
+msgid "%s km from Earth  -  %d%% lit"
+msgstr "%s کیلومتر از زمین - %d%% روشن است"
+
+msgid "%s passes over at %s (max %d°), but it cannot be seen: daylight or Earth's shadow."
+msgstr "%s از %s عبور می کند (حداکثر %d°)، اما نمی توان آن را دید: نور روز یا سایه زمین."
+
+msgid "%s peak"
+msgstr "اوج %s"
+
+msgid "%s visible at %s from %s, mag %.1f"
+msgstr "%s در %s از %s قابل مشاهده است، mag %.1f"
+
+msgid "%s: look %s (%d°), %d° high"
+msgstr "%s: نگاه %s (%d°)، %d° بالا"
+
+msgid "%s: look %s at %s, it climbs to %d° in the %s at %s, disappears %s at %s. Magnitude %.1f%s"
+msgstr "%s: %s را به %s نگاه کنید، به %d° در %s در %s صعود می‌کند، %s در %s ناپدید می‌شود. قدر %.1f%s"
+
+msgid "(asteroid)"
+msgstr "(سیارک)"
+
+msgid "(dwarf planet)"
+msgstr "(سیاره کوتوله)"
+
+msgid "(space probe)"
+msgstr "(کاوشگر فضایی)"
+
+msgid "+%d more"
+msgstr "+%d بیشتر"
+
+msgid "-  bar = 1 AU"
+msgstr "- نوار = 1 AU"
+
+msgid "-  seeing %.0f/8"
+msgstr "- دیدن %0f/8"
+
+msgid "- as bright as a bright star"
+msgstr "- به روشنی یک ستاره درخشان"
+
+msgid "- brighter than Jupiter!"
+msgstr "- درخشان تر از مشتری!"
+
+msgid "90 deg %s of the Sun"
+msgstr "90 درجه %s خورشید"
+
+msgid "< Month"
+msgstr "< ماه"
+
+msgid "< Photo"
+msgstr "< عکس"
+
+msgid "Above the horizon: visible"
+msgstr "بالای افق: قابل مشاهده"
+
+msgid "Active"
+msgstr "فعال"
+
+msgid "Active meteor showers: %s"
+msgstr "بارش شهابی فعال: %s"
+
+msgid "Aldebaran"
+msgstr "آلدباران"
+
+msgid "Alert for geomagnetic storms (aurora)"
+msgstr "هشدار برای طوفان های ژئومغناطیسی (شفق قطبی)"
+
+msgid "Alert for tonight's sky events"
+msgstr "هشدار برای حوادث امشب آسمان"
+
+msgid "Alert for visible ISS / satellite passes"
+msgstr "هشدار برای پاس های قابل مشاهده ISS / ماهواره"
+
+msgid "All"
+msgstr "همه"
+
+msgid "All passes"
+msgstr "همه پاس ها"
+
+msgid "All sources"
+msgstr "همه منابع"
+
+msgid "Alpha Aurigids"
+msgstr "آلفا اوریجید"
+
+msgid "Alpha Capricornids"
+msgstr "آلفا Capricornids"
+
+msgid "Alpha Monocerotids"
+msgstr "آلفا مونوسروتیدها"
+
+msgid "Antares"
+msgstr "آنتارس"
+
+msgid "Approximate position, travelling %.1f AU per year"
+msgstr "موقعیت تقریبی، سفر %1f AU در سال"
+
+msgid "Apr"
+msgstr "آوریل"
+
+msgid "April"
+msgstr "آوریل"
+
+msgid "Aquila"
+msgstr "آکیلا"
+
+msgid "Arrows: day  •  CH+/- scroll"
+msgstr "فلش ها: روز • CH+/- پیمایش کنید"
+
+msgid "AstroSky - Live images"
+msgstr "AstroSky - تصاویر زنده"
+
+msgid "AstroSky - News"
+msgstr "AstroSky - اخبار"
+
+msgid "AstroSky - Setup"
+msgstr "AstroSky - راه اندازی"
+
+msgid "AstroSky - Sky events"
+msgstr "AstroSky - رویدادهای آسمان"
+
+msgid "AstroSky - Space weather"
+msgstr "AstroSky - آب و هوای فضا"
+
+msgid "AstroSky - debug log"
+msgstr "AstroSky - گزارش اشکال زدایی"
+
+msgid "AstroSky menu"
+msgstr "منوی AstroSky"
+
+msgid "Astronomical calendar"
+msgstr "تقویم نجومی"
+
+msgid "Astronomical calendar - %s %d"
+msgstr "تقویم نجومی - %s %d"
+
+msgid "At best time %s"
+msgstr "در بهترین زمان %s"
+
+msgid "Aug"
+msgstr "اوت"
+
+msgid "August"
+msgstr "اوت"
+
+msgid "Auriga"
+msgstr "ارابه سوار"
+
+msgid "Beehive Cluster (M44)"
+msgstr "خوشه کندوی عسل (M44)"
+
+msgid "Below horizon"
+msgstr "زیر افق"
+
+msgid "Below the horizon: hidden by the Earth"
+msgstr "زیر افق: پنهان شده توسط زمین"
+
+msgid "Best at %s: %s, %d° high"
+msgstr "بهترین در %s: %s، %d° بالا"
+
+msgid "Best view"
+msgstr "بهترین نمای"
+
+msgid "Best view:   %s at %.0f° %s"
+msgstr "بهترین نمای: %s در %.0f° %s"
+
+msgid "Best visibility: %s, %s %d° high"
+msgstr "بهترین دید: %s، %s %d° بالا"
+
+msgid "Bootes"
+msgstr "قایق"
+
+msgid "Bz: %s nT  (negative = favours aurora)"
+msgstr "Bz: %s nT (منفی = به نفع شفق)"
+
+msgid "Calculating passes (ISS, Tiangong, Hubble)..."
+msgstr "محاسبه پاس‌ها (ISS، Tiangong، Hubble)..."
+
+msgid "Calculating positions for %s..."
+msgstr "در حال محاسبه موقعیت برای %s..."
+
+msgid "Calculating..."
+msgstr "در حال محاسبه..."
+
+msgid "Cancel"
+msgstr "لغو کنید"
+
+msgid "Canis Major"
+msgstr ""
+
+msgid "Cassiopeia"
+msgstr "کاسیوپیا"
+
+msgid "City"
+msgstr "شهر"
+
+msgid "City name"
+msgstr "نام شهر"
+
+msgid "Close-up"
+msgstr "نمای نزدیک"
+
+msgid "Coma Berenicids"
+msgstr "کما برنیسیدها"
+
+msgid "Constellation (approx.): %s"
+msgstr "صورت فلکی (تقریبا): %s"
+
+msgid "Cygnus"
+msgstr "سیگنوس"
+
+msgid "Dark sky from %s to %s  (%dh %02dm of real darkness)"
+msgstr "آسمان تاریک از %s تا %s (%dh %02dm تاریکی واقعی)"
+
+msgid "Daylight %dh %02dm"
+msgstr "نور روز %dh %02dm"
+
+msgid "Dec"
+msgstr "دسامبر"
+
+msgid "December"
+msgstr "دسامبر"
+
+msgid "December solstice"
+msgstr "انقلاب دسامبر"
+
+msgid "Default news feed"
+msgstr "فید اخبار پیش فرض"
+
+msgid "Detect position"
+msgstr "تشخیص موقعیت"
+
+msgid "Detecting position..."
+msgstr "تشخیص موقعیت ..."
+
+msgid "Distance %s km"
+msgstr "فاصله %s کیلومتر"
+
+msgid "Distance:    %s"
+msgstr "فاصله: %s"
+
+msgid "Draconids"
+msgstr "دراکونیدها"
+
+msgid "E"
+msgstr ""
+
+msgid "EXCELLENT"
+msgstr "عالی"
+
+msgid "Earth"
+msgstr "زمین"
+
+msgid "Earth - you are here"
+msgstr "زمین - شما اینجا هستید"
+
+msgid "Earth globe"
+msgstr "کره زمین"
+
+msgid "Earth neighbourhood"
+msgstr "محله زمین"
+
+msgid "Earth-Moon system"
+msgstr "سیستم زمین-ماه"
+
+msgid "Eclipses & seasons"
+msgstr "کسوف و فصول"
+
+msgid "Elnath"
+msgstr "النات"
+
+msgid "Elongation:  %.1f° %s"
+msgstr "ازدیاد طول: %1f° %s"
+
+msgid "Error: %s"
+msgstr "خطا: %s"
+
+msgid "Eta Aquariids"
+msgstr "و آکوارییدها"
+
+msgid "Eta Lyrids"
+msgstr "و لیریدها"
+
+msgid "Events list"
+msgstr "لیست رویدادها"
+
+msgid "Events: days ahead"
+msgstr "رویدادها: روزهای آینده"
+
+msgid "Exit"
+msgstr "خارج شوید"
+
+msgid "FAIR"
+msgstr "عادلانه"
+
+msgid "Feb"
+msgstr "فوریه"
+
+msgid "February"
+msgstr "فوریه"
+
+msgid "Feed not available: %s"
+msgstr "فید در دسترس نیست: %s"
+
+msgid "Filter: %s"
+msgstr "فیلتر: %s"
+
+msgid "First Quarter"
+msgstr "سه ماهه اول"
+
+msgid "First start: detecting your position..."
+msgstr "شروع اول: تشخیص موقعیت شما..."
+
+msgid "Forecast max next 24h: Kp %.0f  -  %s"
+msgstr "حداکثر پیش‌بینی 24 ساعت آینده: Kp %.0f - %s"
+
+msgid "Fri"
+msgstr "جمعه"
+
+msgid "Full Moon"
+msgstr "ماه کامل"
+
+msgid "GEOMAGNETIC ACTIVITY"
+msgstr "فعالیت ژئومغناطیسی"
+
+msgid "GOOD"
+msgstr "خوب"
+
+msgid "Gamma Normids"
+msgstr "هنجارهای گاما"
+
+msgid "Gemini"
+msgstr "جوزا"
+
+msgid "Geminids"
+msgstr "جوزاها"
+
+msgid "Geomagnetic storm: Kp %.1f. %s"
+msgstr "طوفان ژئومغناطیسی: Kp %.1f. %s"
+
+msgid "Heliopause and Voyager probes"
+msgstr "کاوشگر هلیوپوز و وویجر"
+
+msgid "Here it is now %s"
+msgstr "اینجا اکنون %s است"
+
+msgid "Horizon view"
+msgstr "نمای افق"
+
+msgid "ISS now"
+msgstr "اکنون ISS"
+
+msgid "Illuminated: %d%%"
+msgstr "روشن: %d%%"
+
+msgid "In %d minutes: %s"
+msgstr "در %d دقیقه: %s"
+
+msgid "Inner Oort cloud and Sedna"
+msgstr "ابر اورت داخلی و سدنا"
+
+msgid "Inner planets"
+msgstr "سیارات درونی"
+
+msgid "Inner planets and asteroid belt"
+msgstr "سیارات داخلی و کمربند سیارک ها"
+
+msgid "Invalid coordinates"
+msgstr "مختصات نامعتبر"
+
+msgid "Jan"
+msgstr "ژان"
+
+msgid "January"
+msgstr "ژانویه"
+
+msgid "Jul"
+msgstr "ژوئیه"
+
+msgid "July"
+msgstr "جولای"
+
+msgid "Jun"
+msgstr "ژوئن"
+
+msgid "June"
+msgstr "ژوئن"
+
+msgid "June Bootids"
+msgstr "جون بوتیدز"
+
+msgid "June solstice"
+msgstr "انقلاب ژوئن"
+
+msgid "Jupiter"
+msgstr "مشتری"
+
+msgid "Kappa Cygnids"
+msgstr "کاپا سیگنیدز"
+
+msgid "Kp %.1f - %s"
+msgstr ""
+
+msgid "Kp index now: %.1f  -  %s"
+msgstr "شاخص Kp اکنون: %1f - %s"
+
+msgid "Kp: loading..."
+msgstr "Kp: در حال بارگیری..."
+
+msgid "Kuiper belt and dwarf planets"
+msgstr "کمربند کویپر و سیارات کوتوله"
+
+msgid "LD = lunar distance (384,400 km)"
+msgstr "LD = فاصله قمری (384400 کیلومتر)"
+
+msgid "Lagoon Nebula (M8)"
+msgstr "سحابی مرداب (M8)"
+
+msgid "Last 24h:"
+msgstr "24 ساعت گذشته:"
+
+msgid "Last Quarter"
+msgstr "سه ماهه آخر"
+
+msgid "Latitude (N +, S -)"
+msgstr "عرض جغرافیایی (N +، S -)"
+
+msgid "Launches"
+msgstr "راه اندازی می کند"
+
+msgid "Leo"
+msgstr "لئو"
+
+msgid "Leonids"
+msgstr "لئونیدها"
+
+msgid "Live images"
+msgstr "تصاویر زنده"
+
+msgid "Loading %s..."
+msgstr "در حال بارگیری %s..."
+
+msgid "Loading all feeds..."
+msgstr "در حال بارگیری همه فیدها..."
+
+msgid "Loading data from NOAA SWPC and NASA..."
+msgstr "بارگیری داده ها از NOAA SWPC و NASA..."
+
+msgid "Loading photos..."
+msgstr "در حال بارگیری عکس ها..."
+
+msgid "Loading sky conditions..."
+msgstr "در حال بارگیری شرایط آسمان..."
+
+msgid "Loading..."
+msgstr "در حال بارگیری..."
+
+msgid "Location set: %s (%.4f, %.4f)"
+msgstr "مجموعه مکان: %s (%.4f، %.4f)"
+
+msgid "Longitude (E +, W -)"
+msgstr "طول جغرافیایی (E +، W -)"
+
+msgid "Lunar eclipse"
+msgstr "ماه گرفتگی"
+
+msgid "Lyra"
+msgstr "لیرا"
+
+msgid "Lyrids"
+msgstr "لیریدها"
+
+msgid "MOON"
+msgstr "ماه"
+
+msgid "Mag"
+msgstr ""
+
+msgid "Mag %.1f - best of the year"
+msgstr "Mag %.1f - بهترین سال"
+
+msgid "Magnitude:   %.1f"
+msgstr "بزرگی: %1f"
+
+msgid "Mar"
+msgstr "مارس"
+
+msgid "March"
+msgstr "مارس"
+
+msgid "March equinox"
+msgstr "اعتدال اسفند"
+
+msgid "Mars"
+msgstr "مریخ"
+
+msgid "May"
+msgstr "می"
+
+msgid "May."
+msgstr "می"
+
+msgid "Mercury"
+msgstr "عطارد"
+
+msgid "Meteor showers"
+msgstr "بارش شهابی"
+
+msgid "Minimum altitude for 'visible'"
+msgstr "حداقل ارتفاع برای \"قابل مشاهده\""
+
+msgid "Minor storm (G1)"
+msgstr "طوفان جزئی (G1)"
+
+msgid "Minutes before the pass"
+msgstr "دقایقی قبل از پاس"
+
+msgid "Mon"
+msgstr "دوشنبه"
+
+msgid "Monocerotids"
+msgstr "مونوسروتیدها"
+
+msgid "Month >"
+msgstr "ماه >"
+
+msgid "Moon"
+msgstr "ماه"
+
+msgid ""
+"Moon\n"
+"%s km"
+msgstr "ماه\n%s کیلومتر"
+
+msgid "Moon at apogee"
+msgstr "ماه در اوج"
+
+msgid "Moon at perigee"
+msgstr "ماه در حضیض"
+
+msgid "Moon at the zenith over %.1f°, %.1f°"
+msgstr "ماه در نقطه اوج بیش از %.1f°, %.1f°"
+
+msgid "Moon latitude %.2f deg at syzygy"
+msgstr "عرض جغرافیایی ماه %2f درجه در سیزیژی"
+
+msgid "Moon phases"
+msgstr "فازهای ماه"
+
+msgid "Moon: %s, %d%% lit"
+msgstr "ماه: %s، %d%% روشن"
+
+msgid "Moon: rises %s  -  sets %s"
+msgstr "ماه: %s طلوع می کند - %s را تنظیم می کند"
+
+msgid "N"
+msgstr "ن"
+
+msgid "NAVIGATION: arrows move the map  •  OK back to list"
+msgstr "ناوبری: فلش ها نقشه را جابه جا می کنند • تأیید را به لیست برگردانید"
+
+msgid "NE"
+msgstr "نه"
+
+msgid "NEAR-EARTH ASTEROIDS (next 3 days)"
+msgstr "سیارک های نزدیک به زمین (3 روز آینده)"
+
+msgid "NOW %s"
+msgstr "اکنون %s"
+
+msgid "NW"
+msgstr "شمال غربی"
+
+msgid "Nadir"
+msgstr "سمت القدم"
+
+msgid "Neptune"
+msgstr "نپتون"
+
+msgid "New Moon"
+msgstr "ماه نو"
+
+msgid "News"
+msgstr "اخبار"
+
+msgid "News - %s"
+msgstr "اخبار - %s"
+
+msgid "News - latest from all sources"
+msgstr "اخبار - جدیدترین ها از همه منابع"
+
+msgid "Next feed"
+msgstr "فید بعدی"
+
+msgid "Next image"
+msgstr "تصویر بعدی"
+
+msgid "Night rating: %s  -  clouds %d%%, humidity %d%%, %d°C"
+msgstr "رتبه‌بندی شب: %s - ابر %d%%, رطوبت %d%%, %d°C"
+
+msgid "No city found"
+msgstr "شهری پیدا نشد"
+
+msgid "No events"
+msgstr "هیچ رویدادی وجود ندارد"
+
+msgid "No events on this day."
+msgstr "هیچ رویدادی در این روز وجود ندارد"
+
+msgid "No items"
+msgstr "هیچ موردی وجود ندارد"
+
+msgid "No photos found"
+msgstr "عکسی پیدا نشد"
+
+msgid "No special events tonight"
+msgstr "امشب رویداد خاصی وجود ندارد"
+
+msgid "No visible passes in the next 3 days. GREEN shows all passes."
+msgstr "هیچ مجوز قابل مشاهده ای در 3 روز آینده وجود ندارد. سبز همه پاس ها را نشان می دهد."
+
+msgid "Northern Taurids"
+msgstr "تورید شمالی"
+
+msgid "Not well placed tonight"
+msgstr "امشب موقعیت خوبی نداره"
+
+msgid "Nov"
+msgstr "نوامبر"
+
+msgid "November"
+msgstr "نوامبر"
+
+msgid "Now"
+msgstr "در حال حاضر"
+
+msgid "OK details  •  ◄► view  •  INFO calendar  •  MENU more"
+msgstr "جزئیات تأیید • ◄► مشاهده • تقویم اطلاعات • MENU بیشتر"
+
+msgid "OK read"
+msgstr "باشه بخون"
+
+msgid "OK: open the day with sky map and photos"
+msgstr "خوب: روز را با نقشه آسمان و عکس ها باز کنید"
+
+msgid "Object"
+msgstr "شیء"
+
+msgid "Oct"
+msgstr "اکتبر"
+
+msgid "October"
+msgstr "اکتبر"
+
+msgid "October Camelopardalids"
+msgstr "اکتبر Camelopardalids"
+
+msgid "Only visible"
+msgstr "فقط قابل مشاهده است"
+
+msgid "Orion"
+msgstr "جبار"
+
+msgid "Orionids"
+msgstr "اوریونیدها"
+
+msgid "POOR"
+msgstr "فقیر"
+
+msgid "Pegasus"
+msgstr "پگاسوس"
+
+msgid "Perseids"
+msgstr ""
+
+msgid "Photo >"
+msgstr "عکس >"
+
+msgid "Planets"
+msgstr "سیارات"
+
+msgid "Play / Pause"
+msgstr "پخش / مکث"
+
+msgid "Pleiades (M45)"
+msgstr ""
+
+msgid "Pollux"
+msgstr "پولوکس"
+
+msgid "Pop-up alerts while watching TV"
+msgstr "هشدارهای پاپ آپ هنگام تماشای تلویزیون"
+
+msgid "Previous feed"
+msgstr "فید قبلی"
+
+msgid "Puppid-Velids"
+msgstr "Puppid-Vids"
+
+msgid "Quadrantids"
+msgstr "ربع"
+
+msgid "Quiet"
+msgstr "ساکت"
+
+msgid "RA / Dec:    %02dh %02dm  /  %+.1f°"
+msgstr "RA / دسامبر: %02dh %02dm / %+.1f°"
+
+msgid "Regulus"
+msgstr "رگولوس"
+
+msgid "Reload"
+msgstr "بارگذاری مجدد"
+
+msgid "Rise"
+msgstr "برخاستن"
+
+msgid "Rise %s  Set %s  -  best %s %d° %s"
+msgstr "افزایش %s تنظیم %s - بهترین %s %d° %s"
+
+msgid "Rise %s  Set %s  -  not visible tonight"
+msgstr "افزایش %s تنظیم %s - امشب قابل مشاهده نیست"
+
+msgid "Rise %s  Set %s  -  visible %s-%s, best %s %d° %s"
+msgstr "افزایش %s تنظیم %s - %s-%s قابل مشاهده، بهترین %s %d° %s"
+
+msgid "Rise:        %s"
+msgstr "افزایش: %s"
+
+msgid "S"
+msgstr "اس"
+
+msgid "SE"
+msgstr ""
+
+msgid "SOLAR FLARES (last 7 days)"
+msgstr "شعله های خورشیدی (7 روز گذشته)"
+
+msgid "SOLAR WIND"
+msgstr "باد خورشیدی"
+
+msgid "SUN (live SDO)"
+msgstr "SUN (SDO زنده)"
+
+msgid "SW"
+msgstr ""
+
+msgid "Sat"
+msgstr "نشست"
+
+msgid "Satellites: ISS passes"
+msgstr "ماهواره ها: پاس های ISS"
+
+msgid "Satellites: visible passes"
+msgstr "ماهواره ها: پاس های قابل مشاهده"
+
+msgid "Saturn"
+msgstr "زحل"
+
+msgid "Save"
+msgstr "ذخیره کنید"
+
+msgid "Scorpius"
+msgstr "اسکورپیوس"
+
+msgid "Search city"
+msgstr "جستجوی شهر"
+
+msgid "Searching %s..."
+msgstr "جستجوی %s..."
+
+msgid "Searching NASA photos: %s..."
+msgstr "جستجوی عکس های ناسا: %s..."
+
+msgid "Select your location"
+msgstr "مکان خود را انتخاب کنید"
+
+msgid "Sep"
+msgstr "سپتامبر"
+
+msgid "Separation %.1f deg"
+msgstr "جداسازی %1f deg"
+
+msgid "September"
+msgstr "سپتامبر"
+
+msgid "September Epsilon Perseids"
+msgstr "سپتامبر اپسیلون Perseids"
+
+msgid "September equinox"
+msgstr "اعتدال سپتامبر"
+
+msgid "Set"
+msgstr "تنظیم کنید"
+
+msgid "Set:         %s"
+msgstr "مجموعه: %s"
+
+msgid "Setup / position"
+msgstr "راه اندازی / موقعیت"
+
+msgid "Severe storm (G3+): aurora possible in Italy"
+msgstr "طوفان شدید (G3+): شفق قطبی در ایتالیا امکان پذیر است"
+
+msgid "Show constellation lines"
+msgstr "نمایش خطوط صورت فلکی"
+
+msgid "Show debug log"
+msgstr "نمایش گزارش اشکال زدایی"
+
+msgid "Show in extensions menu (restart GUI)"
+msgstr "نمایش در منوی برنامه‌های افزودنی (راه‌اندازی مجدد رابط کاربری گرافیکی)"
+
+msgid "Sigma Hydrids"
+msgstr "سیگما هیدرید"
+
+msgid "Sky at %s"
+msgstr "آسمان در %s"
+
+msgid "Sky conditions not available"
+msgstr "شرایط آسمان در دسترس نیست"
+
+msgid "Sky dome"
+msgstr "گنبد آسمان"
+
+msgid "Sky events list"
+msgstr "لیست رویدادهای آسمان"
+
+msgid "Sky now (%s). Above the horizon: %s"
+msgstr "اکنون آسمان (%s). بالای افق: %s"
+
+msgid "Sky time"
+msgstr "زمان آسمان"
+
+msgid "Solar eclipse"
+msgstr "خورشید گرفتگی"
+
+msgid "Solar flux F10.7: %s sfu"
+msgstr "شار خورشیدی F10.7: %s sfu"
+
+msgid "Solar system"
+msgstr "منظومه شمسی"
+
+msgid "Solar system (Sun at the centre)"
+msgstr "منظومه شمسی (خورشید در مرکز)"
+
+msgid "Some sources unavailable: %s"
+msgstr "برخی از منابع در دسترس نیستند: %s"
+
+msgid "Southern Delta Aquariids"
+msgstr "دلتای دلتای جنوبی"
+
+msgid "Southern Taurids"
+msgstr "تورید جنوبی"
+
+msgid "Space weather"
+msgstr "آب و هوای فضا"
+
+msgid "Speed"
+msgstr "سرعت"
+
+msgid "Speed: %d days per step"
+msgstr "سرعت: %d روز در هر مرحله"
+
+msgid "Speed: %s km/s"
+msgstr "سرعت: %s کیلومتر بر ثانیه"
+
+msgid "Spica"
+msgstr "اسپیکا"
+
+msgid "Strong storm (G2): aurora possible in N. Italy"
+msgstr "طوفان شدید (G2): شفق قطبی در شمال ایتالیا امکان پذیر است"
+
+msgid "Sun"
+msgstr "خورشید"
+
+msgid "Sun at the zenith over %.1f°, %.1f°"
+msgstr "خورشید در نقطه اوج بیش از %.1f°, %.1f°"
+
+msgid "Sun."
+msgstr "خورشید"
+
+msgid "Sun:  rises %s  -  sets %s"
+msgstr "خورشید: طلوع %s - غروب %s"
+
+msgid "Sunrise %s"
+msgstr "طلوع خورشید %s"
+
+msgid "Sunset %s"
+msgstr "غروب آفتاب %s"
+
+msgid "TONIGHT: %s"
+msgstr "امشب: %s"
+
+msgid "Taurus"
+msgstr "ثور"
+
+msgid "Telescope needed"
+msgstr "تلسکوپ مورد نیاز"
+
+msgid "The ISS is now over latitude %.1f°, longitude %.1f°, at %.0f km altitude, travelling at about 27,600 km/h."
+msgstr "ایستگاه فضایی بین‌المللی اکنون بیش از عرض جغرافیایی %1f°، طول جغرافیایی %1f°، در ارتفاع %0f کیلومتر است و با سرعتی در حدود 27600 کیلومتر در ساعت حرکت می‌کند."
+
+msgid "The log is empty"
+msgstr "لاگ خالی است"
+
+msgid "The whole Earth"
+msgstr "کل زمین"
+
+msgid "Thu"
+msgstr "پنج شنبه"
+
+msgid "Time of the evening alert"
+msgstr "زمان هشدار عصر"
+
+msgid "Tip: a fist at arm's length covers about 10° of sky."
+msgstr "نکته: یک مشت به اندازه دست حدود 10 درجه از آسمان را می پوشاند."
+
+msgid "Tonight"
+msgstr "امشب"
+
+msgid "Tonight in the sky:"
+msgstr "امشب در آسمان:"
+
+msgid "Tonight's sky, planets, events, space weather and news"
+msgstr "آسمان امشب، سیارات، رویدادها، آب و هوای فضا و اخبار"
+
+msgid "Too close to the Sun"
+msgstr "خیلی نزدیک به خورشید"
+
+msgid "Too low / twilight"
+msgstr "خیلی کم / گرگ و میش"
+
+msgid "Transit:     %s"
+msgstr "حمل و نقل: %s"
+
+msgid "Tue"
+msgstr "سه شنبه"
+
+msgid "Up to Jupiter"
+msgstr "تا مشتری"
+
+msgid "Up to Pluto"
+msgstr "تا پلوتون"
+
+msgid "Upcoming launches"
+msgstr "راه اندازی های آینده"
+
+msgid "Updated %s  -  data: NOAA, NASA, Open-Meteo, 7Timer"
+msgstr "%s به‌روزرسانی شد - داده‌ها: NOAA، NASA، Open-Meteor، 7Timer"
+
+msgid "Uranus"
+msgstr "اورانوس"
+
+msgid "Ursa Major"
+msgstr "دب اکبر"
+
+msgid "Ursa Minor"
+msgstr "دب صغیر"
+
+msgid "Ursids"
+msgstr "ارسیدها"
+
+msgid "Use 7Timer seeing forecast"
+msgstr "از پیش‌بینی 7Timer استفاده کنید"
+
+msgid "Venus"
+msgstr "زهره"
+
+msgid "Visible %s-%s"
+msgstr "%s-%s قابل مشاهده است"
+
+msgid "Visible with binoculars"
+msgstr "قابل مشاهده با دوربین دوچشمی"
+
+msgid "W"
+msgstr "دبلیو"
+
+msgid "WHERE TO LOOK"
+msgstr "کجا باید نگاه کرد"
+
+msgid "Waning Crescent"
+msgstr "هلال رو به زوال"
+
+msgid "Waning Gibbous"
+msgstr "وینگ گیبوس"
+
+msgid "Waxing Crescent"
+msgstr "هلال اپیلاسیون"
+
+msgid "Waxing Gibbous"
+msgstr "اپیلاسیون گیبوس"
+
+msgid "Wed"
+msgstr "چهارشنبه"
+
+msgid "Whole planetary system"
+msgstr "کل منظومه سیاره ای"
+
+msgid "Whole system (log scale)"
+msgstr "کل سیستم (مقیاس ورود)"
+
+msgid ""
+"YELLOW: search a city.  BLUE: detect position from internet (approximate).\n"
+"For a precise position edit latitude/longitude, e.g. from Google Maps (right click on your balcony > copy coordinates).  Decimal degrees: 41.9028"
+msgstr "زرد: جستجو در یک شهر. آبی: تشخیص موقعیت از اینترنت (تقریبی).\nبرای موقعیت دقیق، طول و عرض جغرافیایی را ویرایش کنید، به عنوان مثال. از Google Maps (روی بالکن خود کلیک راست کنید > مختصات را کپی کنید). درجات اعشاری: 41.9028"
+
+msgid "You are here: %s  %.2f°, %.2f°"
+msgstr "شما اینجا هستید: %s %.2f°, %.2f°"
+
+msgid "ZHR %d, Moon %d%%, conditions %s. Parent: %s. Active %02d/%02d - %02d/%02d"
+msgstr "ZHR %d، ماه %d%، شرایط %s. والد: %s. %02d/%02d فعال - %02d/%02d"
+
+msgid "Zenith"
+msgstr "اوج"
+
+msgid "Zoom %d/8: %s"
+msgstr "بزرگنمایی %d/8: %s"
+
+msgid "about %.0f AU from the Sun (%.1f light hours)"
+msgstr "حدود %0f AU از خورشید (%.1f ساعت نوری)"
+
+msgid "about %s fists above the horizon (arm stretched)"
+msgstr "حدود %s مشت بالای افق (بازو کشیده)"
+
+msgid "day"
+msgstr "روز"
+
+msgid "east (evening)"
+msgstr "شرق (عصر)"
+
+msgid "evening (E)"
+msgstr "عصر (E)"
+
+msgid "excellent"
+msgstr "عالی"
+
+msgid "fair"
+msgstr "منصفانه"
+
+msgid "in %d days"
+msgstr "در %d روز"
+
+msgid "just above the horizon"
+msgstr "درست بالای افق"
+
+msgid "mag %.1f"
+msgstr "ممکن است %.1f"
+
+msgid "morning (W)"
+msgstr "صبح (W)"
+
+msgid "next %s days"
+msgstr "%s روز آینده"
+
+msgid "next 3 days"
+msgstr "3 روز آینده"
+
+msgid "night"
+msgstr "شب"
+
+msgid "not visible"
+msgstr "قابل مشاهده نیست"
+
+msgid "poor (moonlight)"
+msgstr "فقیر (مهتاب)"
+
+msgid "today"
+msgstr "امروز"
+
+msgid "visible, mag %.1f"
+msgstr "قابل مشاهده، mag %.1f"
+
+msgid "west (morning)"
+msgstr "غرب (صبح)"
+
+msgid "↑↓ scroll"
+msgstr "↑↓ پیمایش کنید"
+
+msgid "▲▼ object  •  ◄► day  •  CH+/- or 1-8 zoom  •  OK navigate  •  INFO Earth"
+msgstr "شی ▲▼ • ◄► روز • CH+/- یا زوم 1-8 • پیمایش تأیید • INFO Earth"
+
+msgid "◄► day  •  CH+/- scroll"
+msgstr "◄► روز • CH+/- پیمایش کنید"
+
+msgid "☀ Sun this way"
+msgstr "☀ اینجوری آفتاب بگیر"
