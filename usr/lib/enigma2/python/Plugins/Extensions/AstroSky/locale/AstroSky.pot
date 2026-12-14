@@ -1,130 +1,334 @@
-# AstroSky translations
-# Copyright (C) 2026 Lululla Team
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"Language: \n"
-"MIME-Version: 1.0\n"
+"Project-Id-Version: AstroSky\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "%.1f deg, %s sky"
+msgid "Welcome to AstroSky"
 msgstr ""
 
-msgid "%.2f AU from Earth"
+msgid "Tonight's sky (main screen)"
 msgstr ""
 
-msgid "%.2f AU from Sun  -  %.2f AU from Earth  -  elong. %.0f°"
+msgid "The menu (MENU key)"
 msgstr ""
 
-msgid "%.2f AU from Sun  -  %.2f AU from Earth (light %.1f min)  -  elong. %.0f° %s"
+msgid "Plan of the evening"
 msgstr ""
 
-msgid "%.2f AU from the Sun, %.2f AU from Earth, %.0f° from the Sun"
+msgid "Astronomical calendar"
 msgstr ""
 
-msgid "%.3f AU from the Sun  -  light %.1f min"
+msgid "Day page"
 msgstr ""
 
-msgid "%d km from Earth"
+msgid "Events list"
 msgstr ""
 
-msgid "%d%% lit, %.1f days"
+msgid "Object details"
 msgstr ""
 
-msgid "%s  %.2f°, %.2f°"
+msgid "Solar system"
 msgstr ""
 
-msgid "%s  -  %.1f LD  -  ~%d m  -  %d km/h%s"
+msgid "Satellites"
 msgstr ""
 
-msgid "%s %s → max %d° %s → %s %s"
+msgid "Deep sky tonight (Messier)"
 msgstr ""
 
-msgid "%s (somewhere on Earth)"
+msgid "Deep-sky object"
 msgstr ""
 
-msgid "%s - %s conjunction"
+msgid "Bright comets"
 msgstr ""
 
-msgid "%s active"
+msgid "Moon map"
 msgstr ""
 
-msgid "%s at opposition"
+msgid "Eclipses"
 msgstr ""
 
-msgid "%s at quadrature"
+msgid "Eclipse details"
 msgstr ""
 
-msgid "%s greatest elongation"
+msgid "Space weather"
 msgstr ""
 
-msgid "%s is below the horizon"
+msgid "Live images"
 msgstr ""
 
-msgid "%s km from Earth  -  %d%% lit"
+msgid "News"
 msgstr ""
 
-msgid "%s passes over"
+msgid "Article"
 msgstr ""
 
-msgid "%s passes over at %s (max %d°), but it cannot be seen: daylight or Earth's shadow."
+msgid "Rocket launches"
 msgstr ""
 
-msgid "%s peak"
+msgid "Today in space history"
 msgstr ""
 
-msgid "%s visible at %s from %s, mag %.1f"
+msgid "Space gallery"
 msgstr ""
 
-msgid "%s: look %s (%d°), %d° high"
+msgid "My instrument"
 msgstr ""
 
-msgid "%s: look %s at %s, it climbs to %d° in the %s at %s, disappears %s at %s. Magnitude %.1f%s"
+msgid "Setup"
 msgstr ""
 
-msgid "(asteroid)"
+msgid "Alerts while watching TV"
 msgstr ""
 
-msgid "(dwarf planet)"
+msgid "Web page"
 msgstr ""
 
-msgid "(exit pupil larger than the eye)"
+msgid "About AstroSky"
 msgstr ""
 
-msgid "(not visible)"
+msgid "Debug log"
 msgstr ""
 
-msgid "(space probe)"
+msgid "Glossary"
 msgstr ""
 
-msgid "(too high: blurry image)"
+msgid "Problems and questions"
 msgstr ""
 
-msgid "+ 1 day"
+msgid "AstroSky"
 msgstr ""
 
-msgid "+%d more"
+msgid "No help for this screen."
 msgstr ""
 
-msgid "-  bar = 1 AU"
+msgid "Press HELP in any screen to read its guide. MENU > Complete guide shows all of them."
 msgstr ""
 
-msgid "-  seeing %.0f/8"
+msgid "AstroSky - complete guide"
 msgstr ""
 
-msgid "- 1 day"
+msgid "AstroSky shows what happens in the sky above YOUR position: planets, the Moon, stars, events, satellites, eclipses, comets and deep-sky objects, plus space weather, live pictures and astronomy news."
 msgstr ""
 
-msgid "- as bright as a bright star"
+msgid "All the astronomy is calculated on the receiver, so the sky, the planets and the events work even without internet. Internet is used for weather, space weather, news, pictures and orbital data."
 msgstr ""
 
-msgid "- brighter than Jupiter!"
+msgid "GETTING STARTED"
+msgstr ""
+
+msgid "1. At the first start AstroSky detects your position from the internet (city level)."
+msgstr ""
+
+msgid "2. For precise times and directions open MENU > Setup and search your city or enter your exact coordinates."
+msgstr ""
+
+msgid "3. Open MENU > My instrument and sky quality and tell AstroSky what you observe with."
+msgstr ""
+
+msgid "4. In every screen press HELP to read what it shows and which keys you can use."
+msgstr ""
+
+msgid "HOW TO READ DIRECTIONS AND HEIGHTS"
+msgstr ""
+
+msgid "Directions: N north, E east, S south, W west (and NE, SE, SW, NW). Azimuth in degrees: 0 north, 90 east, 180 south, 270 west."
+msgstr ""
+
+msgid "Height (altitude) above the horizon in degrees: 0 on the horizon, 90 straight overhead (the zenith). A fist at arm's length covers about 10 degrees."
+msgstr ""
+
+msgid "Magnitude: the brightness. Smaller numbers are brighter; negative numbers are very bright (Venus -4, Jupiter -2). Under a dark sky the eye reaches about magnitude 6."
+msgstr ""
+
+msgid "All times are local times of your receiver."
+msgstr ""
+
+msgid "WHAT YOU SEE"
+msgstr ""
+
+msgid "Left: the sky above you, live. Three views, change them with LEFT/RIGHT:"
+msgstr ""
+
+msgid "  Sky dome: the whole sky as seen lying on your back, north at the top, east on the left. Planets, Moon, bright stars and constellation lines move every minute."
+msgstr ""
+
+msgid "  The pink circle marks the object of the night; the orange dashed line is the track of the next visible ISS pass."
+msgstr ""
+
+msgid "  Horizon view: what is above the horizon (visible) and what is below it (hidden by the Earth). East on the left, west on the right."
+msgstr ""
+
+msgid "  Earth globe: the Earth centred on your position with live day and night."
+msgstr ""
+
+msgid "Top right: Moon card (phase photo, rise/set, distance) and live Sun picture with the Kp index."
+msgstr ""
+
+msgid "Middle: dark-sky hours, sky quality (Bortle) and the night rating (clouds, humidity, seeing, Moon, light pollution)."
+msgstr ""
+
+msgid "Yellow line: tonight's events, the object of the night, visible satellite passes and the events of the coming days, one at a time."
+msgstr ""
+
+msgid "Table: rise, set, magnitude, best time and direction for the Moon and every planet. Green = visible tonight."
+msgstr ""
+
+msgid "The box at the bottom left tells you where to look for the object selected in the table."
+msgstr ""
+
+msgid "KEYS"
+msgstr ""
+
+msgid "UP/DOWN: choose an object in the table (the box at the bottom left tells you where to look)"
+msgstr ""
+
+msgid "OK: details of the selected object"
+msgstr ""
+
+msgid "LEFT/RIGHT: change the left view"
+msgstr ""
+
+msgid "MENU: calendar, solar system, satellites, deep sky, eclipses and all the other screens, setup"
+msgstr ""
+
+msgid "INFO: about, credits and support (QR codes)"
+msgstr ""
+
+msgid "HELP: the guide of the current screen"
+msgstr ""
+
+msgid "GREEN: space weather  -  YELLOW: news  -  BLUE: live images  -  RED/EXIT: close"
+msgstr ""
+
+msgid "Plan of the evening: what to look at tonight and when."
+msgstr ""
+
+msgid "Astronomical calendar: the month, day by day."
+msgstr ""
+
+msgid "Solar system: navigable map with the Sun in the centre."
+msgstr ""
+
+msgid "Deep sky tonight: the Messier objects you can see tonight."
+msgstr ""
+
+msgid "Satellites: visible passes of the ISS and other satellites."
+msgstr ""
+
+msgid "Bright comets: comets you can look for now."
+msgstr ""
+
+msgid "Eclipses: solar and lunar eclipses of the next years."
+msgstr ""
+
+msgid "Moon map: seas, craters and the best targets of tonight."
+msgstr ""
+
+msgid "Rocket launches and Today in space history."
+msgstr ""
+
+msgid "Space gallery: Hubble, Webb, ESO, NASA and the Mars rovers."
+msgstr ""
+
+msgid "Sky events list, Space weather, News, Live images."
+msgstr ""
+
+msgid "My instrument and sky quality, Setup / position."
+msgstr ""
+
+msgid "Complete guide (this text), About AstroSky, Show debug log."
+msgstr ""
+
+msgid "A ready-made programme for tonight: what to look at and when, in order of time, chosen for your instrument and the quality of your sky."
+msgstr ""
+
+msgid "Planets, the Moon and the best Messier objects are placed when they are high; satellite passes and sky events keep their exact time."
+msgstr ""
+
+msgid "Objects too faint for your instrument or for your sky are left out."
+msgstr ""
+
+msgid "GREEN: instrument (naked eye, binoculars, telescope)"
+msgstr ""
+
+msgid "YELLOW: plan from sunset / from now"
+msgstr ""
+
+msgid "OK on a deep-sky object: details and photos"
+msgstr ""
+
+msgid "The month at a glance: every day shows how much of the Moon is lit and up to two events. The green frame is the selected day, today's number is yellow."
+msgstr ""
+
+msgid "On the right: Sun and Moon times, the events of the selected day with their best visibility, active meteor showers."
+msgstr ""
+
+msgid "Arrows: move the selection (LEFT/RIGHT one day, UP/DOWN one week)"
+msgstr ""
+
+msgid "OK: open the day page with sky map and photos"
+msgstr ""
+
+msgid "YELLOW / BLUE: previous / next month"
+msgstr ""
+
+msgid "GREEN: list of all events"
+msgstr ""
+
+msgid "CH+ / CH-: scroll the day details"
+msgstr ""
+
+msgid "Everything about one day: the sky that evening, the Moon photo for that phase, all events with explanations and NASA photos related to the main event."
+msgstr ""
+
+msgid "GREEN: sky map at 21:00, midnight or 05:00"
+msgstr ""
+
+msgid "YELLOW / BLUE: previous / next photo"
+msgstr ""
+
+msgid "LEFT/RIGHT: previous / next day"
+msgstr ""
+
+msgid "UP/DOWN or CH+/CH-: scroll the text"
+msgstr ""
+
+msgid "All coming events in order: Moon phases, conjunctions, oppositions, meteor showers, eclipses, apogee/perigee, quadratures, equinoxes and solstices."
+msgstr ""
+
+msgid "Conjunction: two objects close together in the sky. Opposition: a planet opposite the Sun, at its best. Occultation: the Moon passes in front of a star or a planet."
+msgstr ""
+
+msgid "The box at the bottom explains the selected event."
+msgstr ""
+
+msgid "UP/DOWN: choose an event  -  OK: open that day"
+msgstr ""
+
+msgid "GREEN: filter by type (all, Moon, planets, meteors, eclipses and seasons)"
+msgstr ""
+
+msgid "Where to look now and at the best time of the night, rise/transit/set, magnitude, distance, phase, constellation and a short description."
+msgstr ""
+
+msgid "Tip: a fist at arm's length covers about 10 degrees of sky."
+msgstr ""
+
+msgid "UP/DOWN: scroll  -  OK/EXIT: back"
+msgstr ""
+
+msgid "Map on the left with the Sun in the centre, list on the right with icon, details and an eye: green = visible tonight, red = not visible."
+msgstr ""
+
+msgid "Green lines go from the Earth to the planets you can see; red dashed lines to those too close to the Sun. The blue sector is the night side of the Earth."
+msgstr ""
+
+msgid "The list also contains the Moon, the main asteroids, the dwarf planets (JPL data) and the Voyager and New Horizons probes."
+msgstr ""
+
+msgid "ZOOM (number keys 1-8 or CH+/CH-)"
 msgstr ""
 
 msgid "5 = the whole planetary system (start). 4, 3, 2, 1 = wider: Pluto, Kuiper belt, heliopause and Voyager probes, Oort cloud and Sedna."
@@ -133,79 +337,571 @@ msgstr ""
 msgid "6, 7, 8 = closer: up to Jupiter, inner planets, close-up. From zoom 6 the map follows the object chosen in the list."
 msgstr ""
 
-msgid "90 deg %s of the Sun"
+msgid "UP/DOWN: choose an object (the map centres on it from zoom 6)"
 msgstr ""
 
-msgid "< Month"
+msgid "LEFT/RIGHT: one day back / forward"
 msgstr ""
 
-msgid "< Photo"
+msgid "OK: navigation mode - the arrows move the map; OK again to go back to the list"
 msgstr ""
 
-msgid "A lunar eclipse is safe to watch with the naked eye."
+msgid "INFO: Earth-Moon system, then the whole Earth"
+msgstr ""
+
+msgid "GREEN: now  -  YELLOW: play/pause the animation  -  BLUE: animation speed"
+msgstr ""
+
+msgid "Passes of the ISS, the Chinese station Tiangong and the Hubble telescope over your position in the next 3 days."
 msgstr ""
 
 msgid "A pass is visible when the satellite is lit by the Sun while your sky is dark: usually in the first hours after sunset or before dawn."
 msgstr ""
 
-msgid "A ready-made programme for tonight: what to look at and when, in order of time, chosen for your instrument and the quality of your sky."
+msgid "The text below tells you where it appears, how high it climbs, where it disappears and how bright it is."
 msgstr ""
 
-msgid "AUTHOR"
+msgid "A satellite looks like a bright star moving steadily, without blinking lights. It may fade suddenly when it enters the Earth's shadow."
 msgstr ""
 
-msgid "About AstroSky"
+msgid "GREEN: only visible passes / all passes"
 msgstr ""
 
-msgid "Above 20° from %s to %s"
-msgstr ""
-
-msgid "Above the horizon: visible"
-msgstr ""
-
-msgid "Active"
-msgstr ""
-
-msgid "Active meteor showers: %s"
-msgstr ""
-
-msgid "Aldebaran"
-msgstr ""
-
-msgid "Alert for geomagnetic storms (aurora)"
-msgstr ""
-
-msgid "Alert for tonight's sky events"
-msgstr ""
-
-msgid "Alert for visible ISS / satellite passes"
+msgid "YELLOW: where the ISS is right now"
 msgstr ""
 
 msgid "Alerts before each visible pass can be enabled in the setup."
 msgstr ""
 
+msgid "The 110 objects of the Messier catalogue that rise above 20 degrees in tonight's dark hours: galaxies, star clusters and nebulae, best ones first."
+msgstr ""
+
+msgid "For each object: best time, direction, height, magnitude and the instrument you need (naked eye, binoculars, small telescope)."
+msgstr ""
+
+msgid "Objects shown in grey with 'sky too bright' are too faint for your instrument under your sky (see My instrument and sky quality)."
+msgstr ""
+
+msgid "Every day one of the best is chosen as the 'object of the night' and shown on the main screen."
+msgstr ""
+
+msgid "UP/DOWN: choose  -  OK: details and NASA photos"
+msgstr ""
+
+msgid "GREEN: filter (all, naked eye and binoculars, galaxies, clusters, nebulae)"
+msgstr ""
+
+msgid "Type, constellation, magnitude, size, where to look tonight and the instrument you need, with photos from the NASA library."
+msgstr ""
+
+msgid "YELLOW: next photo  -  UP/DOWN: scroll  -  OK/EXIT: back"
+msgstr ""
+
+msgid "Comets brighter than magnitude 12, computed from the orbital elements of the Minor Planet Center (updated every day)."
+msgstr ""
+
+msgid "For each comet: magnitude, distance, best time and direction tonight, days to perihelion and the instrument you need."
+msgstr ""
+
+msgid "Comet brightness is hard to predict: a comet can be brighter or fainter than expected."
+msgstr ""
+
+msgid "UP/DOWN: choose  -  OK: NASA photos"
+msgstr ""
+
+msgid "The Moon with the main seas, craters and the Apollo landing sites, and the shadow of tonight's phase."
+msgstr ""
+
+msgid "Yellow names are near the terminator, where long shadows make craters and mountains stand out: the best targets tonight. Green = lit, grey = in the dark."
+msgstr ""
+
+msgid "LEFT/RIGHT or YELLOW/BLUE: one day back / forward  -  GREEN: today"
+msgstr ""
+
+msgid "Solar and lunar eclipses of the next 5 years, with their type and whether you can see them from your position."
+msgstr ""
+
+msgid "UP/DOWN: choose  -  OK: local times, magnitude and globe"
+msgstr ""
+
+msgid "For a solar eclipse: start, maximum and end times for your position, how much of the Sun is covered and where to look. For a lunar eclipse: how high the Moon is."
+msgstr ""
+
+msgid "The globe shows the Earth at the moment of the eclipse: solar eclipses are seen from the day side, lunar eclipses from the night side."
+msgstr ""
+
+msgid "Never look at the Sun without certified eclipse glasses."
+msgstr ""
+
+msgid "Geomagnetic activity (Kp index), solar wind, solar flux, solar flares of the last 7 days and asteroids passing near the Earth. Data from NOAA and NASA."
+msgstr ""
+
+msgid "Kp 5 or more means a geomagnetic storm: with Kp 7+ the aurora can be seen even from Italy."
+msgstr ""
+
+msgid "Solar flares: classes C, M and X, each ten times stronger than the previous one."
+msgstr ""
+
+msgid "GREEN: next image (aurora oval, Sun, CMEs)  -  UP/DOWN: scroll"
+msgstr ""
+
+msgid "Pictures updated by the observatories every few minutes: the Sun in different wavelengths (SDO), coronal mass ejections (SOHO) and the aurora forecast."
+msgstr ""
+
+msgid "UP/DOWN: choose  -  GREEN: reload"
+msgstr ""
+
+msgid "Astronomy news from many sources (NASA, ESA, INAF, ASI and others). 'All sources' shows the latest ones from every feed, newest first."
+msgstr ""
+
+msgid "UP/DOWN: choose  -  OK: read the article"
+msgstr ""
+
+msgid "GREEN / YELLOW: previous / next source"
+msgstr ""
+
+msgid "BLUE: upcoming rocket launches"
+msgstr ""
+
+msgid "Full text and picture of the article. If the feed only has a summary, AstroSky downloads the whole page."
+msgstr ""
+
+msgid "BLUE: translate into your language / back to the original"
+msgstr ""
+
+msgid "The next rocket launches in the world with a live countdown, rocket, launch pad, orbit and mission."
+msgstr ""
+
+msgid "OK: details and picture  -  YELLOW: today in space history"
+msgstr ""
+
+msgid "Space and astronomy events that happened on this day in past years (from Wikipedia)."
+msgstr ""
+
+msgid "The latest pictures from Hubble, Webb, ESO and NASA and the raw images of the Mars rovers Perseverance and Curiosity."
+msgstr ""
+
+msgid "UP/DOWN: choose a picture  -  OK: description"
+msgstr ""
+
+msgid "Enter your telescope (aperture, focal length, eyepieces) and binoculars: AstroSky calculates magnification, true field, exit pupil, faintest star and resolving power."
+msgstr ""
+
+msgid "Sky quality: Bortle 1 is a perfectly dark sky, 9 is a city centre. 'Automatic' reads it from the world light-pollution atlas for your position."
+msgstr ""
+
+msgid "The instrument and the sky quality decide which objects the plan of the evening and the deep-sky list suggest."
+msgstr ""
+
+msgid "LEFT/RIGHT or numbers: change a value  -  GREEN: save  -  RED: cancel"
+msgstr ""
+
+msgid "Your position is used for every calculation. For the best precision enter the coordinates of your observing place (for example from Google Maps: right click > copy coordinates)."
+msgstr ""
+
+msgid "OPTIONS"
+msgstr ""
+
+msgid "City name, latitude, longitude: your observing place (decimal degrees, north and east positive)."
+msgstr ""
+
+msgid "Minimum altitude for 'visible': below this height an object counts as not visible (trees, houses)."
+msgstr ""
+
+msgid "Events: days ahead: how far the events list looks into the future."
+msgstr ""
+
+msgid "Default news feed: the source opened first in the news."
+msgstr ""
+
+msgid "Use 7Timer seeing forecast: adds seeing and transparency to the night rating."
+msgstr ""
+
+msgid "Show constellation lines: the figures in the sky dome."
+msgstr ""
+
+msgid "Sky quality (Bortle): automatic from the atlas or chosen by you."
+msgstr ""
+
+msgid "Translate news automatically: articles are translated into the language of the receiver."
+msgstr ""
+
+msgid "Pop-up alerts: see the Alerts page of this guide."
+msgstr ""
+
+msgid "Show in extensions menu: AstroSky also in the blue-button menu (needs a GUI restart)."
+msgstr ""
+
+msgid "YELLOW: search a city  -  BLUE: detect the position from internet"
+msgstr ""
+
+msgid "GREEN: save  -  RED: cancel"
+msgstr ""
+
+msgid "AstroSky can show a small pop-up while you watch TV. Enable or disable each type in Setup."
+msgstr ""
+
+msgid "Satellite passes: a few minutes before a visible pass of the ISS or of another satellite, with where to look."
+msgstr ""
+
+msgid "Geomagnetic storms: when the Kp index reaches 5 or more (possible aurora)."
+msgstr ""
+
+msgid "Evening summary: at the chosen hour, tonight's events (meteor showers, conjunctions, eclipses, oppositions)."
+msgstr ""
+
+msgid "The alerts start a few minutes after the receiver is switched on."
+msgstr ""
+
+msgid "If OpenWebif is installed, AstroSky is also available in the browser of your phone or computer: http://IP-of-the-receiver/astrosky"
+msgstr ""
+
+msgid "It shows tonight's planets, the object of the night and the best deep-sky objects, satellite passes, the events of the month and the eclipses."
+msgstr ""
+
+msgid "The page is registered when Enigma2 starts: after installing AstroSky restart the GUI once."
+msgstr ""
+
+msgid "Version, author, credits for the data and the calculations, and the QR codes to support the development."
+msgstr ""
+
+msgid "Errors and failed downloads, newest first. Send this file to the developer when something does not work."
+msgstr ""
+
+msgid "File: /home/root/logs/AstroSky.log (or /tmp/AstroSky/ when that folder does not exist). Lines starting with 'slow:' show operations that took more than 1.5 seconds."
+msgstr ""
+
+msgid "Zenith: the point straight above you. Nadir: the point below your feet."
+msgstr ""
+
+msgid "Azimuth: the direction along the horizon, from north (0) through east (90), south (180) and west (270)."
+msgstr ""
+
+msgid "Transit (culmination): the moment when an object is highest in the sky, due south from the northern hemisphere."
+msgstr ""
+
+msgid "Twilight: civil (Sun down to -6), nautical (-12), astronomical (-18). Real darkness starts after astronomical twilight."
+msgstr ""
+
+msgid "Elongation: the angle between a planet and the Sun. Mercury and Venus are best at greatest elongation."
+msgstr ""
+
+msgid "Opposition: an outer planet opposite the Sun, visible all night and at its brightest."
+msgstr ""
+
+msgid "Conjunction: two objects close together in the sky (only a perspective effect)."
+msgstr ""
+
+msgid "Perigee / apogee: the Moon at its closest / farthest from the Earth."
+msgstr ""
+
+msgid "Terminator: the line between day and night on the Moon; craters look best near it."
+msgstr ""
+
+msgid "AU (astronomical unit): the Earth-Sun distance, about 150 million km."
+msgstr ""
+
+msgid "Seeing: the steadiness of the air. Transparency: how clear the air is."
+msgstr ""
+
+msgid "Bortle scale: sky darkness from 1 (perfectly dark) to 9 (city centre)."
+msgstr ""
+
+msgid "Kp index: geomagnetic activity from 0 to 9; 5 or more is a storm."
+msgstr ""
+
+msgid "ZHR: the number of meteors per hour that a shower would show under perfect conditions."
+msgstr ""
+
+msgid "Times or directions look wrong: check your position in Setup and the time zone of the receiver."
+msgstr ""
+
+msgid "Weather, news or pictures do not appear: the internet connection or that website is not available; the rest of AstroSky keeps working. Look at the debug log."
+msgstr ""
+
+msgid "No satellite passes: the orbital data could not be downloaded; AstroSky uses the last copy and tries again later."
+msgstr ""
+
+msgid "The web page answers 'Not found': restart the GUI once after the installation, OpenWebif must be installed."
+msgstr ""
+
+msgid "The receiver feels slow for a few seconds: heavy calculations run in the background when a screen opens and are cached afterwards."
+msgstr ""
+
+msgid "Something else: send the debug log (MENU > Show debug log) to the developer."
+msgstr ""
+
+msgid "New Moon"
+msgstr ""
+
+msgid "Waxing Crescent"
+msgstr ""
+
+msgid "First Quarter"
+msgstr ""
+
+msgid "Waxing Gibbous"
+msgstr ""
+
+msgid "Full Moon"
+msgstr ""
+
+msgid "Waning Gibbous"
+msgstr ""
+
+msgid "Last Quarter"
+msgstr ""
+
+msgid "Waning Crescent"
+msgstr ""
+
+msgid "N"
+msgstr ""
+
+msgid "NE"
+msgstr ""
+
+msgid "E"
+msgstr ""
+
+msgid "SE"
+msgstr ""
+
+msgid "S"
+msgstr ""
+
+msgid "SW"
+msgstr ""
+
+msgid "W"
+msgstr ""
+
+msgid "NW"
+msgstr ""
+
 msgid "All"
 msgstr ""
 
-msgid "All coming events in order: Moon phases, conjunctions, oppositions, meteor showers, eclipses, apogee/perigee, quadratures, equinoxes and solstices."
+msgid "Moon phases"
 msgstr ""
 
-msgid "All passes"
+msgid "Planets"
 msgstr ""
 
-msgid "All sources"
+msgid "Meteor showers"
 msgstr ""
 
-msgid "Alpha Aurigids"
+msgid "Eclipses & seasons"
+msgstr ""
+
+msgid "Quiet"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Minor storm (G1)"
+msgstr ""
+
+msgid "Strong storm (G2): aurora possible in N. Italy"
+msgstr ""
+
+msgid "Severe storm (G3+): aurora possible in Italy"
+msgstr ""
+
+msgid "%s peak"
+msgstr ""
+
+msgid "%s - %s conjunction"
+msgstr ""
+
+msgid "%s at opposition"
+msgstr ""
+
+msgid "%s greatest elongation"
+msgstr ""
+
+msgid "%s (somewhere on Earth)"
+msgstr ""
+
+msgid "Solar eclipse"
+msgstr ""
+
+msgid "Lunar eclipse"
+msgstr ""
+
+msgid "March equinox"
+msgstr ""
+
+msgid "June solstice"
+msgstr ""
+
+msgid "September equinox"
+msgstr ""
+
+msgid "December solstice"
+msgstr ""
+
+msgid "Moon latitude %.2f deg at syzygy"
+msgstr ""
+
+msgid "Mag %.1f - best of the year"
+msgstr ""
+
+msgid "%.1f deg, %s sky"
+msgstr ""
+
+msgid "evening (E)"
+msgstr ""
+
+msgid "morning (W)"
+msgstr ""
+
+msgid "Separation %.1f deg"
+msgstr ""
+
+msgid "ZHR %d, Moon %d%%, conditions %s. Parent: %s. Active %02d/%02d - %02d/%02d"
+msgstr ""
+
+msgid "excellent"
+msgstr ""
+
+msgid "fair"
+msgstr ""
+
+msgid "poor (moonlight)"
+msgstr ""
+
+msgid "Quadrantids"
+msgstr ""
+
+msgid "Lyrids"
+msgstr ""
+
+msgid "Eta Aquariids"
+msgstr ""
+
+msgid "Southern Delta Aquariids"
+msgstr ""
+
+msgid "Perseids"
+msgstr ""
+
+msgid "Draconids"
+msgstr ""
+
+msgid "Orionids"
+msgstr ""
+
+msgid "Southern Taurids"
+msgstr ""
+
+msgid "Northern Taurids"
+msgstr ""
+
+msgid "Leonids"
+msgstr ""
+
+msgid "Geminids"
+msgstr ""
+
+msgid "Ursids"
+msgstr ""
+
+msgid "Gamma Normids"
+msgstr ""
+
+msgid "Eta Lyrids"
+msgstr ""
+
+msgid "June Bootids"
 msgstr ""
 
 msgid "Alpha Capricornids"
 msgstr ""
 
+msgid "Kappa Cygnids"
+msgstr ""
+
+msgid "Alpha Aurigids"
+msgstr ""
+
+msgid "September Epsilon Perseids"
+msgstr ""
+
+msgid "October Camelopardalids"
+msgstr ""
+
 msgid "Alpha Monocerotids"
 msgstr ""
 
-msgid "Also lit:"
+msgid "Puppid-Velids"
+msgstr ""
+
+msgid "Monocerotids"
+msgstr ""
+
+msgid "Sigma Hydrids"
+msgstr ""
+
+msgid "Coma Berenicids"
+msgstr ""
+
+msgid "Moon at perigee"
+msgstr ""
+
+msgid "Moon at apogee"
+msgstr ""
+
+msgid "%d km from Earth"
+msgstr ""
+
+msgid "%s at quadrature"
+msgstr ""
+
+msgid "90 deg %s of the Sun"
+msgstr ""
+
+msgid "east (evening)"
+msgstr ""
+
+msgid "west (morning)"
+msgstr ""
+
+msgid "Pleiades (M45)"
+msgstr ""
+
+msgid "Beehive Cluster (M44)"
+msgstr ""
+
+msgid "Lagoon Nebula (M8)"
+msgstr ""
+
+msgid "Sky dome"
+msgstr ""
+
+msgid "Horizon view"
+msgstr ""
+
+msgid "Earth globe"
+msgstr ""
+
+msgid "Whole system (log scale)"
+msgstr ""
+
+msgid "Up to Jupiter"
+msgstr ""
+
+msgid "Inner planets and asteroid belt"
+msgstr ""
+
+msgid "Earth neighbourhood"
+msgstr ""
+
+msgid "Earth-Moon system"
+msgstr ""
+
+msgid "The whole Earth"
 msgstr ""
 
 msgid "Amas de l'Ecu de Sobieski"
@@ -217,106 +913,10 @@ msgstr ""
 msgid "Andromeda Galaxy"
 msgstr ""
 
-msgid "Antares"
-msgstr ""
-
-msgid "Apollo 11"
-msgstr ""
-
-msgid "Apollo 15"
-msgstr ""
-
-msgid "Apollo 17"
-msgstr ""
-
-msgid "Approximate position, travelling %.1f AU per year"
-msgstr ""
-
-msgid "Apr"
-msgstr ""
-
-msgid "April"
-msgstr ""
-
 msgid "Aquarius"
 msgstr ""
 
-msgid "Aquila"
-msgstr ""
-
-msgid "Arrows: day  •  CH+/- scroll"
-msgstr ""
-
-msgid "Arrows: move the selection (LEFT/RIGHT one day, UP/DOWN one week)"
-msgstr ""
-
-msgid "Article"
-msgstr ""
-
-msgid "Asterism"
-msgstr ""
-
-msgid "AstroSky"
-msgstr ""
-
-msgid "AstroSky - Live images"
-msgstr ""
-
-msgid "AstroSky - News"
-msgstr ""
-
-msgid "AstroSky - Setup"
-msgstr ""
-
-msgid "AstroSky - Sky events"
-msgstr ""
-
-msgid "AstroSky - Space weather"
-msgstr ""
-
-msgid "AstroSky - debug log"
-msgstr ""
-
-msgid "AstroSky menu"
-msgstr ""
-
-msgid "Astronomical calendar"
-msgstr ""
-
-msgid "Astronomical calendar - %s %d"
-msgstr ""
-
-msgid "Astronomy news from many sources (NASA, ESA, INAF, ASI and others). 'All sources' shows the latest ones from every feed, newest first."
-msgstr ""
-
-msgid "At best time %s"
-msgstr ""
-
-msgid "At full Moon there are no shadows: the bright ray systems of Tycho and Copernicus stand out."
-msgstr ""
-
-msgid "At maximum the Sun is %d° high, towards %s"
-msgstr ""
-
-msgid "Aug"
-msgstr ""
-
-msgid "August"
-msgstr ""
-
 msgid "Auriga"
-msgstr ""
-
-msgid "BEST TONIGHT (near the terminator, long shadows):"
-msgstr ""
-
-msgid "BINOCULARS %sx%s: field about %.1f°, faintest star about magnitude %.1f"
-msgstr ""
-
-msgid "BLUE: translate into your language / back to the original"
-msgstr ""
-
-msgid "BLUE: upcoming rocket launches"
 msgstr ""
 
 msgid "Barbell Nebula"
@@ -325,73 +925,13 @@ msgstr ""
 msgid "Beehive Cluster"
 msgstr ""
 
-msgid "Beehive Cluster (M44)"
-msgstr ""
-
-msgid "Begins %s  -  maximum %s  -  ends %s"
-msgstr ""
-
-msgid "Below horizon"
-msgstr ""
-
-msgid "Below the horizon: hidden by the Earth"
-msgstr ""
-
-msgid "Best at %s: %s (%d°), %d° high"
-msgstr ""
-
-msgid "Best at %s: %s, %d° high"
-msgstr ""
-
-msgid "Best view"
-msgstr ""
-
-msgid "Best view:   %s at %.0f° %s"
-msgstr ""
-
-msgid "Best visibility: %s, %s %d° high"
-msgstr ""
-
-msgid "Binoculars"
-msgstr ""
-
 msgid "Black Eye Galaxy"
 msgstr ""
 
 msgid "Bode's Galaxy"
 msgstr ""
 
-msgid "Bootes"
-msgstr ""
-
-msgid "Bright comets"
-msgstr ""
-
-msgid "Bright suburban sky"
-msgstr ""
-
 msgid "Butterfly Cluster"
-msgstr ""
-
-msgid "Bz: %s nT  (negative = favours aurora)"
-msgstr ""
-
-msgid "CALCULATIONS (everything runs on the receiver)"
-msgstr ""
-
-msgid "CH+ / CH-: scroll the day details"
-msgstr ""
-
-msgid "Calculating passes (ISS, Tiangong, Hubble)..."
-msgstr ""
-
-msgid "Calculating positions for %s..."
-msgstr ""
-
-msgid "Calculating..."
-msgstr ""
-
-msgid "Cancel"
 msgstr ""
 
 msgid "Cancer"
@@ -409,9 +949,6 @@ msgstr ""
 msgid "Cassiopeia"
 msgstr ""
 
-msgid "Catalogue: %s"
-msgstr ""
-
 msgid "Cetus"
 msgstr ""
 
@@ -421,337 +958,28 @@ msgstr ""
 msgid "Cigar Galaxy"
 msgstr ""
 
-msgid "City"
-msgstr ""
-
-msgid "City name"
-msgstr ""
-
-msgid "City sky"
-msgstr ""
-
-msgid "Close-up"
-msgstr ""
-
-msgid "Collects %.0f times more light than the eye"
-msgstr ""
-
 msgid "Coma Berenices"
-msgstr ""
-
-msgid "Coma Berenicids"
 msgstr ""
 
 msgid "Coma Pinwheel"
 msgstr ""
 
-msgid "Comet brightness is hard to predict: a comet can be brighter or fainter than expected."
-msgstr ""
-
-msgid "Comets brighter than magnitude 12, computed from the orbital elements of the Minor Planet Center (updated every day)."
-msgstr ""
-
-msgid "Complete guide"
-msgstr ""
-
-msgid "Constellation (approx.): %s"
-msgstr ""
-
 msgid "Crab Nebula"
-msgstr ""
-
-msgid "Craters and mountains are most spectacular near the terminator, the line between day and night."
 msgstr ""
 
 msgid "Cygnus"
 msgstr ""
 
-msgid "Dark sky from %s to %s"
-msgstr ""
-
-msgid "Dark sky from %s to %s  (%dh %02dm)"
-msgstr ""
-
-msgid "Day page"
-msgstr ""
-
-msgid "Daylight %dh %02dm"
-msgstr ""
-
-msgid "Debug log"
-msgstr ""
-
-msgid "Dec"
-msgstr ""
-
-msgid "December"
-msgstr ""
-
-msgid "December solstice"
-msgstr ""
-
-msgid "Deep sky tonight (Messier)"
-msgstr ""
-
-msgid "Deep-sky object"
-msgstr ""
-
-msgid "Default news feed"
-msgstr ""
-
-msgid "Detect position"
-msgstr ""
-
-msgid "Detecting position..."
-msgstr ""
-
-msgid "Distance %s km"
-msgstr ""
-
-msgid "Distance:    %s"
-msgstr ""
-
-msgid "Do you like AstroSky? Buy me a coffee"
-msgstr ""
-
-msgid "Double star"
-msgstr ""
-
 msgid "Draco"
-msgstr ""
-
-msgid "Draconids"
 msgstr ""
 
 msgid "Dumbbell Nebula"
 msgstr ""
 
-msgid "During totality the Moon turns copper red."
-msgstr ""
-
-msgid "E"
-msgstr ""
-
-msgid "EXCELLENT"
-msgstr ""
-
 msgid "Eagle Nebula"
 msgstr ""
 
-msgid "Earth"
-msgstr ""
-
-msgid "Earth - you are here"
-msgstr ""
-
-msgid "Earth globe"
-msgstr ""
-
-msgid "Earth globe: the Earth centred on your position with live day and night."
-msgstr ""
-
-msgid "Earth neighbourhood"
-msgstr ""
-
-msgid "Earth-Moon system"
-msgstr ""
-
-msgid "Eclipse details"
-msgstr ""
-
-msgid "Eclipses"
-msgstr ""
-
-msgid "Eclipses & seasons"
-msgstr ""
-
-msgid "Elnath"
-msgstr ""
-
-msgid "Elongation:  %.1f° %s"
-msgstr ""
-
-msgid "Emission nebula"
-msgstr ""
-
-msgid "Enter your telescope (aperture, focal length, eyepieces) and binoculars: AstroSky calculates magnification, true field, exit pupil, faintest star and resolving power."
-msgstr ""
-
-msgid "Error: %s"
-msgstr ""
-
-msgid "Errors and failed downloads, newest first. Send this file to the developer when something does not work."
-msgstr ""
-
-msgid "Eta Aquariids"
-msgstr ""
-
-msgid "Eta Lyrids"
-msgstr ""
-
-msgid "Events list"
-msgstr ""
-
-msgid "Events: days ahead"
-msgstr ""
-
-msgid "Every day one of the best is chosen as the 'object of the night' and shown on the main screen."
-msgstr ""
-
-msgid "Everything about one day: the sky that evening, the Moon photo for that phase, all events with explanations and NASA photos related to the main event."
-msgstr ""
-
-msgid "Excellent dark site"
-msgstr ""
-
-msgid "Exit"
-msgstr ""
-
-msgid "Eyepiece %g mm: %.0fx, field %.2f° (%.0f'), exit pupil %.1f mm%s"
-msgstr ""
-
-msgid "Eyepiece apparent field (°)"
-msgstr ""
-
-msgid "Eyepieces (mm)"
-msgstr ""
-
-msgid "Eyepieces: focal lengths in mm separated by commas, e.g. 25, 10, 6"
-msgstr ""
-
-msgid "FAIR"
-msgstr ""
-
-msgid "Faint object: it needs a dark sky far from city lights and without the Moon."
-msgstr ""
-
-msgid "Faintest star: about magnitude %.1f"
-msgstr ""
-
-msgid "Feb"
-msgstr ""
-
-msgid "February"
-msgstr ""
-
-msgid "Feed not available: %s"
-msgstr ""
-
-msgid "Filter: %s"
-msgstr ""
-
-msgid "First Quarter"
-msgstr ""
-
-msgid "First start: detecting your position..."
-msgstr ""
-
-msgid "For a solar eclipse: start, maximum and end times for your position, how much of the Sun is covered and where to look. For a lunar eclipse: how high the Moon is."
-msgstr ""
-
-msgid "For each comet: magnitude, distance, best time and direction tonight, days to perihelion and the instrument you need."
-msgstr ""
-
-msgid "For each object: best time, direction, height, magnitude and the instrument you need (naked eye, binoculars, small telescope)."
-msgstr ""
-
-msgid "Forecast max next 24h: Kp %.0f  -  %s"
-msgstr ""
-
-msgid "Fri"
-msgstr ""
-
-msgid "From %s to %s, Moon %d° high%s"
-msgstr ""
-
-msgid "From now"
-msgstr ""
-
-msgid "From sunset"
-msgstr ""
-
-msgid "Full Moon"
-msgstr ""
-
-msgid "Full text and picture of the article. If the feed only has a summary, AstroSky downloads the whole page."
-msgstr ""
-
-msgid "GEOMAGNETIC ACTIVITY"
-msgstr ""
-
-msgid "GOOD"
-msgstr ""
-
-msgid "GREEN / YELLOW: previous / next source"
-msgstr ""
-
-msgid "GREEN: filter (all, naked eye and binoculars, galaxies, clusters, nebulae)"
-msgstr ""
-
-msgid "GREEN: filter by type (all, Moon, planets, meteors, eclipses and seasons)"
-msgstr ""
-
-msgid "GREEN: instrument (naked eye, binoculars, telescope)"
-msgstr ""
-
-msgid "GREEN: list of all events"
-msgstr ""
-
-msgid "GREEN: next image (aurora oval, Sun, CMEs)  -  UP/DOWN: scroll"
-msgstr ""
-
-msgid "GREEN: now  -  YELLOW: play/pause the animation  -  BLUE: animation speed"
-msgstr ""
-
-msgid "GREEN: only visible passes / all passes"
-msgstr ""
-
-msgid "GREEN: save  -  RED: cancel"
-msgstr ""
-
-msgid "GREEN: sky map at 21:00, midnight or 05:00"
-msgstr ""
-
-msgid "GREEN: space weather  -  YELLOW: news  -  BLUE: live images  -  RED/EXIT: close"
-msgstr ""
-
-msgid "Galaxies"
-msgstr ""
-
-msgid "Galaxy"
-msgstr ""
-
-msgid "Gamma Normids"
-msgstr ""
-
 msgid "Gemini"
-msgstr ""
-
-msgid "Geminids"
-msgstr ""
-
-msgid "Geomagnetic activity (Kp index), solar wind, solar flux, solar flares of the last 7 days and asteroids passing near the Earth. Data from NOAA and NASA."
-msgstr ""
-
-msgid "Geomagnetic storm: Kp %.1f. %s"
-msgstr ""
-
-msgid "Globe: the Earth at maximum eclipse. A lunar eclipse can be seen from the whole night side."
-msgstr ""
-
-msgid "Globe: the Earth at maximum eclipse. A solar eclipse can only be seen from the day side."
-msgstr ""
-
-msgid "Globular cluster"
-msgstr ""
-
-msgid "Green lines go from the Earth to the planets you can see; red dashed lines to those too close to the Sun. The blue sector is the night side of the Earth."
-msgstr ""
-
-msgid "Heliopause and Voyager probes"
-msgstr ""
-
-msgid "Help"
 msgstr ""
 
 msgid "Hercules"
@@ -760,550 +988,28 @@ msgstr ""
 msgid "Hercules Globular Cluster"
 msgstr ""
 
-msgid "Here it is now %s"
-msgstr ""
-
-msgid "Horizon view"
-msgstr ""
-
-msgid "Horizon view: what is above the horizon (visible) and what is below it (hidden by the Earth). East on the left, west on the right."
-msgstr ""
-
 msgid "Hydra"
-msgstr ""
-
-msgid "IMAGES"
-msgstr ""
-
-msgid "INFO: Earth-Moon system, then the whole Earth"
-msgstr ""
-
-msgid "INFO: about, credits and support (QR codes)"
-msgstr ""
-
-msgid "ISS now"
-msgstr ""
-
-msgid "Illuminated: %d%%"
-msgstr ""
-
-msgid "In %d minutes: %s"
-msgstr ""
-
-msgid "Inner Oort cloud and Sedna"
-msgstr ""
-
-msgid "Inner planets"
-msgstr ""
-
-msgid "Inner planets and asteroid belt"
-msgstr ""
-
-msgid "Inner-city sky"
-msgstr ""
-
-msgid "Instrument used for the suggestions"
-msgstr ""
-
-msgid "Instrument: %s"
-msgstr ""
-
-msgid "Invalid coordinates"
-msgstr ""
-
-msgid "Jan"
-msgstr ""
-
-msgid "January"
-msgstr ""
-
-msgid "Jul"
-msgstr ""
-
-msgid "July"
-msgstr ""
-
-msgid "Jun"
-msgstr ""
-
-msgid "June"
-msgstr ""
-
-msgid "June Bootids"
-msgstr ""
-
-msgid "June solstice"
-msgstr ""
-
-msgid "Jupiter"
-msgstr ""
-
-msgid "KEYS"
-msgstr ""
-
-msgid "Kappa Cygnids"
-msgstr ""
-
-msgid "Kp %.1f - %s"
-msgstr ""
-
-msgid "Kp 5 or more means a geomagnetic storm: with Kp 7+ the aurora can be seen even from Italy."
-msgstr ""
-
-msgid "Kp index now: %.1f  -  %s"
-msgstr ""
-
-msgid "Kp: loading..."
-msgstr ""
-
-msgid "Kuiper belt and dwarf planets"
-msgstr ""
-
-msgid "LD = lunar distance (384,400 km)"
-msgstr ""
-
-msgid "LEFT/RIGHT or YELLOW/BLUE: one day back / forward  -  GREEN: today"
-msgstr ""
-
-msgid "LEFT/RIGHT or numbers: change a value  -  GREEN: save  -  RED: cancel"
-msgstr ""
-
-msgid "LEFT/RIGHT: change the left view"
-msgstr ""
-
-msgid "LEFT/RIGHT: one day back / forward"
-msgstr ""
-
-msgid "LEFT/RIGHT: previous / next day"
 msgstr ""
 
 msgid "Lagoon Nebula"
 msgstr ""
 
-msgid "Lagoon Nebula (M8)"
-msgstr ""
-
-msgid "Last 24h:"
-msgstr ""
-
-msgid "Last Quarter"
-msgstr ""
-
-msgid "Latitude (N +, S -)"
-msgstr ""
-
-msgid "Launches"
-msgstr ""
-
-msgid "Left: the sky above you, live. Three views, change them with LEFT/RIGHT:"
-msgstr ""
-
 msgid "Leo"
-msgstr ""
-
-msgid "Leonids"
 msgstr ""
 
 msgid "Lepus"
 msgstr ""
 
-msgid "Live images"
-msgstr ""
-
-msgid "Loading %s..."
-msgstr ""
-
-msgid "Loading all feeds..."
-msgstr ""
-
-msgid "Loading comet orbits from the Minor Planet Center..."
-msgstr ""
-
-msgid "Loading data from NOAA SWPC and NASA..."
-msgstr ""
-
-msgid "Loading photos..."
-msgstr ""
-
-msgid "Loading sky conditions..."
-msgstr ""
-
-msgid "Loading..."
-msgstr ""
-
-msgid "Location set: %s (%.4f, %.4f)"
-msgstr ""
-
-msgid "Longitude (E +, W -)"
-msgstr ""
-
-msgid "Lunar eclipse"
-msgstr ""
-
 msgid "Lyra"
-msgstr ""
-
-msgid "Lyrids"
-msgstr ""
-
-msgid "MENU: calendar, solar system, satellites, deep sky, eclipses and all the other screens, setup"
-msgstr ""
-
-msgid "MOON"
-msgstr ""
-
-msgid "Mag"
-msgstr ""
-
-msgid "Mag %.1f - best of the year"
-msgstr ""
-
-msgid "Magnitude %.1f  -  apparent size %.0f' (the full Moon is 31')"
-msgstr ""
-
-msgid "Magnitude %.1f (comet brightness forecasts are uncertain)  -  instrument: %s"
-msgstr ""
-
-msgid "Magnitude %.2f: %d%% of the Sun's disc covered"
-msgstr ""
-
-msgid "Magnitude:   %.1f"
 msgstr ""
 
 msgid "Mairan's Nebula"
 msgstr ""
 
-msgid "Map on the left with the Sun in the centre, list on the right with icon, details and an eye: green = visible tonight, red = not visible."
-msgstr ""
-
-msgid "Mar"
-msgstr ""
-
-msgid "March"
-msgstr ""
-
-msgid "March equinox"
-msgstr ""
-
-msgid "Mare Crisium"
-msgstr ""
-
-msgid "Mare Fecunditatis"
-msgstr ""
-
-msgid "Mare Frigoris"
-msgstr ""
-
-msgid "Mare Humorum"
-msgstr ""
-
-msgid "Mare Imbrium"
-msgstr ""
-
-msgid "Mare Nectaris"
-msgstr ""
-
-msgid "Mare Nubium"
-msgstr ""
-
-msgid "Mare Serenitatis"
-msgstr ""
-
-msgid "Mare Tranquillitatis"
-msgstr ""
-
-msgid "Mare Vaporum"
-msgstr ""
-
-msgid "Mars"
-msgstr ""
-
-msgid "May"
-msgstr ""
-
-msgid "May."
-msgstr ""
-
-msgid "Mercury"
-msgstr ""
-
-msgid "Messier catalogue: OpenNGC by Mattia Verga (CC-BY-SA 4.0)"
-msgstr ""
-
-msgid "Meteor showers"
-msgstr ""
-
-msgid "Middle: dark-sky hours and the night rating (clouds, humidity, seeing)."
-msgstr ""
-
-msgid "Minimum altitude for 'visible'"
-msgstr ""
-
-msgid "Minor storm (G1)"
-msgstr ""
-
-msgid "Minutes before the pass"
-msgstr ""
-
-msgid "Mon"
-msgstr ""
-
 msgid "Monoceros"
 msgstr ""
 
-msgid "Monocerotids"
-msgstr ""
-
-msgid "Month >"
-msgstr ""
-
-msgid "Moon"
-msgstr ""
-
-msgid "Moon\n%s km"
-msgstr ""
-
-msgid "Moon at apogee"
-msgstr ""
-
-msgid "Moon at perigee"
-msgstr ""
-
-msgid "Moon at the zenith over %.1f°, %.1f°"
-msgstr ""
-
-msgid "Moon latitude %.2f deg at syzygy"
-msgstr ""
-
-msgid "Moon map"
-msgstr ""
-
-msgid "Moon occults %s"
-msgstr ""
-
-msgid "Moon phases"
-msgstr ""
-
-msgid "Moon phases: NASA Scientific Visualization Studio"
-msgstr ""
-
-msgid "Moon: %s, %d%% lit"
-msgstr ""
-
-msgid "Moon: %s, %d%% lit, %.1f days"
-msgstr ""
-
-msgid "Moon: rises %s  -  sets %s"
-msgstr ""
-
-msgid "My instrument"
-msgstr ""
-
-msgid "My instrument and sky quality"
-msgstr ""
-
-msgid "N"
-msgstr ""
-
-msgid "NAVIGATION: arrows move the map  •  OK back to list"
-msgstr ""
-
-msgid "NE"
-msgstr ""
-
-msgid "NEAR-EARTH ASTEROIDS (next 3 days)"
-msgstr ""
-
-msgid "NEVER look at the Sun without certified eclipse glasses or a solar filter!"
-msgstr ""
-
-msgid "NOW %s"
-msgstr ""
-
-msgid "NW"
-msgstr ""
-
-msgid "Nadir"
-msgstr ""
-
-msgid "Naked eye and binoculars"
-msgstr ""
-
-msgid "Nebula"
-msgstr ""
-
-msgid "Nebulae"
-msgstr ""
-
-msgid "Neptune"
-msgstr ""
-
-msgid "Never look at the Sun without certified eclipse glasses."
-msgstr ""
-
-msgid "New Moon"
-msgstr ""
-
-msgid "News"
-msgstr ""
-
-msgid "News - %s"
-msgstr ""
-
-msgid "News - latest from all sources"
-msgstr ""
-
-msgid "Next feed"
-msgstr ""
-
-msgid "Next image"
-msgstr ""
-
-msgid "Next photo"
-msgstr ""
-
-msgid "Next source"
-msgstr ""
-
-msgid "Night rating: %s  -  clouds %d%%, humidity %d%%, %d°C"
-msgstr ""
-
-msgid "No city found"
-msgstr ""
-
-msgid "No comet brighter than magnitude 12 at the moment."
-msgstr ""
-
-msgid "No events"
-msgstr ""
-
-msgid "No events on this day."
-msgstr ""
-
-msgid "No help for this screen."
-msgstr ""
-
-msgid "No items"
-msgstr ""
-
-msgid "No objects"
-msgstr ""
-
-msgid "No photos found"
-msgstr ""
-
-msgid "No pictures"
-msgstr ""
-
-msgid "No space events found for today."
-msgstr ""
-
-msgid "No special events tonight"
-msgstr ""
-
-msgid "No visible passes in the next 3 days."
-msgstr ""
-
-msgid "No visible passes in the next 3 days. GREEN shows all passes."
-msgstr ""
-
-msgid "North is up, as seen with the naked eye or binoculars. Telescopes may flip the image."
-msgstr ""
-
-msgid "Northern Taurids"
-msgstr ""
-
-msgid "Not visible from %s."
-msgstr ""
-
-msgid "Not visible from %s: the Moon is below the horizon at maximum."
-msgstr ""
-
-msgid "Not well placed tonight"
-msgstr ""
-
-msgid "Nothing high enough tonight with this instrument."
-msgstr ""
-
-msgid "Nov"
-msgstr ""
-
-msgid "November"
-msgstr ""
-
-msgid "Now"
-msgstr ""
-
-msgid "OBJECT OF THE NIGHT: %s, mag %.1f, %s %d° at %s - %s"
-msgstr ""
-
-msgid "OK details  •  data: The Space Devs"
-msgstr ""
-
-msgid "OK details  •  ◄► view  •  MENU  •  INFO about  •  HELP"
-msgstr ""
-
-msgid "OK on a deep-sky object: details and photos"
-msgstr ""
-
-msgid "OK read"
-msgstr ""
-
-msgid "OK: details and picture  -  YELLOW: today in space history"
-msgstr ""
-
-msgid "OK: details of the selected object"
-msgstr ""
-
-msgid "OK: navigation mode - the arrows move the map; OK again to go back to the list"
-msgstr ""
-
-msgid "OK: open the day page with sky map and photos"
-msgstr ""
-
-msgid "OK: open the day with sky map and photos"
-msgstr ""
-
-msgid "ONLINE DATA"
-msgstr ""
-
-msgid "Object"
-msgstr ""
-
-msgid "Object details"
-msgstr ""
-
-msgid "Object of the night"
-msgstr ""
-
-msgid "Oceanus Procellarum"
-msgstr ""
-
-msgid "Oct"
-msgstr ""
-
-msgid "October"
-msgstr ""
-
-msgid "October Camelopardalids"
-msgstr ""
-
-msgid "On the right: Sun and Moon times, the events of the selected day with their best visibility, active meteor showers."
-msgstr ""
-
-msgid "Only visible"
-msgstr ""
-
-msgid "Open cluster"
-msgstr ""
-
 msgid "Ophiuchus"
-msgstr ""
-
-msgid "Orbit: %s"
-msgstr ""
-
-msgid "Original"
 msgstr ""
 
 msgid "Orion"
@@ -1312,37 +1018,13 @@ msgstr ""
 msgid "Orion Nebula"
 msgstr ""
 
-msgid "Orionids"
-msgstr ""
-
 msgid "Owl Nebula"
-msgstr ""
-
-msgid "POOR"
-msgstr ""
-
-msgid "Passes of the ISS, the Chinese station Tiangong and the Hubble telescope over your position in the next 3 days."
 msgstr ""
 
 msgid "Pegasus"
 msgstr ""
 
-msgid "Penumbral: only a slight darkening of the Moon, hard to notice."
-msgstr ""
-
-msgid "Perseids"
-msgstr ""
-
 msgid "Perseus"
-msgstr ""
-
-msgid "Photo >"
-msgstr ""
-
-msgid "Photos: NASA Image Library"
-msgstr ""
-
-msgid "Pictures updated by the observatories every few minutes: the Sun in different wavelengths (SDO), coronal mass ejections (SOHO) and the aurora forecast."
 msgstr ""
 
 msgid "Pinwheel Galaxy"
@@ -1351,124 +1033,16 @@ msgstr ""
 msgid "Pisces"
 msgstr ""
 
-msgid "Plan of the evening"
-msgstr ""
-
-msgid "Planet icons: Astronomy plugin"
-msgstr ""
-
-msgid "Planetary nebula"
-msgstr ""
-
-msgid "Planets"
-msgstr ""
-
-msgid "Planets, the Moon and the best Messier objects are placed when they are high; satellite passes and sky events keep their exact time."
-msgstr ""
-
-msgid "Play / Pause"
-msgstr ""
-
 msgid "Pleiades"
-msgstr ""
-
-msgid "Pleiades (M45)"
-msgstr ""
-
-msgid "Pollux"
-msgstr ""
-
-msgid "Pop-up alerts while watching TV"
-msgstr ""
-
-msgid "Preparing your evening..."
-msgstr ""
-
-msgid "Press HELP in any screen for its guide."
-msgstr ""
-
-msgid "Press HELP in any screen to read its guide. MENU > Complete guide shows all of them."
-msgstr ""
-
-msgid "Previous feed"
-msgstr ""
-
-msgid "Previous source"
 msgstr ""
 
 msgid "Ptolemy's Cluster"
 msgstr ""
 
-msgid "Puppid-Velids"
-msgstr ""
-
 msgid "Puppis"
 msgstr ""
 
-msgid "Quadrantids"
-msgstr ""
-
-msgid "Quiet"
-msgstr ""
-
-msgid "RA / Dec:    %02dh %02dm  /  %+.1f°"
-msgstr ""
-
-msgid "Reflection nebula"
-msgstr ""
-
-msgid "Regulus"
-msgstr ""
-
-msgid "Reload"
-msgstr ""
-
-msgid "Resolving power: %.1f arcseconds"
-msgstr ""
-
 msgid "Ring Nebula"
-msgstr ""
-
-msgid "Rise"
-msgstr ""
-
-msgid "Rise %s  Set %s  -  best %s %d° %s"
-msgstr ""
-
-msgid "Rise %s  Set %s  -  not visible tonight"
-msgstr ""
-
-msgid "Rise %s  Set %s  -  visible %s-%s, best %s %d° %s"
-msgstr ""
-
-msgid "Rise:        %s"
-msgstr ""
-
-msgid "Rocket launches"
-msgstr ""
-
-msgid "Rural sky"
-msgstr ""
-
-msgid "Rural/suburban transition"
-msgstr ""
-
-msgid "S"
-msgstr ""
-
-msgid "SE"
-msgstr ""
-
-msgid "SOLAR FLARES (last 7 days)"
-msgstr ""
-
-msgid "SOLAR WIND"
-msgstr ""
-
-msgid "SUN (live SDO)"
-msgstr ""
-
-msgid "SW"
 msgstr ""
 
 msgid "Sagitta"
@@ -1477,340 +1051,31 @@ msgstr ""
 msgid "Sagittarius"
 msgstr ""
 
-msgid "Sat"
-msgstr ""
-
-msgid "Satellites"
-msgstr ""
-
-msgid "Satellites: ISS passes"
-msgstr ""
-
-msgid "Satellites: SGP4 by Brandon Rhodes (MIT licence)"
-msgstr ""
-
-msgid "Satellites: visible passes"
-msgstr ""
-
-msgid "Saturn"
-msgstr ""
-
-msgid "Save"
-msgstr ""
-
-msgid "Scan a QR code with your phone camera.\nThank you for supporting free plugins for Enigma2!"
-msgstr ""
-
 msgid "Scorpius"
 msgstr ""
 
 msgid "Scutum"
 msgstr ""
 
-msgid "Search city"
-msgstr ""
-
-msgid "Searching %s..."
-msgstr ""
-
-msgid "Searching NASA photos: %s..."
-msgstr ""
-
-msgid "Select your location"
-msgstr ""
-
-msgid "Sep"
-msgstr ""
-
-msgid "Separation %.1f deg"
-msgstr ""
-
-msgid "September"
-msgstr ""
-
-msgid "September Epsilon Perseids"
-msgstr ""
-
-msgid "September equinox"
-msgstr ""
-
 msgid "Serpens"
-msgstr ""
-
-msgid "Set"
-msgstr ""
-
-msgid "Set:         %s"
-msgstr ""
-
-msgid "Setup"
-msgstr ""
-
-msgid "Setup / position"
-msgstr ""
-
-msgid "Severe storm (G3+): aurora possible in Italy"
-msgstr ""
-
-msgid "Show constellation lines"
-msgstr ""
-
-msgid "Show debug log"
-msgstr ""
-
-msgid "Show in extensions menu (restart GUI)"
-msgstr ""
-
-msgid "Sigma Hydrids"
-msgstr ""
-
-msgid "Sky at %s"
-msgstr ""
-
-msgid "Sky conditions not available"
-msgstr ""
-
-msgid "Sky dome"
-msgstr ""
-
-msgid "Sky dome: the whole sky as seen lying on your back, north at the top, east on the left. Planets, Moon, bright stars and constellation lines move every minute."
-msgstr ""
-
-msgid "Sky events"
-msgstr ""
-
-msgid "Sky events list"
-msgstr ""
-
-msgid "Sky now (%s). Above the horizon: %s"
-msgstr ""
-
-msgid "Sky quality (Bortle)"
-msgstr ""
-
-msgid "Sky quality: Bortle 1 is a perfectly dark sky, 9 is a city centre. 'Automatic' reads it from the world light-pollution atlas for your position."
-msgstr ""
-
-msgid "Sky time"
-msgstr ""
-
-msgid "Sky: Bortle %d (%s), naked-eye limit mag %.1f"
 msgstr ""
 
 msgid "Small Sgr Star Cloud"
 msgstr ""
 
-msgid "Solar and lunar eclipses of the next 5 years, with their type and whether you can see them from your position."
-msgstr ""
-
-msgid "Solar eclipse"
-msgstr ""
-
-msgid "Solar flux F10.7: %s sfu"
-msgstr ""
-
-msgid "Solar system"
-msgstr ""
-
-msgid "Solar system (Sun at the centre)"
-msgstr ""
-
 msgid "Sombrero Galaxy"
-msgstr ""
-
-msgid "Some sources unavailable: %s"
-msgstr ""
-
-msgid "Southern Delta Aquariids"
 msgstr ""
 
 msgid "Southern Pinwheel Galaxy"
 msgstr ""
 
-msgid "Southern Taurids"
-msgstr ""
-
-msgid "Space and astronomy events that happened on this day in past years (from Wikipedia)."
-msgstr ""
-
-msgid "Space gallery"
-msgstr ""
-
-msgid "Space weather"
-msgstr ""
-
-msgid "Speed"
-msgstr ""
-
-msgid "Speed: %d days per step"
-msgstr ""
-
-msgid "Speed: %s km/s"
-msgstr ""
-
-msgid "Spica"
-msgstr ""
-
 msgid "Spindle Galaxy"
-msgstr ""
-
-msgid "Star cloud"
-msgstr ""
-
-msgid "Star cluster with nebula"
-msgstr ""
-
-msgid "Star clusters"
-msgstr ""
-
-msgid "Strong storm (G2): aurora possible in N. Italy"
-msgstr ""
-
-msgid "Suburban sky"
-msgstr ""
-
-msgid "Suburban/urban transition"
-msgstr ""
-
-msgid "Sun"
-msgstr ""
-
-msgid "Sun at the zenith over %.1f°, %.1f°"
-msgstr ""
-
-msgid "Sun, Moon and planets: algorithms of Paul Schlyter and Jean Meeus"
-msgstr ""
-
-msgid "Sun."
-msgstr ""
-
-msgid "Sun:  rises %s  -  sets %s"
 msgstr ""
 
 msgid "Sunflower Galaxy"
 msgstr ""
 
-msgid "Sunrise %s"
-msgstr ""
-
-msgid "Sunset %s"
-msgstr ""
-
-msgid "Supernova remnant"
-msgstr ""
-
-msgid "TELESCOPE %d mm  f/%.1f"
-msgstr ""
-
-msgid "TONIGHT: %s"
-msgstr ""
-
-msgid "Table: rise, set, magnitude, best time and direction for the Moon and every planet. Green = visible tonight."
-msgstr ""
-
 msgid "Taurus"
-msgstr ""
-
-msgid "Telescope aperture (mm)"
-msgstr ""
-
-msgid "Telescope focal length (mm)"
-msgstr ""
-
-msgid "Telescope needed"
-msgstr ""
-
-msgid "The 110 objects of the Messier catalogue that rise above 20 degrees in tonight's dark hours: galaxies, star clusters and nebulae, best ones first."
-msgstr ""
-
-msgid "The ISS is now over latitude %.1f°, longitude %.1f°, at %.0f km altitude, travelling at about 27,600 km/h."
-msgstr ""
-
-msgid "The Moon with the main seas, craters and the Apollo landing sites, and the shadow of tonight's phase."
-msgstr ""
-
-msgid "The box at the bottom explains the selected event."
-msgstr ""
-
-msgid "The globe shows the Earth at the moment of the eclipse: solar eclipses are seen from the day side, lunar eclipses from the night side."
-msgstr ""
-
-msgid "The instrument and the sky quality decide which objects the plan of the evening and the deep-sky list suggest."
-msgstr ""
-
-msgid "The latest pictures from Hubble, Webb, ESO and NASA and the raw images of the Mars rovers Perseverance and Curiosity."
-msgstr ""
-
-msgid "The log is empty"
-msgstr ""
-
-msgid "The month at a glance: every day shows the Moon (% lit) and up to two events. The green frame is the selected day, today's number is yellow."
-msgstr ""
-
-msgid "The next rocket launches in the world with a live countdown, rocket, launch pad, orbit and mission."
-msgstr ""
-
-msgid "The text below tells you where it appears, how high it climbs, where it disappears and how bright it is."
-msgstr ""
-
-msgid "The whole Earth"
-msgstr ""
-
-msgid "Thu"
-msgstr ""
-
-msgid "Time of the evening alert"
-msgstr ""
-
-msgid "Times and magnitudes are approximate (a few minutes)."
-msgstr ""
-
-msgid "Tip: a fist at arm's length covers about 10 degrees of sky."
-msgstr ""
-
-msgid "Tip: a fist at arm's length covers about 10° of sky."
-msgstr ""
-
-msgid "Today"
-msgstr ""
-
-msgid "Today in space history"
-msgstr ""
-
-msgid "Tonight"
-msgstr ""
-
-msgid "Tonight in the sky:"
-msgstr ""
-
-msgid "Tonight's sky (main screen)"
-msgstr ""
-
-msgid "Tonight's sky, planets, events, satellites, eclipses,\nspace weather and astronomy news"
-msgstr ""
-
-msgid "Tonight's sky, planets, events, space weather and news"
-msgstr ""
-
-msgid "Too close to the Sun"
-msgstr ""
-
-msgid "Too low / twilight"
-msgstr ""
-
-msgid "Top right: Moon card (phase photo, rise/set, distance) and live Sun picture with the Kp index."
-msgstr ""
-
-msgid "Transit:     %s"
-msgstr ""
-
-msgid "Translate"
-msgstr ""
-
-msgid "Translate news automatically"
-msgstr ""
-
-msgid "Translating..."
 msgstr ""
 
 msgid "Triangulum"
@@ -1822,91 +1087,7 @@ msgstr ""
 msgid "Trifid Nebula"
 msgstr ""
 
-msgid "Truly dark site"
-msgstr ""
-
-msgid "Tue"
-msgstr ""
-
-msgid "Type here: %s"
-msgstr ""
-
-msgid "Type, constellation, magnitude, size, where to look tonight and the instrument you need, with photos from the NASA library."
-msgstr ""
-
-msgid "Type: %s  -  constellation: %s"
-msgstr ""
-
-msgid "UP/DOWN or CH+/CH-: scroll the text"
-msgstr ""
-
-msgid "UP/DOWN: choose  -  GREEN: reload"
-msgstr ""
-
-msgid "UP/DOWN: choose  -  OK: NASA photos"
-msgstr ""
-
-msgid "UP/DOWN: choose  -  OK: details and NASA photos"
-msgstr ""
-
-msgid "UP/DOWN: choose  -  OK: local times, magnitude and globe"
-msgstr ""
-
-msgid "UP/DOWN: choose  -  OK: read the article"
-msgstr ""
-
-msgid "UP/DOWN: choose a picture  -  OK: description"
-msgstr ""
-
-msgid "UP/DOWN: choose an event  -  OK: open that day"
-msgstr ""
-
-msgid "UP/DOWN: choose an object (the map centres on it from zoom 6)"
-msgstr ""
-
-msgid "UP/DOWN: choose an object in the table (the box at the bottom left tells you where to look)"
-msgstr ""
-
-msgid "UP/DOWN: scroll  -  OK/EXIT: back"
-msgstr ""
-
-msgid "Up to Jupiter"
-msgstr ""
-
-msgid "Up to Pluto"
-msgstr ""
-
-msgid "Upcoming launches"
-msgstr ""
-
-msgid "Updated %s  -  data: NOAA, NASA, Open-Meteo, 7Timer"
-msgstr ""
-
-msgid "Uranus"
-msgstr ""
-
 msgid "Ursa Major"
-msgstr ""
-
-msgid "Ursa Minor"
-msgstr ""
-
-msgid "Ursids"
-msgstr ""
-
-msgid "Use 7Timer seeing forecast"
-msgstr ""
-
-msgid "Useful magnification: from %.0fx to %.0fx"
-msgstr ""
-
-msgid "VISIBLE FROM %s"
-msgstr ""
-
-msgid "VISIBLE FROM %s: the Moon is %d° high at maximum."
-msgstr ""
-
-msgid "Venus"
 msgstr ""
 
 msgid "Virgo"
@@ -1915,261 +1096,1341 @@ msgstr ""
 msgid "Virgo Galaxy"
 msgstr ""
 
-msgid "Visible %s-%s"
-msgstr ""
-
-msgid "Visible with binoculars"
-msgstr ""
-
 msgid "Vulpecula"
-msgstr ""
-
-msgid "W"
-msgstr ""
-
-msgid "WHAT YOU SEE"
-msgstr ""
-
-msgid "WHERE TO LOOK"
-msgstr ""
-
-msgid "Waning Crescent"
-msgstr ""
-
-msgid "Waning Gibbous"
-msgstr ""
-
-msgid "Waxing Crescent"
-msgstr ""
-
-msgid "Waxing Gibbous"
-msgstr ""
-
-msgid "Wed"
-msgstr ""
-
-msgid "Where to look now and at the best time of the night, rise/transit/set, magnitude, distance, phase, constellation and a short description."
 msgstr ""
 
 msgid "Whirlpool Galaxy"
 msgstr ""
 
-msgid "Whole planetary system"
-msgstr ""
-
-msgid "Whole system (log scale)"
-msgstr ""
-
 msgid "Winnecke 4"
-msgstr ""
-
-msgid "With the %g mm eyepiece the full Moon (0.5°) %s."
-msgstr ""
-
-msgid "With the instrument chosen above you can look for objects down to magnitude %.1f."
-msgstr ""
-
-msgid "YELLOW / BLUE: previous / next month"
-msgstr ""
-
-msgid "YELLOW / BLUE: previous / next photo"
-msgstr ""
-
-msgid "YELLOW: next photo  -  UP/DOWN: scroll  -  OK/EXIT: back"
-msgstr ""
-
-msgid "YELLOW: plan from sunset / from now"
-msgstr ""
-
-msgid "YELLOW: search a city  -  BLUE: detect the position from internet"
-msgstr ""
-
-msgid "YELLOW: search a city.  BLUE: detect position from internet (approximate).\nFor a precise position edit latitude/longitude, e.g. from Google Maps (right click on your balcony > copy coordinates).  Decimal degrees: 41.9028"
-msgstr ""
-
-msgid "YELLOW: where the ISS is right now"
-msgstr ""
-
-msgid "Yellow line: tonight's events and the events of the coming days, it changes every few seconds."
-msgstr ""
-
-msgid "Yellow names are near the terminator, where long shadows make craters and mountains stand out: the best targets tonight. Green = lit, grey = in the dark."
-msgstr ""
-
-msgid "You are here: %s  %.2f°, %.2f°"
-msgstr ""
-
-msgid "Your position is used for every calculation. For the best precision enter the coordinates of your observing place (for example from Google Maps: right click > copy coordinates)."
-msgstr ""
-
-msgid "ZHR %d, Moon %d%%, conditions %s. Parent: %s. Active %02d/%02d - %02d/%02d"
-msgstr ""
-
-msgid "ZOOM (number keys 1-8 or CH+/CH-)"
-msgstr ""
-
-msgid "Zenith"
-msgstr ""
-
-msgid "Zoom %d/8: %s"
-msgstr ""
-
-msgid "about %.0f AU from the Sun (%.1f light hours)"
-msgstr ""
-
-msgid "about %s fists above the horizon (arm stretched)"
-msgstr ""
-
-msgid "annular"
-msgstr ""
-
-msgid "asteroids and dwarf planets"
-msgstr ""
-
-msgid "asteroids, photos"
-msgstr ""
-
-msgid "automatic (light-pollution atlas)"
-msgstr ""
-
-msgid "below the horizon"
-msgstr ""
-
-msgid "binoculars"
-msgstr ""
-
-msgid "brighter than magnitude 12  •  OK photos"
-msgstr ""
-
-msgid "clouds and seeing"
-msgstr ""
-
-msgid "day"
-msgstr ""
-
-msgid "does not fit in the field"
-msgstr ""
-
-msgid "east (evening)"
-msgstr ""
-
-msgid "evening (E)"
-msgstr ""
-
-msgid "excellent"
-msgstr ""
-
-msgid "fair"
-msgstr ""
-
-msgid "fits in the field"
-msgstr ""
-
-msgid "in %d days"
-msgstr ""
-
-msgid "just above the horizon"
-msgstr ""
-
-msgid "live Sun images"
-msgstr ""
-
-msgid "mag %.1f"
-msgstr ""
-
-msgid "morning (W)"
-msgstr ""
-
-msgid "naked eye"
-msgstr ""
-
-msgid "news"
-msgstr ""
-
-msgid "next %s days"
-msgstr ""
-
-msgid "next 3 days"
-msgstr ""
-
-msgid "next 5 years  •  OK details"
-msgstr ""
-
-msgid "night"
-msgstr ""
-
-msgid "not visible"
-msgstr ""
-
-msgid "not visible from here"
-msgstr ""
-
-msgid "partial"
-msgstr ""
-
-msgid "penumbral"
-msgstr ""
-
-msgid "perihelion %d days ago"
-msgstr ""
-
-msgid "perihelion in %d days"
-msgstr ""
-
-msgid "poor (moonlight)"
-msgstr ""
-
-msgid "rocket launches"
-msgstr ""
-
-msgid "satellite orbits"
-msgstr ""
-
-msgid "sky too bright"
-msgstr ""
-
-msgid "small telescope"
-msgstr ""
-
-msgid "source: Wikipedia"
-msgstr ""
-
-msgid "space weather, aurora"
-msgstr ""
-
-msgid "telescope"
-msgstr ""
-
-msgid "telescope 150 mm+"
-msgstr ""
-
-msgid "today"
 msgstr ""
 
 msgid "total"
 msgstr ""
 
-msgid "visible from here"
+msgid "partial"
 msgstr ""
 
-msgid "visible, mag %.1f"
+msgid "annular"
 msgstr ""
 
-msgid "west (morning)"
+msgid "penumbral"
 msgstr ""
 
-msgid "yellow = best near the terminator"
+msgid "Excellent dark site"
 msgstr ""
 
-msgid "↑↓ scroll"
+msgid "Truly dark site"
 msgstr ""
 
-msgid "▲▼ object  •  ◄► day  •  CH+/- or 1-8 zoom  •  OK navigate  •  INFO Earth"
+msgid "Rural sky"
+msgstr ""
+
+msgid "Rural/suburban transition"
+msgstr ""
+
+msgid "Suburban sky"
+msgstr ""
+
+msgid "Bright suburban sky"
+msgstr ""
+
+msgid "Suburban/urban transition"
+msgstr ""
+
+msgid "City sky"
+msgstr ""
+
+msgid "Inner-city sky"
+msgstr ""
+
+msgid "Mare Imbrium"
+msgstr ""
+
+msgid "Mare Serenitatis"
+msgstr ""
+
+msgid "Mare Tranquillitatis"
+msgstr ""
+
+msgid "Mare Crisium"
+msgstr ""
+
+msgid "Mare Fecunditatis"
+msgstr ""
+
+msgid "Mare Nectaris"
+msgstr ""
+
+msgid "Mare Nubium"
+msgstr ""
+
+msgid "Oceanus Procellarum"
+msgstr ""
+
+msgid "Mare Frigoris"
+msgstr ""
+
+msgid "Mare Humorum"
+msgstr ""
+
+msgid "Mare Vaporum"
+msgstr ""
+
+msgid "Apollo 11"
+msgstr ""
+
+msgid "Apollo 15"
+msgstr ""
+
+msgid "Apollo 17"
+msgstr ""
+
+msgid "Moon occults %s"
+msgstr ""
+
+msgid "From %s to %s, Moon %d° high%s"
+msgstr ""
+
+msgid " (not visible)"
+msgstr ""
+
+msgid "naked eye"
+msgstr ""
+
+msgid "binoculars"
+msgstr ""
+
+msgid "small telescope"
+msgstr ""
+
+msgid "telescope 150 mm+"
+msgstr ""
+
+msgid "Galaxy"
+msgstr ""
+
+msgid "Globular cluster"
+msgstr ""
+
+msgid "Open cluster"
+msgstr ""
+
+msgid "Planetary nebula"
+msgstr ""
+
+msgid "Nebula"
+msgstr ""
+
+msgid "Emission nebula"
+msgstr ""
+
+msgid "Star cluster with nebula"
+msgstr ""
+
+msgid "Supernova remnant"
+msgstr ""
+
+msgid "Reflection nebula"
+msgstr ""
+
+msgid "Star cloud"
+msgstr ""
+
+msgid "Double star"
+msgstr ""
+
+msgid "Asterism"
+msgstr ""
+
+msgid "Naked eye and binoculars"
+msgstr ""
+
+msgid "Galaxies"
+msgstr ""
+
+msgid "Star clusters"
+msgstr ""
+
+msgid "Nebulae"
+msgstr ""
+
+msgid "Inner Oort cloud and Sedna"
+msgstr ""
+
+msgid "Heliopause and Voyager probes"
+msgstr ""
+
+msgid "Kuiper belt and dwarf planets"
+msgstr ""
+
+msgid "Up to Pluto"
+msgstr ""
+
+msgid "Whole planetary system"
+msgstr ""
+
+msgid "Inner planets"
+msgstr ""
+
+msgid "Close-up"
+msgstr ""
+
+msgid "Bootes"
+msgstr ""
+
+msgid "Aquila"
+msgstr ""
+
+msgid "Ursa Minor"
+msgstr ""
+
+msgid "Aldebaran"
+msgstr ""
+
+msgid "Regulus"
+msgstr ""
+
+msgid "Spica"
+msgstr ""
+
+msgid "Antares"
+msgstr ""
+
+msgid "Pollux"
+msgstr ""
+
+msgid "Elnath"
+msgstr ""
+
+msgid "Mon"
+msgstr ""
+
+msgid "Tue"
+msgstr ""
+
+msgid "Wed"
+msgstr ""
+
+msgid "Thu"
+msgstr ""
+
+msgid "Fri"
+msgstr ""
+
+msgid "Sat"
+msgstr ""
+
+msgid "Sun."
+msgstr ""
+
+msgid "Jan"
+msgstr ""
+
+msgid "Feb"
+msgstr ""
+
+msgid "Mar"
+msgstr ""
+
+msgid "Apr"
+msgstr ""
+
+msgid "May"
+msgstr ""
+
+msgid "Jun"
+msgstr ""
+
+msgid "Jul"
+msgstr ""
+
+msgid "Aug"
+msgstr ""
+
+msgid "Sep"
+msgstr ""
+
+msgid "Oct"
+msgstr ""
+
+msgid "Nov"
+msgstr ""
+
+msgid "Dec"
+msgstr ""
+
+msgid "January"
+msgstr ""
+
+msgid "February"
+msgstr ""
+
+msgid "March"
+msgstr ""
+
+msgid "April"
+msgstr ""
+
+msgid "May."
+msgstr ""
+
+msgid "June"
+msgstr ""
+
+msgid "July"
+msgstr ""
+
+msgid "August"
+msgstr ""
+
+msgid "September"
+msgstr ""
+
+msgid "October"
+msgstr ""
+
+msgid "November"
+msgstr ""
+
+msgid "December"
+msgstr ""
+
+msgid "Tonight's sky, planets, events, space weather and news"
+msgstr ""
+
+msgid "just above the horizon"
+msgstr ""
+
+msgid "about %s fists above the horizon (arm stretched)"
+msgstr ""
+
+msgid "WHERE TO LOOK"
+msgstr ""
+
+msgid "Times and magnitudes are approximate (a few minutes)."
+msgstr ""
+
+msgid "Sky: Bortle %d (%s), naked-eye limit mag %.1f"
+msgstr ""
+
+msgid "%s passes over at %s (max %d°), but it cannot be seen: daylight or Earth's shadow."
+msgstr ""
+
+msgid "Exit"
+msgstr ""
+
+msgid "%s is below the horizon"
+msgstr ""
+
+msgid "Calculating..."
+msgstr ""
+
+msgid "Above the horizon: visible"
+msgstr ""
+
+msgid "Below the horizon: hidden by the Earth"
+msgstr ""
+
+msgid "OK details  •  ◄► view  •  MENU  •  INFO about  •  HELP"
+msgstr ""
+
+msgid "Kp: loading..."
+msgstr ""
+
+msgid "Sun:  rises %s  -  sets %s"
+msgstr ""
+
+msgid "Moon: rises %s  -  sets %s"
+msgstr ""
+
+msgid "Moon: %s, %d%% lit"
+msgstr ""
+
+msgid "No events on this day."
+msgstr ""
+
+msgid "Loading photos..."
+msgstr ""
+
+msgid "Sky time"
+msgstr ""
+
+msgid "< Photo"
+msgstr ""
+
+msgid "Photo >"
 msgstr ""
 
 msgid "◄► day  •  CH+/- scroll"
 msgstr ""
 
+msgid "< Month"
+msgstr ""
+
+msgid "Month >"
+msgstr ""
+
+msgid "Arrows: day  •  CH+/- scroll"
+msgstr ""
+
+msgid "Now"
+msgstr ""
+
+msgid "Play / Pause"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
+
+msgid "↑↓ scroll"
+msgstr ""
+
+msgid "AstroSky - debug log"
+msgstr ""
+
+msgid "Type: %s  -  constellation: %s"
+msgstr ""
+
+msgid "Magnitude %.1f  -  apparent size %.0f' (the full Moon is 31')"
+msgstr ""
+
+msgid "Catalogue: %s"
+msgstr ""
+
+msgid "Best at %s: %s (%d°), %d° high"
+msgstr ""
+
+msgid "Above 20° from %s to %s"
+msgstr ""
+
+msgid "Instrument: %s"
+msgstr ""
+
+msgid "Faint object: it needs a dark sky far from city lights and without the Moon."
+msgstr ""
+
+msgid "Next photo"
+msgstr ""
+
+msgid "Photos: NASA Image Library"
+msgstr ""
+
+msgid "Globe: the Earth at maximum eclipse. A solar eclipse can only be seen from the day side."
+msgstr ""
+
+msgid "A lunar eclipse is safe to watch with the naked eye."
+msgstr ""
+
+msgid "Globe: the Earth at maximum eclipse. A lunar eclipse can be seen from the whole night side."
+msgstr ""
+
+msgid "next 5 years  •  OK details"
+msgstr ""
+
+msgid "Tonight's sky, planets, events, satellites, eclipses,\nspace weather and astronomy news"
+msgstr ""
+
+msgid "Scan a QR code with your phone camera.\nThank you for supporting free plugins for Enigma2!"
+msgstr ""
+
+msgid "Preparing your evening..."
+msgstr ""
+
+msgid "From now"
+msgstr ""
+
+msgid "Loading comet orbits from the Minor Planet Center..."
+msgstr ""
+
+msgid "brighter than magnitude 12  •  OK photos"
+msgstr ""
+
+msgid "Eyepieces: focal lengths in mm separated by commas, e.g. 25, 10, 6"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
+msgid "OK details  •  data: The Space Devs"
+msgstr ""
+
+msgid "source: Wikipedia"
+msgstr ""
+
+msgid "Previous source"
+msgstr ""
+
+msgid "Next source"
+msgstr ""
+
+msgid "Today"
+msgstr ""
+
+msgid "- 1 day"
+msgstr ""
+
+msgid "+ 1 day"
+msgstr ""
+
+msgid "yellow = best near the terminator"
+msgstr ""
+
+msgid "BEST TONIGHT (near the terminator, long shadows):"
+msgstr ""
+
+msgid "Also lit:"
+msgstr ""
+
+msgid "Craters and mountains are most spectacular near the terminator, the line between day and night."
+msgstr ""
+
+msgid "At full Moon there are no shadows: the bright ray systems of Tycho and Copernicus stand out."
+msgstr ""
+
+msgid "North is up, as seen with the naked eye or binoculars. Telescopes may flip the image."
+msgstr ""
+
+msgid "%s: look %s at %s, it climbs to %d° in the %s at %s, disappears %s at %s. Magnitude %.1f%s"
+msgstr ""
+
+msgid "Satellites: visible passes"
+msgstr ""
+
+msgid "Calculating passes (ISS, Tiangong, Hubble)..."
+msgstr ""
+
+msgid "All passes"
+msgstr ""
+
+msgid "ISS now"
+msgstr ""
+
+msgid "next 3 days"
+msgstr ""
+
+msgid "Tip: a fist at arm's length covers about 10° of sky."
+msgstr ""
+
+msgid "AstroSky - Sky events"
+msgstr ""
+
+msgid "today"
+msgstr ""
+
+msgid "AstroSky - Space weather"
+msgstr ""
+
+msgid "Loading data from NOAA SWPC and NASA..."
+msgstr ""
+
+msgid "Next image"
+msgstr ""
+
+msgid "AstroSky - News"
+msgstr ""
+
+msgid "Previous feed"
+msgstr ""
+
+msgid "Next feed"
+msgstr ""
+
+msgid "Launches"
+msgstr ""
+
+msgid "OK read"
+msgstr ""
+
+msgid "Upcoming launches"
+msgstr ""
+
+msgid "Translate"
+msgstr ""
+
+msgid "Translating..."
+msgstr ""
+
+msgid "Original"
+msgstr ""
+
+msgid "AstroSky - Live images"
+msgstr ""
+
+msgid "Reload"
+msgstr ""
+
+msgid "AstroSky - Setup"
+msgstr ""
+
+msgid "YELLOW: search a city.  BLUE: detect position from internet (approximate).\nFor a precise position edit latitude/longitude, e.g. from Google Maps (right click on your balcony > copy coordinates).  Decimal degrees: 41.9028"
+msgstr ""
+
+msgid "Search city"
+msgstr ""
+
+msgid "Detect position"
+msgstr ""
+
+msgid "Detecting position..."
+msgstr ""
+
+msgid "telescope"
+msgstr ""
+
+msgid "Sun"
+msgstr ""
+
+msgid "Moon"
+msgstr ""
+
+msgid "Mercury"
+msgstr ""
+
+msgid "Venus"
+msgstr ""
+
+msgid "Mars"
+msgstr ""
+
+msgid "Jupiter"
+msgstr ""
+
+msgid "Saturn"
+msgstr ""
+
+msgid "Uranus"
+msgstr ""
+
+msgid "Neptune"
+msgstr ""
+
+msgid "Zenith"
+msgstr ""
+
+msgid "Nadir"
+msgstr ""
+
+msgid "Solar system (Sun at the centre)"
+msgstr ""
+
+msgid "Satellites: ISS passes"
+msgstr ""
+
+msgid "Sky events list"
+msgstr ""
+
+msgid "My instrument and sky quality"
+msgstr ""
+
+msgid "Setup / position"
+msgstr ""
+
+msgid "Complete guide"
+msgstr ""
+
+msgid "Show debug log"
+msgstr ""
+
+msgid "AstroSky menu"
+msgstr ""
+
+msgid "First start: detecting your position..."
+msgstr ""
+
+msgid "Calculating positions for %s..."
+msgstr ""
+
+msgid "Updated %s  -  data: NOAA, NASA, Open-Meteo, 7Timer"
+msgstr ""
+
+msgid "Daylight %dh %02dm"
+msgstr ""
+
+msgid "Kp %.1f - %s"
+msgstr ""
+
+msgid "EXCELLENT"
+msgstr ""
+
+msgid "Night rating: %s  -  clouds %d%%, humidity %d%%, %d°C"
+msgstr ""
+
+msgid "No special events tonight"
+msgstr ""
+
+msgid "Active meteor showers: %s"
+msgstr ""
+
+msgid "Searching NASA photos: %s..."
+msgstr ""
+
+msgid "Sky at %s"
+msgstr ""
+
+msgid "No photos found"
+msgstr ""
+
+msgid "Astronomical calendar - %s %d"
+msgstr ""
+
+msgid "NAVIGATION: arrows move the map  •  OK back to list"
+msgstr ""
+
+msgid "▲▼ object  •  ◄► day  •  CH+/- or 1-8 zoom  •  OK navigate  •  INFO Earth"
+msgstr ""
+
+msgid "Speed: %d days per step"
+msgstr ""
+
+msgid "%.2f AU from Sun  -  %.2f AU from Earth (light %.1f min)  -  elong. %.0f° %s"
+msgstr ""
+
 msgid "☀ Sun this way"
+msgstr ""
+
+msgid "The log is empty"
+msgstr ""
+
+msgid "Filter: %s"
+msgstr ""
+
+msgid "No objects"
+msgstr ""
+
+msgid "NEVER look at the Sun without certified eclipse glasses or a solar filter!"
+msgstr ""
+
+msgid "During totality the Moon turns copper red."
+msgstr ""
+
+msgid "Do you like AstroSky? Buy me a coffee"
+msgstr ""
+
+msgid "From sunset"
+msgstr ""
+
+msgid "Nothing high enough tonight with this instrument."
+msgstr ""
+
+msgid "below the horizon"
+msgstr ""
+
+msgid "No comet brighter than magnitude 12 at the moment."
+msgstr ""
+
+msgid "perihelion in %d days"
+msgstr ""
+
+msgid "perihelion %d days ago"
+msgstr ""
+
+msgid "Instrument used for the suggestions"
+msgstr ""
+
+msgid "Telescope aperture (mm)"
+msgstr ""
+
+msgid "Telescope focal length (mm)"
+msgstr ""
+
+msgid "Eyepieces (mm)"
+msgstr ""
+
+msgid "Eyepiece apparent field (°)"
+msgstr ""
+
+msgid "Binoculars"
+msgstr ""
+
+msgid "Sky quality (Bortle)"
+msgstr ""
+
+msgid "TELESCOPE %d mm  f/%.1f"
+msgstr ""
+
+msgid "Collects %.0f times more light than the eye"
+msgstr ""
+
+msgid "Faintest star: about magnitude %.1f"
+msgstr ""
+
+msgid "Resolving power: %.1f arcseconds"
+msgstr ""
+
+msgid "Useful magnification: from %.0fx to %.0fx"
+msgstr ""
+
+msgid "  (too high: blurry image)"
+msgstr ""
+
+msgid "With the instrument chosen above you can look for objects down to magnitude %.1f."
+msgstr ""
+
+msgid "No space events found for today."
+msgstr ""
+
+msgid "Loading %s..."
+msgstr ""
+
+msgid "No pictures"
+msgstr ""
+
+msgid "Moon: %s, %d%% lit, %.1f days"
+msgstr ""
+
+msgid "Only visible"
+msgstr ""
+
+msgid "No visible passes in the next 3 days. GREEN shows all passes."
+msgstr ""
+
+msgid "Not well placed tonight"
+msgstr ""
+
+msgid "Rise:        %s"
+msgstr ""
+
+msgid "Transit:     %s"
+msgstr ""
+
+msgid "Set:         %s"
+msgstr ""
+
+msgid "Best view:   %s at %.0f° %s"
+msgstr ""
+
+msgid "Magnitude:   %.1f"
+msgstr ""
+
+msgid "Illuminated: %d%%"
+msgstr ""
+
+msgid "Distance:    %s"
+msgstr ""
+
+msgid "Elongation:  %.1f° %s"
+msgstr ""
+
+msgid "RA / Dec:    %02dh %02dm  /  %+.1f°"
+msgstr ""
+
+msgid "Constellation (approx.): %s"
+msgstr ""
+
+msgid "next %s days"
+msgstr ""
+
+msgid "No events"
+msgstr ""
+
+msgid "in %d days"
+msgstr ""
+
+msgid "GEOMAGNETIC ACTIVITY"
+msgstr ""
+
+msgid "SOLAR WIND"
+msgstr ""
+
+msgid "SOLAR FLARES (last 7 days)"
+msgstr ""
+
+msgid "NEAR-EARTH ASTEROIDS (next 3 days)"
+msgstr ""
+
+msgid "LD = lunar distance (384,400 km)"
+msgstr ""
+
+msgid "News - latest from all sources"
+msgstr ""
+
+msgid "Loading all feeds..."
+msgstr ""
+
+msgid "News - %s"
+msgstr ""
+
+msgid "No items"
+msgstr ""
+
+msgid "Feed not available: %s"
+msgstr ""
+
+msgid "City name"
+msgstr ""
+
+msgid "Latitude (N +, S -)"
+msgstr ""
+
+msgid "Longitude (E +, W -)"
+msgstr ""
+
+msgid "Minimum altitude for 'visible'"
+msgstr ""
+
+msgid "Events: days ahead"
+msgstr ""
+
+msgid "Default news feed"
+msgstr ""
+
+msgid "Use 7Timer seeing forecast"
+msgstr ""
+
+msgid "Show constellation lines"
+msgstr ""
+
+msgid "Translate news automatically"
+msgstr ""
+
+msgid "Pop-up alerts while watching TV"
+msgstr ""
+
+msgid "  Alert for visible ISS / satellite passes"
+msgstr ""
+
+msgid "  Minutes before the pass"
+msgstr ""
+
+msgid "  Alert for geomagnetic storms (aurora)"
+msgstr ""
+
+msgid "  Alert for tonight's sky events"
+msgstr ""
+
+msgid "  Time of the evening alert"
+msgstr ""
+
+msgid "Show in extensions menu (restart GUI)"
+msgstr ""
+
+msgid "City"
+msgstr ""
+
+msgid "No city found"
+msgstr ""
+
+msgid "Select your location"
+msgstr ""
+
+msgid "All sources"
+msgstr ""
+
+msgid "automatic (light-pollution atlas)"
+msgstr ""
+
+msgid "Error: %s"
+msgstr ""
+
+msgid "%s: look %s (%d°), %d° high"
+msgstr ""
+
+msgid "NOW %s"
+msgstr ""
+
+msgid "Sky now (%s). Above the horizon: %s"
+msgstr ""
+
+msgid "MOON"
+msgstr ""
+
+msgid "SUN (live SDO)"
+msgstr ""
+
+msgid "Dark sky from %s to %s  (%dh %02dm)"
+msgstr ""
+
+msgid "GOOD"
+msgstr ""
+
+msgid "  -  seeing %.0f/8"
+msgstr ""
+
+msgid "Sky conditions not available"
+msgstr ""
+
+msgid "Loading sky conditions..."
+msgstr ""
+
+msgid "TONIGHT: %s"
+msgstr ""
+
+msgid "OBJECT OF THE NIGHT: %s, mag %.1f, %s %d° at %s - %s"
+msgstr ""
+
+msgid "Object"
+msgstr ""
+
+msgid "Rise"
+msgstr ""
+
+msgid "Set"
+msgstr ""
+
+msgid "Mag"
+msgstr ""
+
+msgid "Best view"
+msgstr ""
+
+msgid "Tonight"
+msgstr ""
+
+msgid "Visible %s-%s"
+msgstr ""
+
+msgid "Below horizon"
+msgstr ""
+
+msgid "Too low / twilight"
+msgstr ""
+
+msgid "OK: open the day with sky map and photos"
+msgstr ""
+
+msgid "Earth"
+msgstr ""
+
+msgid "Zoom %d/8: %s"
+msgstr ""
+
+msgid "  -  bar = 1 AU"
+msgstr ""
+
+msgid "Moon\n%s km"
+msgstr ""
+
+msgid "Help"
+msgstr ""
+
+msgid "VISIBLE FROM %s"
+msgstr ""
+
+msgid "Type here: %s"
+msgstr ""
+
+msgid "Begins %s  -  maximum %s  -  ends %s"
+msgstr ""
+
+msgid "Magnitude %.2f: %d%% of the Sun's disc covered"
+msgstr ""
+
+msgid "At maximum the Sun is %d° high, towards %s"
+msgstr ""
+
+msgid "Not visible from %s."
+msgstr ""
+
+msgid "VISIBLE FROM %s: the Moon is %d° high at maximum."
+msgstr ""
+
+msgid "Not visible from %s: the Moon is below the horizon at maximum."
+msgstr ""
+
+msgid "Penumbral: only a slight darkening of the Moon, hard to notice."
+msgstr ""
+
+msgid "AUTHOR"
+msgstr ""
+
+msgid "CALCULATIONS (everything runs on the receiver)"
+msgstr ""
+
+msgid "Sun, Moon and planets: algorithms of Paul Schlyter and Jean Meeus"
+msgstr ""
+
+msgid "Satellites: SGP4 by Brandon Rhodes (MIT licence)"
+msgstr ""
+
+msgid "Messier catalogue: OpenNGC by Mattia Verga (CC-BY-SA 4.0)"
+msgstr ""
+
+msgid "ONLINE DATA"
+msgstr ""
+
+msgid "IMAGES"
+msgstr ""
+
+msgid "Moon phases: NASA Scientific Visualization Studio"
+msgstr ""
+
+msgid "Planet icons: Astronomy plugin"
+msgstr ""
+
+msgid "Press HELP in any screen for its guide."
+msgstr ""
+
+msgid "  (exit pupil larger than the eye)"
+msgstr ""
+
+msgid "Eyepiece %g mm: %.0fx, field %.2f° (%.0f'), exit pupil %.1f mm%s"
+msgstr ""
+
+msgid "With the %g mm eyepiece the full Moon (0.5°) %s."
+msgstr ""
+
+msgid "BINOCULARS %sx%s: field about %.1f°, faintest star about magnitude %.1f"
+msgstr ""
+
+msgid " - brighter than Jupiter!"
+msgstr ""
+
+msgid "The ISS is now over latitude %.1f°, longitude %.1f°, at %.0f km altitude, travelling at about 27,600 km/h."
+msgstr ""
+
+msgid "Geomagnetic storm: Kp %.1f. %s"
+msgstr ""
+
+msgid "Kp index now: %.1f  -  %s"
+msgstr ""
+
+msgid "Last 24h: "
+msgstr ""
+
+msgid "Forecast max next 24h: Kp %.0f  -  %s"
+msgstr ""
+
+msgid "Solar flux F10.7: %s sfu"
+msgstr ""
+
+msgid "Some sources unavailable: %s"
+msgstr ""
+
+msgid "Searching %s..."
+msgstr ""
+
+msgid "Location set: %s (%.4f, %.4f)"
+msgstr ""
+
+msgid "Invalid coordinates"
+msgstr ""
+
+msgid "Best at %s: %s, %d° high"
+msgstr ""
+
+msgid "%d%% lit, %.1f days"
+msgstr ""
+
+msgid "Distance %s km"
+msgstr ""
+
+msgid "Sunset %s"
+msgstr ""
+
+msgid "Sunrise %s"
+msgstr ""
+
+msgid "FAIR"
+msgstr ""
+
+msgid "POOR"
+msgstr ""
+
+msgid "%s active"
+msgstr ""
+
+msgid "%s visible at %s from %s, mag %.1f"
+msgstr ""
+
+msgid "Best visibility: %s, %s %d° high"
+msgstr ""
+
+msgid "+%d more"
+msgstr ""
+
+msgid "Earth - you are here"
+msgstr ""
+
+msgid "Rise %s  Set %s  -  best %s %d° %s"
+msgstr ""
+
+msgid "Rise %s  Set %s  -  visible %s-%s, best %s %d° %s"
+msgstr ""
+
+msgid "Rise %s  Set %s  -  not visible tonight"
+msgstr ""
+
+msgid "mag %.1f"
+msgstr ""
+
+msgid "%.2f AU from Sun  -  %.2f AU from Earth  -  elong. %.0f°"
+msgstr ""
+
+msgid "Too close to the Sun"
+msgstr ""
+
+msgid "  (space probe)"
+msgstr ""
+
+msgid "about %.0f AU from the Sun (%.1f light hours)"
+msgstr ""
+
+msgid "Approximate position, travelling %.1f AU per year"
+msgstr ""
+
+msgid "space weather, aurora"
+msgstr ""
+
+msgid "live Sun images"
+msgstr ""
+
+msgid "asteroids, photos"
+msgstr ""
+
+msgid "asteroids and dwarf planets"
+msgstr ""
+
+msgid "satellite orbits"
+msgstr ""
+
+msgid "clouds and seeing"
+msgstr ""
+
+msgid "rocket launches"
+msgstr ""
+
+msgid "news"
+msgstr ""
+
+msgid "Magnitude %.1f (comet brightness forecasts are uncertain)  -  instrument: %s"
+msgstr ""
+
+msgid "%.2f AU from the Sun, %.2f AU from Earth, %.0f° from the Sun"
+msgstr ""
+
+msgid " - as bright as a bright star"
+msgstr ""
+
+msgid "Tonight in the sky:"
+msgstr ""
+
+msgid "At best time %s"
+msgstr ""
+
+msgid "Speed: %s km/s"
+msgstr ""
+
+msgid "Bz: %s nT  (negative = favours aurora)"
+msgstr ""
+
+msgid "%s  -  %.1f LD  -  ~%d m  -  %d km/h%s"
+msgstr ""
+
+msgid "You are here: %s  %.2f°, %.2f°"
+msgstr ""
+
+msgid "Here it is now %s"
+msgstr ""
+
+msgid "Sun at the zenith over %.1f°, %.1f°"
+msgstr ""
+
+msgid "Moon at the zenith over %.1f°, %.1f°"
+msgstr ""
+
+msgid "%s  %.2f°, %.2f°"
+msgstr ""
+
+msgid "%.3f AU from the Sun  -  light %.1f min"
+msgstr ""
+
+msgid "%s km from Earth  -  %d%% lit"
+msgstr ""
+
+msgid "  (dwarf planet)"
+msgstr ""
+
+msgid "  (asteroid)"
+msgstr ""
+
+msgid "Visible with binoculars"
+msgstr ""
+
+msgid "Telescope needed"
+msgstr ""
+
+msgid "visible from here"
+msgstr ""
+
+msgid "not visible from here"
+msgstr ""
+
+msgid "%.2f AU from Earth"
+msgstr ""
+
+msgid "fits in the field"
+msgstr ""
+
+msgid "does not fit in the field"
+msgstr ""
+
+msgid "%s %s → max %d° %s → %s %s"
+msgstr ""
+
+msgid "not visible"
+msgstr ""
+
+msgid "In %d minutes: %s"
+msgstr ""
+
+msgid "day"
+msgstr ""
+
+msgid "night"
+msgstr ""
+
+msgid "%s passes over"
+msgstr ""
+
+msgid "visible, mag %.1f"
+msgstr ""
+
+msgid "sky too bright"
+msgstr ""
+
+msgid "Orbit: %s"
+msgstr ""
+
+msgid "Sky events"
+msgstr ""
+
+msgid "No visible passes in the next 3 days."
+msgstr ""
+
+msgid "Dark sky from %s to %s"
+msgstr ""
+
+msgid "Object of the night"
+msgstr ""
+
+msgid "Earth's only natural satellite. Mean distance 384,400 km, diameter 3,474 km. Best observed near the terminator, around first and last quarter."
+msgstr ""
+
+msgid "Closest planet to the Sun. Only visible low in twilight, near greatest elongation."
+msgstr ""
+
+msgid "The brightest planet. Shows phases like the Moon in a small telescope."
+msgstr ""
+
+msgid "The red planet. Its apparent size changes a lot: best around opposition."
+msgstr ""
+
+msgid "Largest planet. Even binoculars show the four Galilean moons; a telescope shows cloud belts and the Great Red Spot."
+msgstr ""
+
+msgid "The ringed planet. Rings visible at 30x; Titan visible as a star nearby."
+msgstr ""
+
+msgid "Ice giant at the edge of naked-eye visibility (mag ~5.7). Binoculars show it as a star."
+msgstr ""
+
+msgid "Outermost planet, mag ~7.8: needs binoculars or a telescope and a finder chart."
 msgstr ""
 
