@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/Python3-only-orange.svg)
 ![Skin](https://img.shields.io/badge/skin-HD%20%7C%20FHD%20%7C%20WQHD-9cf)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Python package](https://github.com/Belfagor2005/astrosky/actions/workflows/pylint.yml/badge.svg)](https://github.com/Belfagor2005/astrosky/actions/workflows/pylint.yml)
+[![Python package](https://github.com/OwnerPlugins/astrosky/actions/workflows/pylint.yml/badge.svg)](https://github.com/OwnerPlugins/astrosky/actions/workflows/pylint.yml)
 </h1>
 
 <p align="center">
@@ -122,7 +122,7 @@ Internet is used only for live data (weather, space weather, news, pictures, orb
 
 ### Online installer (recommended)
 ```bash
-wget -q --no-check-certificate https://raw.githubusercontent.com/Belfagor2005/astrosky/main/installer.sh -O - | /bin/sh
+wget -q --no-check-certificate https://raw.githubusercontent.com/OwnerPlugins/astrosky/main/installer.sh -O - | /bin/sh
 ```
 
 ### IPK

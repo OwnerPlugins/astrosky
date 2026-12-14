@@ -14,7 +14,7 @@ PKGV = "1.1+git${GITPKGV}"
 VER = "1.1"
 PR = "r0"
 
-SRC_URI = "git://github.com/Belfagor2005/astrosky.git;protocol=https;branch=main"
+SRC_URI = "git://github.com/OwnerPlugins/astrosky.git;protocol=https;branch=main"
 
 S = "${WORKDIR}/git"
 

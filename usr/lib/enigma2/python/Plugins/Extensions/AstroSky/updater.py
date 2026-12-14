@@ -23,7 +23,7 @@ except ImportError:  # pragma: no cover
 
 from . import _, __version__, log
 
-REPO = "Belfagor2005/astrosky"
+REPO = "OwnerPlugins/astrosky"
 BRANCH = "main"
 REPO_URL = "https://github.com/%s" % REPO
 PLUGIN_REL = "usr/lib/enigma2/python/Plugins/Extensions/AstroSky/"
