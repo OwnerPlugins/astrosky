@@ -1,6 +1,27 @@
 msgid ""
 msgstr "Project-Id-Version: PACKAGE VERSION\nPOT-Creation-Date: \nPO-Revision-Date: 2026-12-14 11:35+0100\nLast-Translator: <EMAIL@ADDRESS>\nLanguage-Team: Bengali\nLanguage: bn\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 
+msgid "Aurora: not expected from your place"
+msgstr ""
+
+msgid "Aurora: no data"
+msgstr ""
+
+msgid "north"
+msgstr ""
+
+msgid "south"
+msgstr ""
+
+msgid "Aurora possible overhead (%d%%)"
+msgstr ""
+
+msgid "Aurora possible low on the %s horizon (%d%%)"
+msgstr ""
+
+msgid "Aurora: small chance on the %s horizon (%d%%)"
+msgstr ""
+
 msgid "Welcome to AstroSky"
 msgstr ""
 
@@ -8,6 +29,9 @@ msgid "Tonight's sky (main screen)"
 msgstr "আজ রাতের আকাশ (প্রধান পর্দা)"
 
 msgid "The menu (MENU key)"
+msgstr ""
+
+msgid "Observing forecast"
 msgstr ""
 
 msgid "Plan of the evening"
@@ -30,6 +54,9 @@ msgstr "সৌরজগত"
 
 msgid "Satellites"
 msgstr "উপগ্রহ: আইএসএস পাস"
+
+msgid "Novae and supernovae"
+msgstr ""
 
 msgid "Deep sky tonight (Messier)"
 msgstr "গভীর আকাশ আজ রাতে (মেসিয়ার)"
@@ -151,6 +178,9 @@ msgstr "বাম: তোমার উপরে আকাশ, বাঁচো।
 msgid "  Sky dome: the whole sky as seen lying on your back, north at the top, east on the left. Planets, Moon, bright stars and constellation lines move every minute."
 msgstr ""
 
+msgid "  The dome shows the stars down to magnitude 5 (about what you see from a dark place) and all 88 constellations with their names (Setup: Faint stars in the sky dome)."
+msgstr ""
+
 msgid "  The pink circle marks the object of the night; the orange dashed line is the track of the next visible ISS pass."
 msgstr ""
 
@@ -202,6 +232,9 @@ msgstr "সবুজ: মহাকাশ আবহাওয়া - হলুদ
 msgid "Plan of the evening: what to look at tonight and when."
 msgstr ""
 
+msgid "Observing forecast: clouds, seeing, Moon and aurora for the next 3 nights."
+msgstr ""
+
 msgid "Astronomical calendar: the month, day by day."
 msgstr ""
 
@@ -215,6 +248,9 @@ msgid "Satellites: visible passes of the ISS and other satellites."
 msgstr ""
 
 msgid "Bright comets: comets you can look for now."
+msgstr ""
+
+msgid "Novae and supernovae: stars that exploded or flared up in the last weeks."
 msgstr ""
 
 msgid "Eclipses: solar and lunar eclipses of the next years."
@@ -236,6 +272,21 @@ msgid "My instrument and sky quality, Setup / position."
 msgstr ""
 
 msgid "Complete guide (this text), About AstroSky, Show debug log."
+msgstr ""
+
+msgid "The next 3 nights hour by hour, from the end of the twilight to the dawn: clouds (low, mid and high), seeing and transparency (7Timer), humidity, temperature and the Moon."
+msgstr ""
+
+msgid "Every hour and every night gets a score from 0 to 10: clouds count most, then the Moon, the seeing and the transparency. Green hours are good for observing."
+msgstr ""
+
+msgid "Seeing is the steadiness of the air (important for planets and the Moon), transparency is how clear it is (important for galaxies and nebulae). On both scales 1 is the best and 8 the worst."
+msgstr ""
+
+msgid "Under tonight you also find the chance of an aurora from your place (NOAA OVATION model, updated every 30 minutes)."
+msgstr ""
+
+msgid "UP/DOWN: choose a night or an hour  -  GREEN or OK: jump to the best night"
 msgstr ""
 
 msgid "A ready-made programme for tonight: what to look at and when, in order of time, chosen for your instrument and the quality of your sky."
@@ -307,11 +358,17 @@ msgstr "UP/DOWN: একটি ইভেন্ট বেছে নিন - ঠি
 msgid "GREEN: filter by type (all, Moon, planets, meteors, eclipses and seasons)"
 msgstr "সবুজ: প্রকার অনুসারে ফিল্টার করুন (সমস্ত, চন্দ্র, গ্রহ, উল্কা, গ্রহন এবং ঋতু)"
 
+msgid "BLUE: remind me before this event"
+msgstr ""
+
 msgid "Where to look now and at the best time of the night, rise/transit/set, magnitude, distance, phase, constellation and a short description."
 msgstr "এখন কোথায় দেখতে হবে এবং রাতের সেরা সময়ে, উত্থান/ট্রানজিট/সেট, মাত্রা, দূরত্ব, পর্যায়, নক্ষত্রমণ্ডল এবং একটি সংক্ষিপ্ত বিবরণ।"
 
 msgid "Tip: a fist at arm's length covers about 10 degrees of sky."
 msgstr "টিপ: হাতের দৈর্ঘ্যে একটি মুষ্টি প্রায় 10° আকাশ জুড়ে।"
+
+msgid "For the planets: the apparent size. For Jupiter: where its four big moons are now (drawn under the text), the Great Red Spot and the moon events of tonight. For Saturn: how open the rings are. For Mars: which face is turned to us."
+msgstr ""
 
 msgid "UP/DOWN: scroll  -  OK/EXIT: back"
 msgstr "UP/DOWN: scroll - OK/exit: back"
@@ -370,8 +427,32 @@ msgstr "দৃশ্যমান ISS/স্যাটেলাইট পাসে
 msgid "YELLOW: where the ISS is right now"
 msgstr "ইয়েলো: আইএসএস এখন কোথায়"
 
+msgid "BLUE: remind me before this pass"
+msgstr ""
+
+msgid "MENU: add any satellite by name or NORAD number, remove it, show or hide the Starlink trains"
+msgstr ""
+
+msgid "Starlink trains: in the first days after a launch the new Starlink satellites fly in a line, like a string of pearls. AstroSky finds them by itself."
+msgstr ""
+
 msgid "Alerts before each visible pass can be enabled in the setup."
 msgstr "প্রতিটি দৃশ্যমান পাসের আগে সতর্কতা সেটআপে সক্রিয় করা যেতে পারে।"
+
+msgid "Supernovae brighter than magnitude 16 in other galaxies (Latest Supernovae, D. Bishop) and the novae of our Galaxy of the last 4 months (K. Mukai, NASA)."
+msgstr ""
+
+msgid "A supernova is a star that explodes: for a few weeks it can be as bright as its whole galaxy. A nova is a white dwarf that suddenly brightens by thousands of times."
+msgstr ""
+
+msgid "A star marks the ones discovered in the last 7 days. For each object: magnitude, best time and direction tonight and the instrument you need."
+msgstr ""
+
+msgid "With the evening alert AstroSky also tells you when a bright new one appears (Setup)."
+msgstr ""
+
+msgid "GREEN: only the visible ones / all"
+msgstr ""
 
 msgid "The 110 objects of the Messier catalogue that rise above 20 degrees in tonight's dark hours: galaxies, star clusters and nebulae, best ones first."
 msgstr "মেসিয়ার ক্যাটালগের 110টি বস্তু যা আজকের রাতের অন্ধকার সময়ে 20 ডিগ্রির উপরে উঠে: ছায়াপথ, তারার ক্লাস্টার এবং নীহারিকা, প্রথমটি সেরা।"
@@ -424,6 +505,9 @@ msgstr "আগামী 5 বছরের সূর্য এবং চন্দ
 msgid "UP/DOWN: choose  -  OK: local times, magnitude and globe"
 msgstr "UP/DOWN: বেছে নিন - ঠিক আছে: স্থানীয় সময়, মাত্রা এবং গ্লোব"
 
+msgid "BLUE: remind me before this eclipse"
+msgstr ""
+
 msgid "For a solar eclipse: start, maximum and end times for your position, how much of the Sun is covered and where to look. For a lunar eclipse: how high the Moon is."
 msgstr "একটি সূর্যগ্রহণের জন্য: আপনার অবস্থানের জন্য শুরু, সর্বাধিক এবং শেষের সময়, সূর্যের কতটা আচ্ছাদিত এবং কোথায় দেখতে হবে। চন্দ্রগ্রহণের জন্য: চাঁদ কতটা উঁচু।"
 
@@ -475,6 +559,9 @@ msgstr "লাইভ কাউন্টডাউন, রকেট, লঞ্চ 
 msgid "OK: details and picture  -  YELLOW: today in space history"
 msgstr "ঠিক আছে: বিশদ বিবরণ এবং ছবি - হলুদ: মহাকাশ ইতিহাসে আজ"
 
+msgid "BLUE: remind me before the launch"
+msgstr ""
+
 msgid "Space and astronomy events that happened on this day in past years (from Wikipedia)."
 msgstr "মহাকাশ এবং জ্যোতির্বিদ্যার ঘটনা যা গত বছরগুলিতে এই দিনে ঘটেছিল (উইকিপিডিয়া থেকে)।"
 
@@ -517,7 +604,13 @@ msgstr ""
 msgid "Use 7Timer seeing forecast: adds seeing and transparency to the night rating."
 msgstr ""
 
-msgid "Show constellation lines: the figures in the sky dome."
+msgid "Show constellation lines: the figures and names of the 88 constellations in the sky dome."
+msgstr ""
+
+msgid "Faint stars in the sky dome: down to which magnitude the stars are drawn (5.0 is a dark country sky, 4.0 a suburb)."
+msgstr ""
+
+msgid "Reminders: how many minutes before an event, a pass, an eclipse or a launch you are reminded."
 msgstr ""
 
 msgid "Solar system: live refresh: how often the numbers of the solar system list follow the real clock (off, every second up to every 5 minutes)."
@@ -554,6 +647,15 @@ msgid "Geomagnetic storms: when the Kp index reaches 5 or more (possible aurora)
 msgstr ""
 
 msgid "Evening summary: at the chosen hour, tonight's events (meteor showers, conjunctions, eclipses, oppositions)."
+msgstr ""
+
+msgid "Aurora: when the NOAA model gives a chance of aurora visible from your place, during the night."
+msgstr ""
+
+msgid "Novae and supernovae: when a bright new one is discovered."
+msgstr ""
+
+msgid "Reminders: press BLUE on an event, a satellite pass, an eclipse or a launch; AstroSky reminds you before it (Setup: Reminders), even with the other alerts switched off."
 msgstr ""
 
 msgid "The alerts start a few minutes after the receiver is switched on."
@@ -1417,6 +1519,18 @@ msgstr "নভেম্বর"
 msgid "December"
 msgstr "ডিসেম্বর"
 
+msgid "Io"
+msgstr ""
+
+msgid "Europa"
+msgstr ""
+
+msgid "Ganymede"
+msgstr ""
+
+msgid "Callisto"
+msgstr ""
+
 msgid "Tonight's sky, planets, events, space weather and news"
 msgstr "আজকের রাতের আকাশ, গ্রহ, ঘটনা, মহাকাশের আবহাওয়া এবং খবর"
 
@@ -1440,6 +1554,9 @@ msgstr "আকাশ: বোর্টল %d (%s), খালি চোখে স�
 
 msgid "%s passes over at %s (max %d°), but it cannot be seen: daylight or Earth's shadow."
 msgstr "%s %s (সর্বোচ্চ %d°) অতিক্রম করে, কিন্তু এটি দেখা যায় না: দিনের আলো বা পৃথিবীর ছায়া।"
+
+msgid "THROUGH THE TELESCOPE"
+msgstr ""
 
 msgid "Exit"
 msgstr "প্রস্থান করুন"
@@ -1630,6 +1747,9 @@ msgstr "খালি চোখে বা দূরবীন দিয়ে দ�
 msgid "%s: look %s at %s, it climbs to %d° in the %s at %s, disappears %s at %s. Magnitude %.1f%s"
 msgstr ""
 
+msgid "a line of bright dots moving one after the other"
+msgstr ""
+
 msgid "Satellites: visible passes"
 msgstr "উপগ্রহ: দৃশ্যমান পাস"
 
@@ -1642,11 +1762,50 @@ msgstr "সব পাস"
 msgid "ISS now"
 msgstr "এখন আইএসএস"
 
-msgid "next 3 days"
-msgstr "পরবর্তী 3 দিন"
+msgid "next 3 days  •  MENU more satellites"
+msgstr ""
+
+msgid "Calculating passes..."
+msgstr ""
+
+msgid "Apparent size: %.1f\" (arcseconds)"
+msgstr ""
+
+msgid "%s starts crossing the disc"
+msgstr ""
+
+msgid "%s leaves the disc"
+msgstr ""
+
+msgid "%s disappears behind Jupiter"
+msgstr ""
+
+msgid "%s reappears from behind Jupiter"
+msgstr ""
 
 msgid "Tip: a fist at arm's length covers about 10° of sky."
 msgstr "টিপ: হাতের দৈর্ঘ্যে একটি মুষ্টি প্রায় 10° আকাশ জুড়ে।"
+
+msgid "Galilean moons now  (East on the left, as in the sky; a telescope may flip the view)"
+msgstr ""
+
+msgid "Loading the forecast (Open-Meteo, 7Timer)..."
+msgstr ""
+
+msgid "next 3 nights  •  score 0-10"
+msgstr ""
+
+msgid "Best night"
+msgstr ""
+
+msgid "Loading the lists of supernovae and novae..."
+msgstr ""
+
+msgid "brightest first  •  data: Latest Supernovae, K. Mukai (NASA)"
+msgstr ""
+
+msgid "Only visible"
+msgstr "শুধুমাত্র দৃশ্যমান"
 
 msgid "AstroSky - Sky events"
 msgstr "AstroSky - আকাশ ঘটনা"
@@ -1711,6 +1870,9 @@ msgstr "অবস্থান সনাক্ত করুন"
 msgid "Detecting position..."
 msgstr "অবস্থান শনাক্ত করা হচ্ছে..."
 
+msgid "only the brightest"
+msgstr ""
+
 msgid "telescope"
 msgstr "টেলিস্কোপ দরকার"
 
@@ -1741,11 +1903,17 @@ msgstr "ইউরেনাস"
 msgid "Neptune"
 msgstr "নেপচুন"
 
+msgid "Reminder removed."
+msgstr ""
+
 msgid "Zenith"
 msgstr "জেনিথ"
 
 msgid "Nadir"
 msgstr "নাদির"
+
+msgid "Observing forecast (3 nights)"
+msgstr ""
 
 msgid "Solar system (Sun at the centre)"
 msgstr "সৌরজগত (কেন্দ্রে সূর্য)"
@@ -1930,11 +2098,35 @@ msgstr "কোনো ছবি নেই"
 msgid "Moon: %s, %d%% lit, %.1f days"
 msgstr ""
 
-msgid "Only visible"
-msgstr "শুধুমাত্র দৃশ্যমান"
-
 msgid "No visible passes in the next 3 days. GREEN shows all passes."
 msgstr "পরবর্তী 3 দিনের মধ্যে কোনও দৃশ্যমান পাস নেই৷ সবুজ সব পাস দেখায়।"
+
+msgid "Add a satellite (search by name or NORAD number)"
+msgstr ""
+
+msgid "More satellites"
+msgstr ""
+
+msgid "Searching CelesTrak..."
+msgstr ""
+
+msgid "No satellite found."
+msgstr ""
+
+msgid "Choose the satellite"
+msgstr ""
+
+msgid "Central meridian (System II): %.0f°  -  Great Red Spot at %.0f°"
+msgstr ""
+
+msgid "Great Red Spot in the middle of the disc: %s"
+msgstr ""
+
+msgid "Moon events visible tonight:"
+msgstr ""
+
+msgid "No moon events visible tonight."
+msgstr ""
 
 msgid "Not well placed tonight"
 msgstr "আজ রাতে ভাল স্থাপন করা হয় না"
@@ -1968,6 +2160,21 @@ msgstr "RA / ডিসেম্বর: %02dh %02dm / %+.1f°"
 
 msgid "Constellation (approx.): %s"
 msgstr "নক্ষত্রপুঞ্জ (প্রায়): %s"
+
+msgid "Moon below the horizon: dark sky"
+msgstr ""
+
+msgid "Show all"
+msgstr ""
+
+msgid "No bright supernova or recent nova at the moment (or the lists could not be loaded: see the log)."
+msgstr ""
+
+msgid "Nova in our Galaxy: a white dwarf that suddenly brightened. It fades in days or weeks."
+msgstr ""
+
+msgid "RA %02dh %02dm  Dec %+.1f°  -  instrument: %s"
+msgstr ""
 
 msgid "next %s days"
 msgstr "পরবর্তী %s দিন"
@@ -2032,6 +2239,9 @@ msgstr "পূর্বাভাস দেখে 7টাইমার ব্য�
 msgid "Show constellation lines"
 msgstr "নক্ষত্র রেখা দেখান"
 
+msgid "Faint stars in the sky dome (magnitude)"
+msgstr ""
+
 msgid "Solar system: live refresh"
 msgstr ""
 
@@ -2050,10 +2260,19 @@ msgstr ""
 msgid "  Alert for geomagnetic storms (aurora)"
 msgstr ""
 
+msgid "  Alert when an aurora may be visible from here"
+msgstr ""
+
 msgid "  Alert for tonight's sky events"
 msgstr ""
 
+msgid "  Alert for bright new novae and supernovae"
+msgstr ""
+
 msgid "  Time of the evening alert"
+msgstr ""
+
+msgid "Reminders (BLUE in the lists)"
 msgstr ""
 
 msgid "Check for updates automatically"
@@ -2081,6 +2300,18 @@ msgid "off"
 msgstr ""
 
 msgid "every second"
+msgstr ""
+
+msgid "%d minutes before"
+msgstr ""
+
+msgid "Reminder: on"
+msgstr ""
+
+msgid "Remind me"
+msgstr ""
+
+msgid "I will remind you %d minutes before:\n%s"
 msgstr ""
 
 msgid "Error: %s"
@@ -2215,6 +2446,9 @@ msgstr "উপগ্রহ: ব্র্যান্ডন রোডস দ্�
 msgid "Messier catalogue: OpenNGC by Mattia Verga (CC-BY-SA 4.0)"
 msgstr "মেসিয়ার ক্যাটালগ: Mattia Verga দ্বারা OpenNGC (CC-BY-SA 4.0)"
 
+msgid "Stars and constellations: d3-celestial by Olaf Frohn (BSD), HYG database by David Nash (CC BY-SA)"
+msgstr ""
+
 msgid "ONLINE DATA"
 msgstr "অনলাইন ডেটা"
 
@@ -2263,13 +2497,94 @@ msgstr "বাইনোকুলার %sx%s: ক্ষেত্র প্রা
 msgid " - brighter than Jupiter!"
 msgstr ""
 
+msgid "Remove: %s"
+msgstr ""
+
+msgid "Starlink trains: shown"
+msgstr ""
+
+msgid "Starlink trains: hidden"
+msgstr ""
+
+msgid "Satellite name or NORAD number"
+msgstr ""
+
 msgid "The ISS is now over latitude %.1f°, longitude %.1f°, at %.0f km altitude, travelling at about 27,600 km/h."
 msgstr "ISS এখন অক্ষাংশ %.1f°, দ্রাঘিমাংশ %.1f°, %.0f কিমি উচ্চতায়, প্রায় 27,600 কিমি/ঘন্টা বেগে ভ্রমণ করছে।"
 
 msgid "Geomagnetic storm: Kp %.1f. %s"
 msgstr "ভূ-চৌম্বকীয় ঝড়: Kp %.1f. %s"
 
+msgid "Nova %s, magnitude %.1f"
+msgstr ""
+
+msgid "Supernova %s, magnitude %.1f"
+msgstr ""
+
+msgid "New in the sky (MENU > Novae and supernovae):"
+msgstr ""
+
 msgid "AstroSky %s is available.\nOpen AstroSky, press INFO and then YELLOW to install it."
+msgstr ""
+
+msgid "in front of the disc"
+msgstr ""
+
+msgid "hidden behind Jupiter"
+msgstr ""
+
+msgid "%.1f Jupiter radii %s"
+msgstr ""
+
+msgid "not visible tonight"
+msgstr ""
+
+msgid "Rings tilted %.1f° towards us, %s face visible"
+msgstr ""
+
+msgid "Rings almost edge-on: they look like a thin line."
+msgstr ""
+
+msgid "The meridian moves 14.6° per hour: the same face comes back about 40 minutes later each night."
+msgstr ""
+
+msgid "clouds ?"
+msgstr ""
+
+msgid "no Moon"
+msgstr ""
+
+msgid "Best hours: %s - %s"
+msgstr ""
+
+msgid "No good hours: cloudy or bright Moon."
+msgstr ""
+
+msgid "Temperature %.0f to %.0f °C, humidity up to %d%%"
+msgstr ""
+
+msgid "Clouds %d%% (low %d%%, mid %d%%, high %d%%), humidity %d%%, %.0f °C"
+msgstr ""
+
+msgid "Seeing %s (%d/8), transparency %d/8  -  1 is the best"
+msgstr ""
+
+msgid "Moon %d%% lit, %d° high"
+msgstr ""
+
+msgid "telescope 200 mm+"
+msgstr ""
+
+msgid "large telescope / camera"
+msgstr ""
+
+msgid "Supernova type %s in the galaxy %s: a star that exploded, millions of light years away."
+msgstr ""
+
+msgid "Magnitude %.1f%s, maximum %.1f  -  discovered %s"
+msgstr ""
+
+msgid "Peak magnitude %.1f  -  discovered %s"
 msgstr ""
 
 msgid "Kp index now: %.1f  -  %s"
@@ -2383,6 +2698,9 @@ msgstr "মেঘ এবং দেখা"
 msgid "rocket launches"
 msgstr "আসন্ন লঞ্চ"
 
+msgid "supernovae and novae"
+msgstr ""
+
 msgid "news"
 msgstr "খবর"
 
@@ -2392,14 +2710,44 @@ msgstr "মাত্রা %.1f (ধূমকেতুর উজ্জ্বল�
 msgid "%.2f AU from the Sun, %.2f AU from Earth, %.0f° from the Sun"
 msgstr "সূর্য থেকে %.2f AU - পৃথিবী থেকে %.2f AU - দীর্ঘ। %.0f°"
 
+msgid "train of %d satellites"
+msgstr ""
+
 msgid " - as bright as a bright star"
 msgstr ""
 
 msgid "Tonight in the sky:"
 msgstr "আজ রাতে আকাশে:"
 
+msgid "Rings well open: Cassini division visible with 100 mm or more."
+msgstr ""
+
+msgid "Rings partly open."
+msgstr ""
+
+msgid "Central meridian now: %.0f°  (sub-Earth latitude %+.0f°)"
+msgstr ""
+
 msgid "At best time %s"
 msgstr "সেরা সময়ে %s"
+
+msgid "Tomorrow night"
+msgstr ""
+
+msgid "In two nights"
+msgstr ""
+
+msgid "clouds %d%%"
+msgstr ""
+
+msgid "Moon %d° (%d%%)"
+msgstr ""
+
+msgid "Nova %s"
+msgstr ""
+
+msgid "peak %.1f"
+msgstr ""
 
 msgid "Speed: %s km/s"
 msgstr "গতি: %s কিমি/সেকেন্ড"
@@ -2467,6 +2815,33 @@ msgstr "দৃশ্যমান নয়"
 msgid "In %d minutes: %s"
 msgstr "%d মিনিটের মধ্যে: %s"
 
+msgid "east"
+msgstr ""
+
+msgid "west"
+msgstr ""
+
+msgid "no dark sky"
+msgstr ""
+
+msgid "no data"
+msgstr ""
+
+msgid "low %d  mid %d  high %d"
+msgstr ""
+
+msgid "seeing %s"
+msgstr ""
+
+msgid "transp. %d/8"
+msgstr ""
+
+msgid "our Galaxy"
+msgstr ""
+
+msgid " (old measure)"
+msgstr ""
+
 msgid "day"
 msgstr "দিন"
 
@@ -2478,6 +2853,12 @@ msgstr "%s পেরিয়ে গেছে"
 
 msgid "visible, mag %.1f"
 msgstr "দৃশ্যমান, ম্যাগ %.1f"
+
+msgid "Reminder - in %d minutes:"
+msgstr ""
+
+msgid "dark %s - %s"
+msgstr ""
 
 msgid "sky too bright"
 msgstr "আকাশ খুব উজ্জ্বল"
@@ -2549,5 +2930,155 @@ msgid "Ice giant at the edge of naked-eye visibility (mag ~5.7). Binoculars show
 msgstr ""
 
 msgid "Outermost planet, mag ~7.8: needs binoculars or a telescope and a finder chart."
+msgstr ""
+
+msgid "Antlia"
+msgstr ""
+
+msgid "Apus"
+msgstr ""
+
+msgid "Ara"
+msgstr ""
+
+msgid "Aries"
+msgstr ""
+
+msgid "Caelum"
+msgstr ""
+
+msgid "Camelopardalis"
+msgstr ""
+
+msgid "Canis Minor"
+msgstr ""
+
+msgid "Carina"
+msgstr ""
+
+msgid "Centaurus"
+msgstr ""
+
+msgid "Cepheus"
+msgstr ""
+
+msgid "Chamaeleon"
+msgstr ""
+
+msgid "Circinus"
+msgstr ""
+
+msgid "Columba"
+msgstr ""
+
+msgid "Corona Austrina"
+msgstr ""
+
+msgid "Corona Borealis"
+msgstr ""
+
+msgid "Corvus"
+msgstr ""
+
+msgid "Crater"
+msgstr ""
+
+msgid "Crux"
+msgstr ""
+
+msgid "Delphinus"
+msgstr ""
+
+msgid "Dorado"
+msgstr ""
+
+msgid "Equuleus"
+msgstr ""
+
+msgid "Eridanus"
+msgstr ""
+
+msgid "Fornax"
+msgstr ""
+
+msgid "Grus"
+msgstr ""
+
+msgid "Horologium"
+msgstr ""
+
+msgid "Hydrus"
+msgstr ""
+
+msgid "Indus"
+msgstr ""
+
+msgid "Lacerta"
+msgstr ""
+
+msgid "Leo Minor"
+msgstr ""
+
+msgid "Libra"
+msgstr ""
+
+msgid "Lupus"
+msgstr ""
+
+msgid "Lynx"
+msgstr ""
+
+msgid "Mensa"
+msgstr ""
+
+msgid "Microscopium"
+msgstr ""
+
+msgid "Musca"
+msgstr ""
+
+msgid "Norma"
+msgstr ""
+
+msgid "Octans"
+msgstr ""
+
+msgid "Pavo"
+msgstr ""
+
+msgid "Phoenix"
+msgstr ""
+
+msgid "Pictor"
+msgstr ""
+
+msgid "Piscis Austrinus"
+msgstr ""
+
+msgid "Pyxis"
+msgstr ""
+
+msgid "Reticulum"
+msgstr ""
+
+msgid "Sculptor"
+msgstr ""
+
+msgid "Sextans"
+msgstr ""
+
+msgid "Telescopium"
+msgstr ""
+
+msgid "Triangulum Australe"
+msgstr ""
+
+msgid "Tucana"
+msgstr ""
+
+msgid "Vela"
+msgstr ""
+
+msgid "Volans"
 msgstr ""
 

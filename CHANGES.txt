@@ -1,4 +1,7 @@
-Solar system: live mode, the numbers of the list follow the real clock every second (altitude, azimuth, distance in km, light time)
-Setup: live refresh interval for the solar system (off, 1 s to 5 min)
-About: automatic update check on GitHub, install the new version with the YELLOW button
-Daily update check with a pop-up when a new version is out (can be turned off in Setup)
+Sky dome: stars down to magnitude 5 and all 88 constellations with their names
+Observing forecast for the next 3 nights: clouds, seeing, transparency, Moon, score and best hours
+Aurora chance from your place (NOAA OVATION) with a pop-up alert
+Planets at the telescope: Jupiter's moons and their transits, Great Red Spot, Saturn's rings, Mars central meridian
+Reminders: BLUE on an event, a satellite pass, an eclipse or a launch
+Satellites: Starlink trains after each launch and any satellite by name or NORAD number
+Novae and supernovae: the bright ones of the last weeks, with an alert for new ones

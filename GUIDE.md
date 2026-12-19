@@ -29,6 +29,7 @@ The same guide is inside the plugin: press **HELP** on any screen, or open **MEN
 
 - Left: the sky above you, live. Three views, change them with LEFT/RIGHT:
   - Sky dome: the whole sky as seen lying on your back, north at the top, east on the left. Planets, Moon, bright stars and constellation lines move every minute.
+  - The dome shows the stars down to magnitude 5 (about what you see from a dark place) and all 88 constellations with their names (Setup: Faint stars in the sky dome).
   - The pink circle marks the object of the night; the orange dashed line is the track of the next visible ISS pass.
   - Horizon view: what is above the horizon (visible) and what is below it (hidden by the Earth). East on the left, west on the right.
   - Earth globe: the Earth centred on your position with live day and night.
@@ -51,11 +52,13 @@ The same guide is inside the plugin: press **HELP** on any screen, or open **MEN
 ## The menu (MENU key)
 
 - Plan of the evening: what to look at tonight and when.
+- Observing forecast: clouds, seeing, Moon and aurora for the next 3 nights.
 - Astronomical calendar: the month, day by day.
 - Solar system: navigable map with the Sun in the centre.
 - Deep sky tonight: the Messier objects you can see tonight.
 - Satellites: visible passes of the ISS and other satellites.
 - Bright comets: comets you can look for now.
+- Novae and supernovae: stars that exploded or flared up in the last weeks.
 - Eclipses: solar and lunar eclipses of the next years.
 - Moon map: seas, craters and the best targets of tonight.
 - Rocket launches and Today in space history.
@@ -110,15 +113,28 @@ The same guide is inside the plugin: press **HELP** on any screen, or open **MEN
 
 - UP/DOWN: choose an event  -  OK: open that day
 - GREEN: filter by type (all, Moon, planets, meteors, eclipses and seasons)
+- BLUE: remind me before this event
 
 ## Object details
 
 - Where to look now and at the best time of the night, rise/transit/set, magnitude, distance, phase, constellation and a short description.
 - Tip: a fist at arm's length covers about 10 degrees of sky.
+- For the planets: the apparent size. For Jupiter: where its four big moons are now (drawn under the text), the Great Red Spot and the moon events of tonight. For Saturn: how open the rings are. For Mars: which face is turned to us.
 
 **KEYS**
 
 - UP/DOWN: scroll  -  OK/EXIT: back
+
+## Observing forecast
+
+- The next 3 nights hour by hour, from the end of the twilight to the dawn: clouds (low, mid and high), seeing and transparency (7Timer), humidity, temperature and the Moon.
+- Every hour and every night gets a score from 0 to 10: clouds count most, then the Moon, the seeing and the transparency. Green hours are good for observing.
+- Seeing is the steadiness of the air (important for planets and the Moon), transparency is how clear it is (important for galaxies and nebulae). On both scales 1 is the best and 8 the worst.
+- Under tonight you also find the chance of an aurora from your place (NOAA OVATION model, updated every 30 minutes).
+
+**KEYS**
+
+- UP/DOWN: choose a night or an hour  -  GREEN or OK: jump to the best night
 
 ## Solar system
 
@@ -151,6 +167,9 @@ The same guide is inside the plugin: press **HELP** on any screen, or open **MEN
 
 - GREEN: only visible passes / all passes
 - YELLOW: where the ISS is right now
+- BLUE: remind me before this pass
+- MENU: add any satellite by name or NORAD number, remove it, show or hide the Starlink trains
+- Starlink trains: in the first days after a launch the new Starlink satellites fly in a line, like a string of pearls. AstroSky finds them by itself.
 - Alerts before each visible pass can be enabled in the setup.
 
 ## Deep sky tonight (Messier)
@@ -183,6 +202,17 @@ The same guide is inside the plugin: press **HELP** on any screen, or open **MEN
 
 - UP/DOWN: choose  -  OK: NASA photos
 
+## Novae and supernovae
+
+- Supernovae brighter than magnitude 16 in other galaxies (Latest Supernovae, D. Bishop) and the novae of our Galaxy of the last 4 months (K. Mukai, NASA).
+- A supernova is a star that explodes: for a few weeks it can be as bright as its whole galaxy. A nova is a white dwarf that suddenly brightens by thousands of times.
+- A star marks the ones discovered in the last 7 days. For each object: magnitude, best time and direction tonight and the instrument you need.
+- With the evening alert AstroSky also tells you when a bright new one appears (Setup).
+
+**KEYS**
+
+- GREEN: only the visible ones / all
+
 ## Moon map
 
 - The Moon with the main seas, craters and the Apollo landing sites, and the shadow of tonight's phase.
@@ -199,6 +229,7 @@ The same guide is inside the plugin: press **HELP** on any screen, or open **MEN
 **KEYS**
 
 - UP/DOWN: choose  -  OK: local times, magnitude and globe
+- BLUE: remind me before this eclipse
 
 ## Eclipse details
 
@@ -254,6 +285,7 @@ The same guide is inside the plugin: press **HELP** on any screen, or open **MEN
 **KEYS**
 
 - OK: details and picture  -  YELLOW: today in space history
+- BLUE: remind me before the launch
 
 ## Today in space history
 
@@ -289,7 +321,9 @@ The same guide is inside the plugin: press **HELP** on any screen, or open **MEN
 - Events: days ahead: how far the events list looks into the future.
 - Default news feed: the source opened first in the news.
 - Use 7Timer seeing forecast: adds seeing and transparency to the night rating.
-- Show constellation lines: the figures in the sky dome.
+- Show constellation lines: the figures and names of the 88 constellations in the sky dome.
+- Faint stars in the sky dome: down to which magnitude the stars are drawn (5.0 is a dark country sky, 4.0 a suburb).
+- Reminders: how many minutes before an event, a pass, an eclipse or a launch you are reminded.
 - Solar system: live refresh: how often the numbers of the solar system list follow the real clock (off, every second up to every 5 minutes).
 - Sky quality (Bortle): automatic from the atlas or chosen by you.
 - Translate news automatically: articles are translated into the language of the receiver.
@@ -308,6 +342,9 @@ The same guide is inside the plugin: press **HELP** on any screen, or open **MEN
 - Satellite passes: a few minutes before a visible pass of the ISS or of another satellite, with where to look.
 - Geomagnetic storms: when the Kp index reaches 5 or more (possible aurora).
 - Evening summary: at the chosen hour, tonight's events (meteor showers, conjunctions, eclipses, oppositions).
+- Aurora: when the NOAA model gives a chance of aurora visible from your place, during the night.
+- Novae and supernovae: when a bright new one is discovered.
+- Reminders: press BLUE on an event, a satellite pass, an eclipse or a launch; AstroSky reminds you before it (Setup: Reminders), even with the other alerts switched off.
 - The alerts start a few minutes after the receiver is switched on.
 
 ## Web page
@@ -364,4 +401,3 @@ The same guide is inside the plugin: press **HELP** on any screen, or open **MEN
 - The web page answers 'Not found': restart the GUI once after the installation, OpenWebif must be installed.
 - The receiver feels slow for a few seconds: heavy calculations run in the background when a screen opens and are cached afterwards.
 - Something else: send the debug log (MENU > Show debug log) to the developer.
-

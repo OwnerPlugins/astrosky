@@ -166,9 +166,9 @@ def nasa_key(default="DEMO_KEY"):
 def sky_conditions(lat, lon):
     url = ("https://api.open-meteo.com/v1/forecast?latitude=%.4f&longitude=%.4f"
            "&hourly=cloud_cover,cloud_cover_low,cloud_cover_mid,cloud_cover_high,"
-           "relative_humidity_2m,visibility,temperature_2m&timezone=auto&forecast_days=3"
+           "relative_humidity_2m,visibility,temperature_2m&timezone=auto&forecast_days=4"
            % (lat, lon))
-    data = cached_json("meteo_%.2f_%.2f" % (lat, lon), url, 3600)
+    data = cached_json("meteo4_%.2f_%.2f" % (lat, lon), url, 3600)
     h = data.get("hourly", {})
     rows = []
     for i, t in enumerate(h.get("time", [])):
@@ -413,6 +413,13 @@ def ip_locate():
     if d.get("status") == "success":
         return d.get("city"), float(d["lat"]), float(d["lon"]), d.get("country", "")
     raise ValueError("geolocation failed")
+
+
+def aurora(lat, lon):
+    """Aurora probability at the observer's place (NOAA SWPC OVATION, about 30 minutes ahead)."""
+    from . import forecast as F
+    data = cached_json("ovation", "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json", 1200)
+    return F.aurora_local(data, lat, lon)
 
 
 def kp_now():
@@ -700,3 +707,109 @@ def gallery(index):
                 items.append({"title": "Sol %s - %s" % (im.get("sol", "?"), cam), "image": img,
                               "text": im.get("title") or "", "date": (im.get("date_taken_utc") or im.get("date_taken") or "")[:16]})
     return name, items[:40]
+
+
+# ------------------------------------------------------------ more satellites (CelesTrak)
+def _parse_tle(txt):
+    lines = [x.rstrip() for x in txt.splitlines() if x.strip()]
+    out = []
+    for i in range(len(lines) - 2):
+        if lines[i + 1].startswith("1 ") and lines[i + 2].startswith("2 ") and not lines[i].startswith(("1 ", "2 ")):
+            out.append((lines[i].strip(), lines[i + 1].strip(), lines[i + 2].strip()))
+    return out
+
+
+def tle_group(group, ttl=6 * 3600):
+    """All the satellites of a CelesTrak group: [(name, line1, line2)] (cached)."""
+    path = _cache_path("tleg_%s.txt" % group)
+    if not (os.path.exists(path) and time.time() - os.path.getmtime(path) < ttl):
+        try:
+            txt = fetch("https://celestrak.org/NORAD/elements/gp.php?GROUP=%s&FORMAT=tle" % group, timeout=20)
+            if "1 " in txt:
+                with open(path, "w") as f:
+                    f.write(txt)
+        except Exception as e:
+            _log("tle group %s: %r" % (group, e))
+    if not os.path.exists(path):
+        return []
+    with open(path) as f:
+        return _parse_tle(f.read())
+
+
+def sat_search(query):
+    """Satellites by NORAD number or by (part of the) name: [(name, catnr)]."""
+    q = query.strip()
+    if q.isdigit():
+        url = "https://celestrak.org/NORAD/elements/gp.php?CATNR=%d&FORMAT=tle" % int(q)
+    else:
+        url = "https://celestrak.org/NORAD/elements/gp.php?NAME=%s&FORMAT=tle" % quote(q)
+    res = []
+    for name, l1, l2 in _parse_tle(fetch(url, timeout=15))[:40]:
+        try:
+            res.append((name, int(l1[2:7])))
+        except ValueError:
+            pass
+    return res
+
+
+def starlink_trains():
+    """Starlink satellites launched in the last days, still in a 'train' at low altitude:
+    one representative per launch [(name, line1, line2, count)]."""
+    groups = {}
+    for name, l1, l2 in tle_group("last-30-days"):
+        if not name.upper().startswith("STARLINK"):
+            continue
+        launch = l1[9:14].strip()  # international designator: year + launch number
+        try:
+            mm = float(l2[52:63])
+        except ValueError:
+            continue
+        groups.setdefault(launch, []).append((mm, name, l1, l2))
+    out = []
+    for launch, sats in sorted(groups.items()):
+        sats.sort()
+        mm, name, l1, l2 = sats[len(sats) // 2]
+        if mm > 15.3:  # below about 450 km: still raising the orbit, the satellites fly in a line
+            out.append(("Starlink 20%s-%s" % (launch[:2], launch[2:]), l1, l2, len(sats)))
+    return out
+
+
+# ------------------------------------------------------------ supernovae and novae
+def cached_text(key, urls, ttl):
+    path = _cache_path(key + ".txt")
+    if os.path.exists(path) and time.time() - os.path.getmtime(path) < ttl:
+        with open(path) as f:
+            return f.read()
+    for u in urls:
+        try:
+            txt = fetch(u, timeout=25)
+            if txt and len(txt) > 500:
+                with open(path, "w") as f:
+                    f.write(txt)
+                return txt
+        except Exception as e:
+            _log("%s: %r" % (u, e))
+    if os.path.exists(path):
+        with open(path) as f:
+            return f.read()
+    raise IOError("not reachable: %s" % urls[0])
+
+
+def transients():
+    """Bright supernovae and recent galactic novae (cached 6 hours)."""
+    from . import transients as T
+    out = []
+    try:
+        sn = T.parse_supernovae(cached_text("snactive", T.SN_URLS, 6 * 3600))
+        _log("supernovae: %d brighter than mag 16" % len(sn))
+        out += sn
+    except Exception as e:
+        _log("supernovae: %r" % e)
+    try:
+        nv = T.parse_novae(cached_text("novae", (T.NOVA_URL,), 6 * 3600))
+        _log("novae: %d in the last 120 days" % len(nv))
+        out += nv
+    except Exception as e:
+        _log("novae: %r" % e)
+    return out
+

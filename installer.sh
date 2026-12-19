@@ -1,7 +1,7 @@
 #!/bin/bash
 ## setup command=wget -q --no-check-certificate https://raw.githubusercontent.com/OwnerPlugins/astrosky/main/installer.sh -O - | /bin/sh
 
-version='1.1'
+version='1.2'
 changelog='First release'
 TMPPATH=/tmp/astrosky-install
 FILEPATH=/tmp/astrosky-main.tar.gz

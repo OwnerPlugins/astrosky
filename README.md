@@ -1,6 +1,6 @@
 <h1 align="center">🔭 AstroSky – Astronomy for Enigma2
 
-![Version](https://img.shields.io/badge/version-1.1-blue)
+![Version](https://img.shields.io/badge/version-1.2-blue)
 [![Enigma2](https://img.shields.io/badge/Enigma2-Plugin-ff6600.svg)](https://www.enigma2.net)
 ![Python](https://img.shields.io/badge/Python3-only-orange.svg)
 ![Skin](https://img.shields.io/badge/skin-HD%20%7C%20FHD%20%7C%20WQHD-9cf)
@@ -68,7 +68,7 @@ Internet is used only for live data (weather, space weather, news, pictures, orb
 ## ✨ Features
 
 ### Tonight's sky (main screen)
-- Live **sky dome** with planets, Moon, Sun, 46 bright stars and **15 constellation figures**
+- Live **sky dome** with planets, Moon, Sun, the stars down to magnitude 5 and **all 88 constellations** with their names
 - **Horizon view** – what is above the horizon and what is hidden by the Earth
 - **Earth globe** centred on your position with live day and night
 - Moon card with the real NASA photo of the phase, live Sun picture (SDO) and Kp index
@@ -78,8 +78,11 @@ Internet is used only for live data (weather, space weather, news, pictures, orb
 
 ### Observing
 - **Plan of the evening** – what to look at and when, chosen for your instrument and your sky
+- **Observing forecast** – the next 3 nights hour by hour: clouds, seeing, transparency, Moon, a score and the best hours
+- **Planets at the telescope** – Jupiter's moons and their transits, the Great Red Spot, Saturn's rings, Mars' central meridian
 - **Deep sky tonight** – the 110 Messier objects (OpenNGC data) with best time, direction and the instrument you need
 - **Bright comets** from the Minor Planet Center orbital elements
+- **Novae and supernovae** – the bright ones of the last weeks, with an alert when a new one appears
 - **My instrument** – telescope/eyepieces/binoculars calculator (magnification, true field, exit pupil, limiting magnitude)
 - **Sky quality (Bortle)** read automatically from the world light-pollution atlas
 - **Moon map** – seas, craters and Apollo sites, with tonight's best targets near the terminator
@@ -93,6 +96,7 @@ Internet is used only for live data (weather, space weather, news, pictures, orb
 
 ### Satellites
 - Visible passes of the **ISS**, **Tiangong** and **Hubble** (SGP4) with direction, height and magnitude
+- **Starlink trains** after each launch and **any satellite** by name or NORAD number
 - Pass track drawn in the sky dome
 
 ### Solar system
@@ -110,7 +114,8 @@ Internet is used only for live data (weather, space weather, news, pictures, orb
 - **Space gallery**: Hubble, Webb, ESO, NASA and the raw images of the Mars rovers
 
 ### Everywhere
-- **Pop-up alerts while watching TV**: visible ISS passes, geomagnetic storms, tonight's events
+- **Pop-up alerts while watching TV**: visible ISS passes, geomagnetic storms, **aurora visible from your place**, tonight's events
+- **Reminders**: BLUE on an event, a pass, an eclipse or a launch and AstroSky reminds you before it
 - **HELP** key on every screen, complete guide in the menu
 - **Web page** in OpenWebif
 - Automatic position from the internet, city search or exact coordinates
@@ -138,7 +143,7 @@ From version 1.1 AstroSky updates itself: open **INFO (About)** – if a new ver
 **YELLOW** installs it and restarts the GUI. A daily check shows a pop-up when a new version is out
 (Setup → *Check for updates automatically*). The receiver needs `ca-certificates` for the secure download.
 
-### What's new in 1.1
+### What's new in 1.2
 See **[CHANGES.txt](CHANGES.txt)**.
 
 ---
@@ -180,8 +185,10 @@ Debug log: `/home/root/logs/AstroSky.log` (or `/tmp/AstroSky/` if the folder doe
 - Ephemeris algorithms: Paul Schlyter, Jean Meeus
 - SGP4 satellite propagator: [python-sgp4](https://github.com/brandon-rhodes/python-sgp4) by Brandon Rhodes (MIT)
 - Messier catalogue: [OpenNGC](https://github.com/mattiaverga/OpenNGC) by Mattia Verga (CC-BY-SA 4.0)
+- Stars and constellations: [d3-celestial](https://github.com/ofrohn/d3-celestial) by Olaf Frohn (BSD), HYG database by David Nash (CC BY-SA)
 - Data: NOAA SWPC, NASA (SDO, NeoWs, Image Library, Mars rovers), ESA/NASA SOHO, JPL Small-Body Database,
-  Minor Planet Center, CelesTrak, Open-Meteo, 7Timer!, The Space Devs, Wikipedia, lightpollutionmap.info
+  Minor Planet Center, CelesTrak, Open-Meteo, 7Timer!, The Space Devs, Wikipedia, lightpollutionmap.info,
+  Latest Supernovae (D. Bishop), Koji Mukai's list of recent galactic novae (NASA GSFC), NOAA OVATION aurora model
 - Pictures: NASA Scientific Visualization Studio (Moon), ESA/Hubble, ESA/Webb, ESO
 - News: NASA, ESA, INAF, ASI, Coelum, Astronomia.com, Phys.org, Universe Today, Space.com, EarthSky and others
 

@@ -54,6 +54,9 @@ cfg.ext_menu = ConfigYesNo(default=True)
 cfg.update_check = ConfigYesNo(default=True)
 cfg.located = ConfigYesNo(default=False)
 cfg.const_lines = ConfigYesNo(default=True)
+cfg.star_mag = ConfigSelection(default="5.0", choices=[("0", _("only the brightest")), ("4.0", "4.0"), ("4.5", "4.5"),
+                                                          ("5.0", "5.0"), ("5.5", "5.5")])
+N_CONST_LABELS = 24
 cfg.alerts = ConfigYesNo(default=True)
 cfg.auto_translate = ConfigYesNo(default=False)
 cfg.bortle = ConfigSelection(default="auto", choices=[("auto", _("automatic (light-pollution atlas)"))] +
@@ -70,6 +73,11 @@ cfg.solar_live = ConfigSelection(default="1", choices=[("0", _("off")), ("1", _(
 cfg.alert_iss = ConfigYesNo(default=True)
 cfg.alert_min = ConfigSelection(default="10", choices=[("5", "5"), ("10", "10"), ("15", "15"), ("30", "30")])
 cfg.alert_kp = ConfigYesNo(default=True)
+cfg.alert_aurora = ConfigYesNo(default=True)
+cfg.sat_extra = ConfigText(default="", fixed_size=False)  # "catnr:name;catnr:name"
+cfg.sat_starlink = ConfigYesNo(default=True)
+cfg.alert_trans = ConfigYesNo(default=True)
+cfg.remind_min = ConfigSelection(default="15", choices=[(str(x), _("%d minutes before") % x) for x in (5, 10, 15, 30, 60)])
 cfg.alert_events = ConfigYesNo(default=True)
 cfg.alert_hour = ConfigSelection(default="20", choices=[(str(h), "%02d:00" % h) for h in range(17, 24)])
 
@@ -235,6 +243,42 @@ class AstroList(MenuList):
                                      color=color, color_sel=0xffffff)
 
 
+class RemindMixin(object):
+    """BLUE key: remind me before the selected item. The screen defines remind_info(item) -> (key, ts, text)."""
+
+    def remind_setup(self):
+        self["key_blue"].setText("")
+        self["list"].onSelectionChanged.append(self.remind_key)
+
+    def _remind_cur(self):
+        cur = self["list"].getCurrent()
+        if not cur:
+            return None
+        try:
+            info = self.remind_info(cur[0])
+        except Exception:
+            return None
+        return info if info and info[1] > time.time() else None
+
+    def remind_key(self):
+        from . import reminders as RM
+        info = self._remind_cur()
+        if not info:
+            self["key_blue"].setText("")
+        else:
+            self["key_blue"].setText(_("Reminder: on") if RM.has(info[0]) else _("Remind me"))
+
+    def toggle_remind(self):
+        from . import reminders as RM
+        info = self._remind_cur()
+        if not info:
+            return
+        on = RM.toggle(*info)
+        self.remind_key()
+        self.session.open(MessageBox, (_("I will remind you %d minutes before:\n%s") % (int(cfg.remind_min.value), info[2]))
+                          if on else _("Reminder removed."), MessageBox.TYPE_INFO, timeout=4)
+
+
 class AstroBase(Screen):
     """Common header, clock and colour keys."""
 
@@ -363,7 +407,7 @@ class AstroMain(AstroBase):
         self["horizonbg"] = Pixmap()
         self["globe"] = Pixmap()
         self["constl"] = Pixmap()
-        for i in range(15):
+        for i in range(N_CONST_LABELS):
             self["cn_%d" % i] = Label("")
         self["zone_up"] = Label(_("Above the horizon: visible"))
         self["zone_dn"] = Label(_("Below the horizon: hidden by the Earth"))
@@ -482,9 +526,9 @@ class AstroMain(AstroBase):
         self.session.open(AstroAbout)
 
     def setup(self):
-        items = [(_("Plan of the evening"), "plan"), (_("Astronomical calendar"), "cal"), (_("Solar system (Sun at the centre)"), "solar"),
+        items = [(_("Plan of the evening"), "plan"), (_("Observing forecast (3 nights)"), "fc"), (_("Astronomical calendar"), "cal"), (_("Solar system (Sun at the centre)"), "solar"),
                  (_("Deep sky tonight (Messier)"), "dso"), (_("Satellites: ISS passes"), "sat"),
-                 (_("Bright comets"), "comets"), (_("Eclipses"), "ecl"), (_("Moon map"), "moonmap"),
+                 (_("Bright comets"), "comets"), (_("Novae and supernovae"), "trans"), (_("Eclipses"), "ecl"), (_("Moon map"), "moonmap"),
                  (_("Rocket launches"), "launch"), (_("Today in space history"), "hist"), (_("Space gallery"), "gallery"), (_("Sky events list"), "events"), (_("Space weather"), "sw"),
                  (_("News"), "news"), (_("Live images"), "live"), (_("My instrument and sky quality"), "tele"), (_("Setup / position"), "setup"),
                  (_("Complete guide"), "help"), (_("About AstroSky"), "about"), (_("Show debug log"), "log")]
@@ -503,7 +547,7 @@ class AstroMain(AstroBase):
             self.session.open(AstroHelp, _("Complete guide"), help_texts.full_text())
         else:
             self.session.open({"moonmap": AstroMoonMap, "launch": AstroLaunches, "hist": AstroHistory,
-                               "gallery": AstroGallery, "plan": AstroPlanner, "comets": AstroComets, "tele": AstroTelescope,
+                               "gallery": AstroGallery, "fc": AstroForecast, "trans": AstroTransients, "plan": AstroPlanner, "comets": AstroComets, "tele": AstroTelescope,
                                "about": AstroAbout, "ecl": AstroEclipses, "dso": AstroDeepSky, "sat": AstroSat, "solar": AstroSolar, "cal": AstroCalendar, "events": AstroEvents,
                                "sw": AstroSpaceWeather, "news": AstroNews, "live": AstroPhotos}[k])
 
@@ -648,6 +692,7 @@ class AstroMain(AstroBase):
             else:
                 self.sel()
             return
+        pts = []
         for b in A.BODIES:
             p = A.position(b, now, lat, lon)
             self.now_pos[b] = p
@@ -666,13 +711,41 @@ class AstroMain(AstroBase):
                 r = DOME_R * (90.0 - p["alt"]) / 90.0
                 x = cx - r * math.sin(math.radians(p["az"]))
                 y = cy - r * math.cos(math.radians(p["az"]))
+            pts.append((y, x, b))
+        if self.mode == 1:  # the two zone captions are obstacles too
+            placed += [(cx - 200, cy - 270, 400), (cx - 200, cy + 240, 400)]
+        # labels from the top down: each one goes below the ones it would cover
+        pts.sort()
+        dots = [(x - 16, y - 15, 32, b) for y, x, b in pts]  # labels must not cover the other dots
+        # bodies whose dots overlap share one label ("Moon, Saturn")
+        groups = []
+        for y, x, b in pts:
+            for g in groups:
+                if abs(g[0] - y) < 24 and abs(g[1] - x) < 24:
+                    g[3].append(b)
+                    break
+            else:
+                groups.append([y, x, b, [b]])
+        for y, x, b, members in groups:
+            for o in members[1:]:
+                self["dot_" + o].instance.move(ePoint(sc(x - DOT / 2), sc(y - DOT / 2)))
+                self["dot_" + o].show()
+                self["lab_" + o].hide()
+            dot, lab = self["dot_" + b], self["lab_" + b]
+            lab.setText(u", ".join(body_name(m) for m in members))
             dot.instance.move(ePoint(sc(x - DOT / 2), sc(y - DOT / 2)))
-            left = x > cx + 120
-            lx, ly = (x - 190 if left else x + 18), y - 15
-            for _i in range(6):  # avoid overlapping labels
-                if any(abs(ly - py) < 28 and abs(lx - px) < 170 for px, py in placed):
-                    ly += 28
-            placed.append((lx, ly))
+            left = x > cx + 80
+            lw = 270  # label widget width (skin)
+            tw = min(lw, 14 * len(lab.getText()) + 10)  # about how wide the text is
+            lx, ly = (x - 18 - lw if left else x + 18), y - 15
+            for _i in range(12):
+                tx = lx + lw - tw if left else lx  # where the text really is
+                hit = [py for px, py, pw in placed if abs(ly - py) < 27 and tx < px + pw and px < tx + tw]
+                hit += [py + 5 for px, py, pw, ob in dots if ob not in members and abs(ly - py) < 27 and tx < px + pw and px < tx + tw]
+                if not hit:
+                    break
+                ly = max(hit) + 27
+            placed.append((tx, ly, tw))
             lab.instance.move(ePoint(sc(lx), sc(ly)))
             lab.instance.setHAlign(2 if left else 0)
             dot.show()
@@ -702,10 +775,10 @@ class AstroMain(AstroBase):
             w.show()
             if wl:
                 lx, ly = x + 8, y - 12
-                if any(abs(ly - py) < 24 and abs(lx - px) < 120 for px, py in placed) or alt < 4:
+                if any(abs(ly - py) < 24 and lx < px + pw and px < lx + 120 for px, py, pw in placed) or alt < 4:
                     wl.hide()
                 else:
-                    placed.append((lx, ly))
+                    placed.append((lx, ly, 120))
                     wl.instance.move(ePoint(sc(lx), sc(ly)))
                     wl.show()
         if self.mode != 0:
@@ -997,8 +1070,9 @@ def place_sky(scr, prefix, ts, lat, lon, cx, cy, R):
 def draw_const(scr, prefix, ts, lat, lon, x0, y0, size, show=True):
     """Constellation lines (PNG drawn in Python) and names over a sky dome."""
     w = scr[prefix + "constl"]
-    labs = [scr[prefix + "cn_%d" % i] for i in range(15)]
-    if not show or not cfg.const_lines.value or w.instance is None:
+    labs = [scr[prefix + "cn_%d" % i] for i in range(N_CONST_LABELS)]
+    max_mag = float(cfg.star_mag.value or 0)
+    if not show or (not cfg.const_lines.value and not max_mag) or w.instance is None:
         w.hide()
         for lb in labs:
             lb.hide()
@@ -1010,7 +1084,8 @@ def draw_const(scr, prefix, ts, lat, lon, x0, y0, size, show=True):
         path = "/tmp/AstroSky/const_%s%d.png" % (prefix or "main", int(ts) % 2)
         tracks = getattr(scr, "sky_tracks", None)
         return path, CO.render_lines(path, ts, lat, lon, size=sc(size), dome=size, R=300.0 * size / 640.0,
-                                     tracks=tracks)
+                                     tracks=tracks, lines=cfg.const_lines.value, max_mag=max_mag,
+                                     max_labels=N_CONST_LABELS if size >= 600 else 14)
 
     def done(r):
         if w.instance is None:
@@ -1039,7 +1114,7 @@ def _const_labels(labs, res, x0, y0):
 def dome_widgets(scr, prefix):
     scr[prefix + "dome"] = Pixmap()
     scr[prefix + "constl"] = Pixmap()
-    for i in range(15):
+    for i in range(N_CONST_LABELS):
         scr[prefix + "cn_%d" % i] = Label("")
     for n in ("N", "S", "E", "W"):
         scr[prefix + "card_" + n] = Label(_(n))
@@ -2149,15 +2224,16 @@ def eclipse_text(e):
     return "\n".join(L)
 
 
-class AstroEclipses(AstroBase):
+class AstroEclipses(RemindMixin, AstroBase):
     def __init__(self, session):
         AstroBase.__init__(self, session, "AstroEvents", _("Eclipses"))
         self["list"] = AstroList(item=64)
         self["info"] = Label(_("Calculating..."))
         self["hint"].setText(_("next 5 years  •  OK details"))
         self["actions"] = ActionMap(["OkCancelActions", "ColorActions"], {
-            "cancel": self.close, "red": self.close, "ok": self.open_ecl}, -1)
+            "cancel": self.close, "red": self.close, "ok": self.open_ecl, "blue": self.toggle_remind}, -1)
         self["list"].onSelectionChanged.append(self.sel)
+        self.remind_setup()
         self.onLayoutFinish.append(self.start)
 
     def start(self):
@@ -2185,6 +2261,10 @@ class AstroEclipses(AstroBase):
         cur = self["list"].getCurrent()
         if cur:
             self["info"].setText(eclipse_text(cur[0]).split("\n\n")[1].split("\n\n")[0])
+
+    def remind_info(self, e):
+        t = e["local"]["t"] if e["solar"] and e.get("local") else e["time"]
+        return "ecl%d" % int(e["time"]), t, u"%s  %s" % (day_hm(t), (_("Solar eclipse") if e["solar"] else _("Lunar eclipse")))
 
     def open_ecl(self):
         cur = self["list"].getCurrent()
@@ -2241,6 +2321,7 @@ class AstroAbout(AstroBase):
             _("Sun, Moon and planets: algorithms of Paul Schlyter and Jean Meeus"),
             _("Satellites: SGP4 by Brandon Rhodes (MIT licence)"),
             _("Messier catalogue: OpenNGC by Mattia Verga (CC-BY-SA 4.0)"),
+            _("Stars and constellations: d3-celestial by Olaf Frohn (BSD), HYG database by David Nash (CC BY-SA)"),
             "",
             _("ONLINE DATA"),
             "NOAA SWPC  -  " + _("space weather, aurora"),
@@ -2250,6 +2331,7 @@ class AstroAbout(AstroBase):
             "CelesTrak  -  " + _("satellite orbits"),
             "Open-Meteo, 7Timer!  -  " + _("clouds and seeing"),
             "The Space Devs  -  " + _("rocket launches"),
+            "Latest Supernovae (D. Bishop), K. Mukai (NASA GSFC)  -  " + _("supernovae and novae"),
             "NASA, ESA, INAF, ASI, Coelum, Phys.org ...  -  " + _("news"),
             "",
             _("IMAGES"),
@@ -2675,7 +2757,7 @@ def countdown(ts):
     return (u"%s %dd %02d:%02d:%02d" if days else u"%s%s%02d:%02d:%02d") % ((sign, days, h, m, s) if days else (sign, "", h, m, s))
 
 
-class AstroLaunches(AstroBase):
+class AstroLaunches(RemindMixin, AstroBase):
     def __init__(self, session):
         AstroBase.__init__(self, session, "AstroNews", _("Rocket launches"))
         self["list"] = AstroList(font=28, small=22, item=60)
@@ -2683,8 +2765,10 @@ class AstroLaunches(AstroBase):
         self["key_yellow"].setText(_("Today in space history"))
         self["hint"].setText(_("OK details  •  data: The Space Devs"))
         self["actions"] = ActionMap(["OkCancelActions", "ColorActions"], {
-            "cancel": self.close, "red": self.close, "ok": self.open_item, "yellow": self.history}, -1)
+            "cancel": self.close, "red": self.close, "ok": self.open_item, "yellow": self.history,
+            "blue": self.toggle_remind}, -1)
         self["list"].onSelectionChanged.append(self.sel)
+        self.remind_setup()
         self._t = start_timer(self.sel, 1000)
         self.onLayoutFinish.append(self.start)
 
@@ -2722,6 +2806,11 @@ class AstroLaunches(AstroBase):
                                                               it["location"], it["orbit"], it["mission"]),
                     "link": it["video"], "image": it["image"]}
             self.session.open(AstroNewsDetail, item)
+
+    def remind_info(self, it):
+        if not it.get("net"):
+            return None
+        return "launch%d" % int(it["net"]), it["net"], u"%s  %s" % (day_hm(it["net"]), it["name"])
 
     def history(self):
         self.session.open(AstroHistory)
@@ -2923,17 +3012,35 @@ def compute_passes(lat, lon, days=3):
     return list(res)
 
 
+def my_sats():
+    """Satellites added by the user: [(catnr, name)]."""
+    out = []
+    for part in cfg.sat_extra.value.split(";"):
+        num, _sep, name = part.partition(":")
+        if num.strip().isdigit():
+            out.append((int(num), name.strip() or num.strip()))
+    return out
+
+
 def _compute_passes(lat, lon, days=3):
     from . import satellites as SA
     out = []
-    for catnr, name, std in SA.SATS:
+    todo = [(name, catnr, std, None, "") for catnr, name, std in SA.SATS]
+    todo += [(name, catnr, 4.0, None, "") for catnr, name in my_sats() if catnr not in [x[0] for x in SA.SATS]]
+    if cfg.sat_starlink.value:
         try:
-            l1, l2 = S.tle(catnr)
+            todo += [(name, 0, 4.5, (l1, l2), _("train of %d satellites") % n) for name, l1, l2, n in S.starlink_trains()]
+        except Exception as e:
+            log("starlink: %r" % e)
+    for name, catnr, std, tle, note in todo:
+        try:
+            l1, l2 = tle or S.tle(catnr)
             for p in SA.passes(l1, l2, lat, lon, days, std):
-                p.name, p.catnr = name, catnr
+                p.name, p.catnr, p.note = name, catnr, note
                 out.append(p)
         except Exception as e:
             log("passes %s: %r" % (name, e))
+        time.sleep(0)
     out.sort(key=lambda p: p.rise)
     return out
 
@@ -2949,7 +3056,14 @@ def pass_text(p):
         p.name, hm(p.max_t), p.max_alt)
 
 
-class AstroSat(AstroBase):
+def pass_info(p):
+    t = pass_text(p)
+    if getattr(p, "note", ""):
+        t += u"\n" + p.note + u"  -  " + _("a line of bright dots moving one after the other")
+    return t
+
+
+class AstroSat(RemindMixin, AstroBase):
     def __init__(self, session):
         AstroBase.__init__(self, session, "AstroEvents", _("Satellites: visible passes"))
         self["list"] = AstroList(item=64)
@@ -2958,11 +3072,13 @@ class AstroSat(AstroBase):
         self.passes = []
         self["key_green"].setText(_("All passes"))
         self["key_yellow"].setText(_("ISS now"))
-        self["hint"].setText(_("next 3 days"))
+        self["hint"].setText(_("next 3 days  •  MENU more satellites"))
+        self["menu_actions"] = ActionMap(["MenuActions"], {"menu": self.sat_menu}, -1)
         self["actions"] = ActionMap(["OkCancelActions", "ColorActions"], {
             "cancel": self.close, "red": self.close, "ok": self.close,
-            "green": self.toggle, "yellow": self.iss_now}, -1)
+            "green": self.toggle, "yellow": self.iss_now, "blue": self.toggle_remind}, -1)
         self["list"].onSelectionChanged.append(self.sel)
+        self.remind_setup()
         self.onLayoutFinish.append(self.start)
 
     def start(self):
@@ -3000,7 +3116,64 @@ class AstroSat(AstroBase):
     def sel(self):
         cur = self["list"].getCurrent()
         if cur:
-            self["info"].setText(pass_text(cur[0]))
+            self["info"].setText(pass_info(cur[0]))
+
+    # ---------------------------------------------------- more satellites
+    def sat_menu(self):
+        items = [(_("Add a satellite (search by name or NORAD number)"), "add")]
+        items += [(_("Remove: %s") % name, "del:%d" % num) for num, name in my_sats()]
+        items.append(((_("Starlink trains: shown") if cfg.sat_starlink.value else _("Starlink trains: hidden")), "starlink"))
+        self.session.openWithCallback(self._sat_menu, ChoiceBox, title=_("More satellites"), list=items)
+
+    def _sat_menu(self, choice):
+        if not choice:
+            return
+        k = choice[1]
+        if k == "add":
+            self.session.openWithCallback(self._search, VirtualKeyBoard, title=_("Satellite name or NORAD number"), text="")
+        elif k == "starlink":
+            cfg.sat_starlink.value = not cfg.sat_starlink.value
+            cfg.sat_starlink.save()
+            self.recompute()
+        elif k.startswith("del:"):
+            num = int(k[4:])
+            cfg.sat_extra.value = ";".join("%d:%s" % (n, nm) for n, nm in my_sats() if n != num)
+            cfg.sat_extra.save()
+            self.recompute()
+
+    def _search(self, text):
+        if text and text.strip():
+            self["info"].setText(_("Searching CelesTrak..."))
+            self.run_bg(S.sat_search, self._found, text.strip())
+
+    def _found(self, res):
+        if not res:
+            self["info"].setText(_("No satellite found."))
+            return
+        self.session.openWithCallback(self._add, ChoiceBox, title=_("Choose the satellite"),
+                                      list=[(u"%s  (%d)" % (n, c), (c, n)) for n, c in res])
+
+    def _add(self, choice):
+        if not choice:
+            return
+        num, name = choice[1]
+        mine = [x for x in my_sats() if x[0] != num] + [(num, name.replace(";", " ").replace(":", " "))]
+        cfg.sat_extra.value = ";".join("%d:%s" % x for x in mine[-12:])
+        cfg.sat_extra.save()
+        self.recompute()
+
+    def recompute(self):
+        _PASS_CACHE.clear()
+        configfile.save()
+        self["info"].setText(_("Calculating passes..."))
+        lat, lon = lat_lon()
+        self.run_cpu(compute_passes, self.done, lat, lon, 3)
+
+    def remind_info(self, p):
+        if not hasattr(p, "rise"):
+            return None
+        t = p.vis_from[0] if p.visible else p.rise
+        return "sat%s%d" % (p.name, int(p.rise)), t, pass_info(p)
 
     def iss_now(self):
         self.run_bg(self._iss, self._iss_done)
@@ -3041,6 +3214,7 @@ class AstroAlerts(object):
             log("popup", tb=True)
 
     def check(self):
+        self.reminders()
         if not cfg.alerts.value:
             return
         now = time.time()
@@ -3055,17 +3229,27 @@ class AstroAlerts(object):
         lead = int(cfg.alert_min.value) * 60
         if cfg.alert_iss.value:
             for p in self.passes:
-                if p.visible and 0 < p.vis_from[0] - now <= lead:
+                if p.visible and p.catnr and 0 < p.vis_from[0] - now <= lead:
                     self.popup("pass%d" % int(p.rise), _("In %d minutes: %s") % (
                         round((p.vis_from[0] - now) / 60.0), pass_text(p)))
-        if cfg.alert_kp.value and now - self.kp_ts > 1800:
+        if (cfg.alert_kp.value or cfg.alert_aurora.value) and now - self.kp_ts > 1800:
             self.kp_ts = now
-            d = deferToThread(S.kp_now)
-            d.addCallback(self._kp)
-            d.addErrback(lambda f: None)
+            if cfg.alert_kp.value:
+                d = deferToThread(S.kp_now)
+                d.addCallback(self._kp)
+                d.addErrback(lambda f: None)
+            if cfg.alert_aurora.value and A.position("Sun", now, lat, lon)["alt"] < -10:
+                d2 = deferToThread(S.aurora, lat, lon)
+                d2.addCallback(self._aurora, lat)
+                d2.addErrback(lambda f: None)
         lt = time.localtime(now)
         if cfg.alert_events.value and lt.tm_hour == int(cfg.alert_hour.value):
             key = "ev%s" % time.strftime("%Y%m%d", lt)
+            if cfg.alert_trans.value and "tr" + key not in self.done:
+                self.done.add("tr" + key)
+                d3 = deferToThread(S.transients)
+                d3.addCallback(self._transients)
+                d3.addErrback(lambda f: None)
             if key not in self.done:
                 d = defer_cpu(EV.upcoming, lat, lon, 1)
                 d.addCallback(self._events, key)
@@ -3074,9 +3258,46 @@ class AstroAlerts(object):
     def _passes(self, res):
         self.passes = res
 
+    def reminders(self):
+        from . import reminders as RM
+        try:
+            for r in RM.due(int(cfg.remind_min.value) * 60):
+                mins = max(0, int(round((r["ts"] - time.time()) / 60.0)))
+                self.popup("rem" + r["key"], (_("Reminder - in %d minutes:") % mins) + "\n" + r["text"])
+        except Exception:
+            log("reminders", tb=True)
+
     def _kp(self, kp):
         if kp is not None and kp >= 5:
             self.popup("kp%s" % time.strftime("%Y%m%d%H"), _("Geomagnetic storm: Kp %.1f. %s") % (kp, _(S.kp_label(kp))))
+
+    def _aurora(self, a, lat):
+        from . import forecast as F
+        if not a or a["view"] < 10:
+            return
+        self.popup("aur%s" % time.strftime("%Y%m%d%H"), F.aurora_text(a, lat, _))
+
+    def _transients(self, items):
+        import json
+        path = "/etc/enigma2/AstroSky_seen.json"
+        try:
+            with open(path) as f:
+                seen = set(json.load(f))
+        except Exception:
+            seen = set()
+        now = time.time()
+        new = [o for o in items if o.get("first") and now - o["first"] < 10 * 86400 and o["name"] not in seen
+               and o["mag"] <= (12.5 if o["kind"] == "sn" else 9.5)]
+        if not new:
+            return
+        txt = [(_("Nova %s, magnitude %.1f") if o["kind"] == "nova" else _("Supernova %s, magnitude %.1f")) % (o["name"], o["mag"])
+               for o in new[:4]]
+        self.popup("trans" + new[0]["name"], _("New in the sky (MENU > Novae and supernovae):") + "\n" + "\n".join(txt))
+        try:
+            with open(path, "w") as f:
+                json.dump(sorted(seen | set(o["name"] for o in new))[-200:], f)
+        except Exception:
+            pass
 
     def _events(self, evs, key):
         items = [ev_title(e) for e in evs if e["type"] in ("meteor", "eclipse", "opp", "conj", "season", "apsis")]
@@ -3140,9 +3361,56 @@ FACTS = {
 }
 
 
+MOON_NAMES = (_("Io"), _("Europa"), _("Ganymede"), _("Callisto"))
+APP_DIAM = {"Mercury": 6.74, "Venus": 16.92, "Mars": 9.36, "Jupiter": 196.94, "Saturn": 165.6,
+            "Uranus": 70.48, "Neptune": 68.3}  # arcseconds at 1 AU
+
+
+def planet_details(b, lat, lon):
+    """Telescope section of the detail page: apparent size and, for Jupiter, Saturn and Mars, what is on the disc."""
+    from . import planetdetail as PD
+    body = b["body"]
+    if body not in APP_DIAM:
+        return []
+    now = time.time()
+    L = ["", _("THROUGH THE TELESCOPE"),
+         _("Apparent size: %.1f\" (arcseconds)") % (APP_DIAM[body] / b["dist"])]
+
+    def dark_and_up(t):
+        return A.position("Sun", t, lat, lon)["alt"] < -6 and A.position(body, t, lat, lon)["alt"] > 8
+
+    if body == "Jupiter":
+        j = PD.jupiter(now)
+        for name, X, Y, front in j["moons"]:
+            if X * X + Y * Y < 1.0:
+                where = _("in front of the disc") if front else _("hidden behind Jupiter")
+            else:
+                where = _("%.1f Jupiter radii %s") % (abs(X), _("east") if X > 0 else _("west"))
+            L.append(u"%s:  %s" % (_(name), where))
+        L.append(_("Central meridian (System II): %.0f°  -  Great Red Spot at %.0f°") % (j["cm2"], PD.grs_longitude(now)))
+        grs = [hm(t) for t in PD.grs_transits(now, now + 16 * 3600) if dark_and_up(t)]
+        L.append(_("Great Red Spot in the middle of the disc: %s") % (", ".join(grs) if grs else _("not visible tonight")))
+        evs = [(t, n, k) for t, n, k in PD.jupiter_events(now, now + 16 * 3600) if dark_and_up(t)]
+        names = {"transit_start": _("%s starts crossing the disc"), "transit_end": _("%s leaves the disc"),
+                 "disappears": _("%s disappears behind Jupiter"), "reappears": _("%s reappears from behind Jupiter")}
+        L.append(_("Moon events visible tonight:") if evs else _("No moon events visible tonight."))
+        L += [u"  %s  %s" % (hm(t), names[k] % _(n)) for t, n, k in evs[:10]]
+    elif body == "Saturn":
+        B = PD.saturn_rings(now)
+        L.append(_("Rings tilted %.1f° towards us, %s face visible") % (abs(B), _("north") if B > 0 else _("south")))
+        L.append(_("Rings almost edge-on: they look like a thin line.") if abs(B) < 4 else
+                 _("Rings well open: Cassini division visible with 100 mm or more.") if abs(B) > 15 else
+                 _("Rings partly open."))
+    elif body == "Mars":
+        cm, de = PD.mars_cm(now)
+        L.append(_("Central meridian now: %.0f°  (sub-Earth latitude %+.0f°)") % (cm, de))
+        L.append(_("The meridian moves 14.6° per hour: the same face comes back about 40 minutes later each night."))
+    return L
+
+
 class AstroDetail(AstroBase):
     def __init__(self, session, body, sky):
-        AstroBase.__init__(self, session, "AstroDetail", body_name(body["body"]))
+        AstroBase.__init__(self, session, "AstroPlanet", body_name(body["body"]))
         self["text"] = ScrollLabel("")
         self["hint"].setText(_("↑↓ scroll"))
         self["pic"] = Pixmap()
@@ -3179,7 +3447,34 @@ class AstroDetail(AstroBase):
             "",
             _(FACTS.get(b["body"], "")),
         ]
+        try:
+            L[-2:-2] = planet_details(b, lat, lon)
+        except Exception:
+            log("planet details", tb=True)
         self["text"].setText("\n".join(L))
+        self["jdisc"] = Pixmap()
+        self["jaxis"] = Label("")
+        for i in range(4):
+            self["jm_%d" % i] = Label("")
+        self.onLayoutFinish.append(self.draw_moons)
+
+    def draw_moons(self):
+        from . import planetdetail as PD
+        ws = [self["jm_%d" % i] for i in range(4)]
+        if self.body != "Jupiter":
+            for w in ws + [self["jdisc"], self["jaxis"]]:
+                w.hide()
+            return
+        cx, cy, k = 810, 925, 27.0  # FHD skin coordinates, 27 px per Jupiter radius
+        for w, (name, X, Y, front) in zip(ws, PD.jupiter(time.time())["moons"]):
+            w.setText(u"\u25cf\n" + _(name))
+            if w.instance:
+                w.instance.move(ePoint(sc(cx - X * k - 60), sc(cy - Y * k - 16)))
+        path = "%s/images/planets/jupiter.png" % PLUGIN_PATH
+        if os.path.exists(path) and self["jdisc"].instance:
+            from Tools.LoadPixmap import LoadPixmap
+            self["jdisc"].instance.setPixmap(LoadPixmap(path))
+        self["jaxis"].setText(_("Galilean moons now  (East on the left, as in the sky; a telescope may flip the view)"))
 
     def load_pic(self):
         path = "%s/images/planets/%s.png" % (PLUGIN_PATH, self.body.lower())
@@ -3189,8 +3484,224 @@ class AstroDetail(AstroBase):
             self["pic"].show()
 
 
+# ================================================================ observing forecast
+class AstroForecast(AstroBase):
+    """The next three nights hour by hour: clouds, seeing, transparency, Moon, and the aurora chance."""
+
+    def __init__(self, session):
+        AstroBase.__init__(self, session, "AstroEvents", _("Observing forecast"))
+        self["list"] = AstroList(font=27, small=23, item=64)
+        self["info"] = Label(_("Loading the forecast (Open-Meteo, 7Timer)..."))
+        self["hint"].setText(_("next 3 nights  •  score 0-10"))
+        self["key_green"].setText(_("Best night"))
+        self["actions"] = ActionMap(["OkCancelActions", "ColorActions"], {
+            "cancel": self.close, "red": self.close, "ok": self.best_night, "green": self.best_night}, -1)
+        self["list"].onSelectionChanged.append(self.sel)
+        self.res = []
+        self.aur = None
+        self.onLayoutFinish.append(self.start)
+
+    def start(self):
+        lat, lon = lat_lon()
+        self.run_bg(self._fetch, self._got, lat, lon)
+
+    @staticmethod
+    def _fetch(lat, lon):
+        meteo = S.sky_conditions(lat, lon)
+        see = []
+        if cfg.use_7timer.value:
+            try:
+                see = S.seeing_7timer(lat, lon)
+            except Exception as e:
+                log("forecast 7timer: %s" % e)
+        aur = None
+        try:
+            aur = S.aurora(lat, lon)
+        except Exception as e:
+            log("forecast aurora: %s" % e)
+        return meteo, see, aur
+
+    def _got(self, r):
+        meteo, see, self.aur = r
+        lat, lon = lat_lon()
+        from . import forecast as F
+        self.run_cpu(F.nights, self.done, lat, lon, meteo, see, 3)
+
+    @staticmethod
+    def stars(score):
+        n = int(round((score or 0) / 2.0))
+        return u"\u2605" * n + u"\u2606" * (5 - n)
+
+    def night_name(self, k, night):
+        return (_("Tonight"), _("Tomorrow night"), _("In two nights"))[k] + u"  " + day_str(night["noon"], year=False, clock=False)
+
+    def done(self, res):
+        from . import forecast as F
+        C = AstroList.cell
+        self.res = res
+        rows = []
+        for k, n in enumerate(res):
+            sc = n["score"]
+            col = COL_OK if (sc or 0) >= 6 else (COL_ACC if (sc or 0) >= 3.5 else COL_WARN)
+            dark = n.get("dark")
+            rows.append([("night", k), C(0, 760, self.night_name(k, n["night"]).upper(), 0, COL_ACC, h=64),
+                         C(770, 520, (_("dark %s - %s") % (hm(dark[0]), hm(dark[1]))) if dark else _("no dark sky"), 1, COL_DIM, h=64),
+                         C(1300, 480, (u"%s  %.1f/10" % (self.stars(sc), sc)) if sc is not None else _("no data"), 0, col,
+                           RT_HALIGN_RIGHT, h=64)])
+            for h in n["hours"]:
+                hs = h["score"]
+                hc = COL_OK if (hs or 0) >= 6 else (COL_FG if (hs or 0) >= 3.5 else COL_DIM)
+                cl = (_("clouds %d%%") % h["cloud"]) if h.get("cloud") is not None else _("clouds ?")
+                parts = []
+                if h.get("cloud") is not None:
+                    parts.append(_("low %d  mid %d  high %d") % (h["low"], h["mid"], h["high"]))
+                if h.get("seeing"):
+                    parts.append(_("seeing %s") % F.SEEING.get(h["seeing"], "?"))
+                if h.get("transp"):
+                    parts.append(_("transp. %d/8") % h["transp"])
+                moon = (_("Moon %d° (%d%%)") % (h["moon_alt"], round(h["moon_illum"] * 100))) if h["moon_alt"] > 0 else _("no Moon")
+                rows.append([("hour", k, h), C(30, 110, hm(h["ts"]), 0, hc, h=64),
+                             C(150, 230, cl, 0, hc, h=64),
+                             C(390, 800, u"  \u2022  ".join(parts), 1, COL_DIM, h=64),
+                             C(1200, 330, moon, 1, COL_DIM, h=64),
+                             C(1540, 240, (u"%.1f" % hs) if hs is not None else "-", 0, hc, RT_HALIGN_RIGHT, h=64)])
+        self["list"].setList(rows)
+        self.sel()
+
+    def summary(self, k):
+        n = self.res[k]
+        lat, lon = lat_lon()
+        from . import forecast as F
+        L = [self.night_name(k, n["night"])]
+        if n["best"]:
+            L.append(_("Best hours: %s - %s") % (hm(n["best"][0]), hm(n["best"][1])))
+        elif n["score"] is not None:
+            L.append(_("No good hours: cloudy or bright Moon."))
+        hrs = [h for h in n["hours"] if h.get("temp") is not None]
+        if hrs:
+            L.append(_("Temperature %.0f to %.0f °C, humidity up to %d%%") % (
+                min(h["temp"] for h in hrs), max(h["temp"] for h in hrs), max(h["hum"] for h in hrs)))
+        if k == 0:
+            L.append(F.aurora_text(self.aur, lat, _))
+        return L
+
+    def sel(self):
+        cur = self["list"].getCurrent()
+        if not cur or not self.res:
+            return
+        key = cur[0]
+        if key[0] == "night":
+            self["info"].setText("\n".join(self.summary(key[1])))
+            return
+        k, h = key[1], key[2]
+        from . import forecast as F
+        L = [u"%s  %s" % (self.night_name(k, self.res[k]["night"]), hm(h["ts"]))]
+        if h.get("cloud") is not None:
+            L.append(_("Clouds %d%% (low %d%%, mid %d%%, high %d%%), humidity %d%%, %.0f °C") % (
+                h["cloud"], h["low"], h["mid"], h["high"], h["hum"], h["temp"]))
+        if h.get("seeing"):
+            L.append(_("Seeing %s (%d/8), transparency %d/8  -  1 is the best") % (
+                F.SEEING.get(h["seeing"], "?"), h["seeing"], h.get("transp") or 0))
+        L.append(_("Moon %d%% lit, %d° high") % (round(h["moon_illum"] * 100), h["moon_alt"]) if h["moon_alt"] > 0
+                 else _("Moon below the horizon: dark sky"))
+        self["info"].setText("\n".join(L))
+
+    def best_night(self):
+        if not self.res:
+            return
+        sc = [(n["score"] or -1, k) for k, n in enumerate(self.res)]
+        k = max(sc)[1]
+        for i, row in enumerate(self["list"].list):
+            if row[0] == ("night", k):
+                self["list"].moveToIndex(i)
+                break
+
+# ================================================================ novae and supernovae
+def transient_instrument(mag):
+    return (_("naked eye") if mag < 5.5 else _("binoculars") if mag < 8.5 else
+            _("small telescope") if mag < 11.5 else _("telescope 200 mm+") if mag < 14 else _("large telescope / camera"))
+
+
+class AstroTransients(AstroBase):
+    """Bright supernovae in other galaxies and recent novae in our Galaxy."""
+
+    def __init__(self, session):
+        AstroBase.__init__(self, session, "AstroEvents", _("Novae and supernovae"))
+        self["list"] = AstroList(item=64)
+        self["info"] = Label(_("Loading the lists of supernovae and novae..."))
+        self["hint"].setText(_("brightest first  •  data: Latest Supernovae, K. Mukai (NASA)"))
+        self["key_green"].setText(_("Only visible"))
+        self.only_vis = False
+        self["actions"] = ActionMap(["OkCancelActions", "ColorActions"], {
+            "cancel": self.close, "red": self.close, "ok": self.close, "green": self.toggle}, -1)
+        self["list"].onSelectionChanged.append(self.sel)
+        self.onLayoutFinish.append(self.start)
+
+    def start(self):
+        self.run_bg(S.transients, self._got)
+
+    def _got(self, items):
+        lat, lon = lat_lon()
+        self.run_cpu(self._calc, self.done, items, lat, lon)
+
+    @staticmethod
+    def _calc(items, lat, lon):
+        from . import transients as T
+        night = A.night_window(lat, lon)
+        for o in items:
+            o["best"] = T.tonight(o, lat, lon, night)
+        return items
+
+    def toggle(self):
+        self.only_vis = not self.only_vis
+        self["key_green"].setText(_("Show all") if self.only_vis else _("Only visible"))
+        self.fill()
+
+    def done(self, items):
+        self.trans_items = [o for o in items if o["kind"] == "nova"] + [o for o in items if o["kind"] == "sn"]
+        self.fill()
+
+    def fill(self):
+        C = AstroList.cell
+        rows = []
+        for o in getattr(self, "trans_items", []):
+            b = o.get("best")
+            vis = bool(b and b[1] > 15)
+            if self.only_vis and not vis:
+                continue
+            new = o.get("first") and time.time() - o["first"] < 7 * 86400
+            title = (u"\u2605 " if new else u"") + (_("Nova %s") % o["name"] if o["kind"] == "nova" else u"SN %s" % o["name"])
+            where = (u"%s  %d° %s" % (hm(b[0]), b[1], _(A.compass(b[2])))) if b and b[1] > 0 else _("below the horizon")
+            mag = ((_("peak %.1f") if o["kind"] == "nova" else u"mag %.1f") % o["mag"]) if o["mag"] < 90 else ""
+            rows.append([o, C(0, 560, title, 0, COL_ACC if vis else COL_FG, h=64),
+                         C(570, 330, (o["host"] or _("our Galaxy")), 1, COL_DIM, h=64),
+                         C(910, 210, mag, 0, COL_OK if o["mag"] < 9 else COL_FG, h=64),
+                         C(1130, 650, where, 1, COL_OK if vis else COL_DIM, RT_HALIGN_RIGHT, h=64)])
+        self["list"].setList(rows)
+        if not rows:
+            self["info"].setText(_("No bright supernova or recent nova at the moment (or the lists could not be loaded: see the log)."))
+        self.sel()
+
+    def sel(self):
+        cur = self["list"].getCurrent()
+        if not cur:
+            return
+        o = cur[0]
+        ra_h = o["ra"] / 15.0
+        L = []
+        if o["kind"] == "sn":
+            L.append(_("Supernova type %s in the galaxy %s: a star that exploded, millions of light years away.") % (o["type"], o["host"]))
+            L.append(_("Magnitude %.1f%s, maximum %.1f  -  discovered %s") % (
+                o["mag"], _(" (old measure)") if o.get("old") else "", o.get("max_mag", o["mag"]),
+                day_str(o["first"], year=True, clock=False) if o.get("first") else "?"))
+        else:
+            L.append(_("Nova in our Galaxy: a white dwarf that suddenly brightened. It fades in days or weeks."))
+            L.append(_("Peak magnitude %.1f  -  discovered %s") % (o["mag"], day_str(o["first"], year=True, clock=False)))
+        L.append(_("RA %02dh %02dm  Dec %+.1f°  -  instrument: %s") % (int(ra_h), (ra_h % 1) * 60, o["dec"], transient_instrument(o["mag"])))
+        self["info"].setText("\n".join(L))
+
 # ================================================================ events
-class AstroEvents(AstroBase):
+class AstroEvents(RemindMixin, AstroBase):
     FILTERS = (("all", "All"), ("moon", "Moon phases"), ("planets", "Planets"),
                ("meteor", "Meteor showers"), ("eclipse", "Eclipses & seasons"))
 
@@ -3203,7 +3714,9 @@ class AstroEvents(AstroBase):
         self["key_green"].setText(_("Filter: %s") % _("All"))
         self["hint"].setText(_("next %s days") % cfg.event_days.value)
         self["actions"] = ActionMap(["OkCancelActions", "ColorActions"], {
-            "cancel": self.close, "red": self.close, "ok": self.open_day, "green": self.next_filter}, -1)
+            "cancel": self.close, "red": self.close, "ok": self.open_day, "green": self.next_filter,
+            "blue": self.toggle_remind}, -1)
+        self.remind_setup()
         self["list"].onSelectionChanged.append(self.sel)
         lat, lon = lat_lon()
         self.onLayoutFinish.append(self.start)
@@ -3236,6 +3749,9 @@ class AstroEvents(AstroBase):
                          C(460, 1320, ev_title(e), 0, col, h=64)])
         self["list"].setList(rows)
         self.sel()
+
+    def remind_info(self, e):
+        return "ev%d%s" % (int(e["time"]), e["type"]), e["time"], u"%s  %s" % (day_hm(e["time"]), ev_title(e))
 
     def open_day(self):
         cur = self["list"].getCurrent()
@@ -3527,6 +4043,7 @@ class AstroSetup(ConfigListScreen, AstroBase):
             getConfigListEntry(_("Default news feed"), cfg.feed),
             getConfigListEntry(_("Use 7Timer seeing forecast"), cfg.use_7timer),
             getConfigListEntry(_("Show constellation lines"), cfg.const_lines),
+            getConfigListEntry(_("Faint stars in the sky dome (magnitude)"), cfg.star_mag),
             getConfigListEntry(_("Solar system: live refresh"), cfg.solar_live),
             getConfigListEntry(_("Sky quality (Bortle)"), cfg.bortle),
             getConfigListEntry(_("Translate news automatically"), cfg.auto_translate),
@@ -3534,8 +4051,11 @@ class AstroSetup(ConfigListScreen, AstroBase):
             getConfigListEntry(_("  Alert for visible ISS / satellite passes"), cfg.alert_iss),
             getConfigListEntry(_("  Minutes before the pass"), cfg.alert_min),
             getConfigListEntry(_("  Alert for geomagnetic storms (aurora)"), cfg.alert_kp),
+            getConfigListEntry(_("  Alert when an aurora may be visible from here"), cfg.alert_aurora),
             getConfigListEntry(_("  Alert for tonight's sky events"), cfg.alert_events),
+            getConfigListEntry(_("  Alert for bright new novae and supernovae"), cfg.alert_trans),
             getConfigListEntry(_("  Time of the evening alert"), cfg.alert_hour),
+            getConfigListEntry(_("Reminders (BLUE in the lists)"), cfg.remind_min),
             getConfigListEntry(_("Check for updates automatically"), cfg.update_check),
             getConfigListEntry(_("Show in extensions menu (restart GUI)"), cfg.ext_menu),
         ]

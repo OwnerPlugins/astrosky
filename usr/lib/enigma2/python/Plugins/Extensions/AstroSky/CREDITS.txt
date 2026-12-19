@@ -5,3 +5,7 @@ AstroSky third-party data and code
 - sgp4lib/: pure-Python SGP4 by Brandon Rhodes, MIT licence (see sgp4lib/LICENSE.txt)
 - images/moon/: NASA SVS Moon phase images (public domain)
 - images/planets, images/small: planet icons from the Astronomy plugin by the author
+- skydata.py: stars and constellation figures from d3-celestial by Olaf Frohn (BSD 3-clause)
+  https://github.com/ofrohn/d3-celestial - star data from the HYG database by David Nash (CC BY-SA 2.5)
+- planetdetail.py: Galilean moons, Jupiter and Mars central meridian, Saturn rings after Jean Meeus,
+  Astronomical Algorithms (2nd ed.); Great Red Spot longitude from the JUPOS trend

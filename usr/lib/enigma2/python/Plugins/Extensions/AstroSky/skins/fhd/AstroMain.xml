@@ -6,25 +6,34 @@
  <widget name="location" position="560,30" size="800,44" font="Regular;26" foregroundColor="#008a94b0" transparent="1" halign="center" valign="center" backgroundColor="#00141b30"/>
  <widget name="dome" position="40,140" size="640,640" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/skydome.png" alphatest="blend" scale="1" zPosition="1"/>
  <widget name="constl" position="40,140" size="640,640" alphatest="blend" transparent="1" zPosition="2"/>
- <widget name="cn_0" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="cn_1" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="cn_2" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="cn_3" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="cn_4" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="cn_5" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="cn_6" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="cn_7" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="cn_8" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="cn_9" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="cn_10" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="cn_11" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="cn_12" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="cn_13" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="cn_14" position="0,0" size="160,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_0" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_1" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_2" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_3" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_4" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_5" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_6" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_7" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_8" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_9" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_10" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_11" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_12" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_13" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_14" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_15" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_16" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_17" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_18" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_19" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_20" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_21" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_22" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
+ <widget name="cn_23" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
  <widget name="horizonbg" position="40,140" size="640,640" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/horizon.png" alphatest="blend" scale="1" zPosition="1"/>
  <widget name="globe" position="40,140" size="640,640" alphatest="blend" transparent="1" zPosition="1"/>
- <widget name="zone_up" position="160,330" size="400,30" font="Regular;22" foregroundColor="#00c8d8ff" backgroundColor="#000a0f1e" transparent="1" halign="center" zPosition="2"/>
- <widget name="zone_dn" position="160,560" size="400,30" font="Regular;22" foregroundColor="#00c0a080" backgroundColor="#000a0f1e" transparent="1" halign="center" zPosition="2"/>
+ <widget name="zone_up" position="160,190" size="400,30" font="Regular;20" foregroundColor="#00c8d8ff" backgroundColor="#000a0f1e" transparent="1" halign="center" zPosition="2"/>
+ <widget name="zone_dn" position="160,700" size="400,30" font="Regular;20" foregroundColor="#00c0a080" backgroundColor="#000a0f1e" transparent="1" halign="center" zPosition="2"/>
  <widget name="panelname" position="40,772" size="250,34" font="Regular;22" foregroundColor="#008a94b0" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="2"/>
  <widget name="card_n" position="280,108" size="160,32" font="Regular;26" foregroundColor="#00ffcc66" backgroundColor="#000a0f1e" transparent="1" halign="center" valign="center" zPosition="2"/>
  <widget name="card_s" position="280,780" size="160,32" font="Regular;26" foregroundColor="#00ffcc66" backgroundColor="#000a0f1e" transparent="1" halign="center" valign="center" zPosition="2"/>
@@ -93,23 +102,23 @@
  <widget name="star_44" position="0,0" size="5,5" backgroundColor="#00dce6ff" zPosition="3"/>
  <widget name="star_45" position="0,0" size="5,5" backgroundColor="#00dce6ff" zPosition="3"/>
  <widget name="dot_Sun" position="0,0" size="30,30" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/sun.png" alphatest="blend" scale="1" zPosition="4"/>
- <widget name="lab_Sun" position="0,0" size="170,30" font="Regular;24" foregroundColor="#00ffd24a" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
+ <widget name="lab_Sun" position="0,0" size="270,30" font="Regular;24" foregroundColor="#00ffd24a" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
  <widget name="dot_Moon" position="0,0" size="30,30" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/moon.png" alphatest="blend" scale="1" zPosition="4"/>
- <widget name="lab_Moon" position="0,0" size="170,30" font="Regular;24" foregroundColor="#00f0f0f0" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
+ <widget name="lab_Moon" position="0,0" size="270,30" font="Regular;24" foregroundColor="#00f0f0f0" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
  <widget name="dot_Mercury" position="0,0" size="30,30" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/mercury.png" alphatest="blend" scale="1" zPosition="4"/>
- <widget name="lab_Mercury" position="0,0" size="170,30" font="Regular;24" foregroundColor="#00c8b8a8" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
+ <widget name="lab_Mercury" position="0,0" size="270,30" font="Regular;24" foregroundColor="#00c8b8a8" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
  <widget name="dot_Venus" position="0,0" size="30,30" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/venus.png" alphatest="blend" scale="1" zPosition="4"/>
- <widget name="lab_Venus" position="0,0" size="170,30" font="Regular;24" foregroundColor="#00fff4c8" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
+ <widget name="lab_Venus" position="0,0" size="270,30" font="Regular;24" foregroundColor="#00fff4c8" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
  <widget name="dot_Mars" position="0,0" size="30,30" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/mars.png" alphatest="blend" scale="1" zPosition="4"/>
- <widget name="lab_Mars" position="0,0" size="170,30" font="Regular;24" foregroundColor="#00ff6a48" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
+ <widget name="lab_Mars" position="0,0" size="270,30" font="Regular;24" foregroundColor="#00ff6a48" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
  <widget name="dot_Jupiter" position="0,0" size="30,30" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/jupiter.png" alphatest="blend" scale="1" zPosition="4"/>
- <widget name="lab_Jupiter" position="0,0" size="170,30" font="Regular;24" foregroundColor="#00f4cc96" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
+ <widget name="lab_Jupiter" position="0,0" size="270,30" font="Regular;24" foregroundColor="#00f4cc96" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
  <widget name="dot_Saturn" position="0,0" size="30,30" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/saturn.png" alphatest="blend" scale="1" zPosition="4"/>
- <widget name="lab_Saturn" position="0,0" size="170,30" font="Regular;24" foregroundColor="#00e6d68a" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
+ <widget name="lab_Saturn" position="0,0" size="270,30" font="Regular;24" foregroundColor="#00e6d68a" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
  <widget name="dot_Uranus" position="0,0" size="30,30" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/uranus.png" alphatest="blend" scale="1" zPosition="4"/>
- <widget name="lab_Uranus" position="0,0" size="170,30" font="Regular;24" foregroundColor="#0088e6e6" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
+ <widget name="lab_Uranus" position="0,0" size="270,30" font="Regular;24" foregroundColor="#0088e6e6" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
  <widget name="dot_Neptune" position="0,0" size="30,30" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/neptune.png" alphatest="blend" scale="1" zPosition="4"/>
- <widget name="lab_Neptune" position="0,0" size="170,30" font="Regular;24" foregroundColor="#007090ff" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
+ <widget name="lab_Neptune" position="0,0" size="270,30" font="Regular;24" foregroundColor="#007090ff" backgroundColor="#000a0f1e" transparent="1" valign="center" zPosition="4"/>
  <eLabel position="40,812" size="660,166" backgroundColor="#00141b30" zPosition="-1"/>
  <widget name="lookat" position="60,818" size="620,154" font="Regular;27" foregroundColor="#00e8ecf5" backgroundColor="#00141b30" transparent="1" valign="center"/>
  <eLabel position="740,120" size="560,224" backgroundColor="#00141b30" zPosition="-1"/>
