@@ -1,13 +1,20 @@
 name: Update Translations
 on:
   workflow_dispatch:
+    inputs:
+      langs:
+        description: "Languages (comma separated). Empty = the full default list of 20."
+        required: false
+        default: "en,it,fr,de,es,ar,bn,fa"
 
 jobs:
   update-translations:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      PYTHONUNBUFFERED: "1"
+      KEEP_LANGS: ${{ github.event.inputs.langs }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -19,21 +26,31 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y gettext
+      # translations already done are kept between runs: a stopped run is not lost
+      - name: Restore translation cache
+        uses: actions/cache@v4
+        with:
+          path: "**/translation_cache.json"
+          key: translation-cache-${{ github.run_id }}
+          restore-keys: translation-cache-
       - name: Run translation updaters
         run: |
           for pyfile in $(find . -type f -name "update_translations.py"); do
             plugin_dir=$(dirname "$pyfile")
-            echo "Running translation updater in $plugin_dir"
+            echo "Running translation updater in $plugin_dir (languages: ${KEEP_LANGS:-default})"
             cd "$plugin_dir"
-            python3 update_translations.py
+            # stop after 110 minutes but keep what is done: the next run goes on from the cache
+            timeout 110m python3 -u update_translations.py || echo "::warning::translation stopped early, run the workflow again to finish"
             if [ -d locale ]; then git add -f locale/; fi
             cd - > /dev/null
           done
       - name: Commit and push changes
+        if: always()
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add .
+          git add locale 2>/dev/null || true
+          find . -path "*/locale/*" \( -name "*.po" -o -name "*.pot" -o -name "*.mo" \) -exec git add -f {} +
           if ! git diff --cached --quiet; then
             git commit -m "Update translations via workflow"
             git pull --rebase origin main
