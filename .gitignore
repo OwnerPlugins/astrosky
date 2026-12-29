@@ -224,3 +224,9 @@ __marimo__/
 usr/lib/enigma2/python/Plugins/Extensions/AstroSky/locale/translation_cache.json
 usr/lib/enigma2/python/Plugins/Extensions/AstroSky/translation_cache.json
 usr/lib/enigma2/python/Plugins/Extensions/AstroSky/translation_cache.json
+
+# Plugin files and hand-corrected translations: always in the repository
+!/usr/lib/
+!**/locale/overrides/
+!**/locale/overrides/*.po
+!**/locale/translate_config.json

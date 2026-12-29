@@ -101,7 +101,7 @@ msgid "My instrument"
 msgstr "Mon instrument"
 
 msgid "Setup"
-msgstr "Installation"
+msgstr "Configuration"
 
 msgid "Alerts while watching TV"
 msgstr ""
@@ -1559,7 +1559,7 @@ msgid "THROUGH THE TELESCOPE"
 msgstr ""
 
 msgid "Exit"
-msgstr "Sortie"
+msgstr "Quitter"
 
 msgid "%s is below the horizon"
 msgstr "%s est sous l'horizon"
@@ -1697,7 +1697,7 @@ msgid "Eyepieces: focal lengths in mm separated by commas, e.g. 25, 10, 6"
 msgstr "Oculaires : focales en mm séparées par des virgules, par ex. 25, 10, 6"
 
 msgid "Save"
-msgstr "Sauvegarder"
+msgstr "Enregistrer"
 
 msgid "Cancel"
 msgstr "Annuler"
@@ -3081,4 +3081,3 @@ msgstr ""
 
 msgid "Volans"
 msgstr ""
-

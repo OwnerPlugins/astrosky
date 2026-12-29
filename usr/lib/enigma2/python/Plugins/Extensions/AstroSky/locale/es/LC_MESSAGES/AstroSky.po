@@ -1559,7 +1559,7 @@ msgid "THROUGH THE TELESCOPE"
 msgstr ""
 
 msgid "Exit"
-msgstr "Salida"
+msgstr "Salir"
 
 msgid "%s is below the horizon"
 msgstr "%s está debajo del horizonte"
@@ -1697,7 +1697,7 @@ msgid "Eyepieces: focal lengths in mm separated by commas, e.g. 25, 10, 6"
 msgstr "Oculares: distancias focales en mm separadas por comas, p. 25, 10, 6"
 
 msgid "Save"
-msgstr "Ahorrar"
+msgstr "Guardar"
 
 msgid "Cancel"
 msgstr "Cancelar"
@@ -3081,4 +3081,3 @@ msgstr ""
 
 msgid "Volans"
 msgstr ""
-
