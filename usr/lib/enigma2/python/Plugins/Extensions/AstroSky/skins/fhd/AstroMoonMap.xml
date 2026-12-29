@@ -3,7 +3,7 @@
  <eLabel position="60,98" size="1800,2" backgroundColor="#00ffcc66"/>
  <widget name="headline" position="60,20" size="1300,60" font="Regular;44" foregroundColor="#00ffcc66" backgroundColor="#00141b30" transparent="1" valign="center"/>
  <widget name="date" position="1360,20" size="500,60" font="Regular;30" foregroundColor="#008a94b0" backgroundColor="#00141b30" transparent="1" halign="right" valign="center"/>
- <widget name="moon" position="60,120" size="860,860" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/moon_full.jpg" scale="1" zPosition="1"/>
+ <widget name="moon" position="60,120" size="860,860" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/moon_full_860x860.jpg" scale="1" zPosition="1"/>
  <widget name="shadow" position="60,120" size="860,860" alphatest="blend" transparent="1" zPosition="2"/>
  <widget name="md_0" position="0,0" size="9,9" backgroundColor="#00ffcc66" zPosition="3"/>
  <widget name="mf_0" position="0,0" size="230,24" font="Regular;19" foregroundColor="#00ffffff" backgroundColor="#00000000" transparent="1" zPosition="3"/>

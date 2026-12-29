@@ -4,7 +4,7 @@
  <widget name="headline" position="60,20" size="1300,60" font="Regular;44" foregroundColor="#00ffcc66" backgroundColor="#00141b30" transparent="1" valign="center"/>
  <widget name="date" position="1360,20" size="500,60" font="Regular;30" foregroundColor="#008a94b0" backgroundColor="#00141b30" transparent="1" halign="right" valign="center"/>
  <widget name="location" position="560,30" size="800,44" font="Regular;26" foregroundColor="#008a94b0" transparent="1" halign="center" valign="center" backgroundColor="#00141b30"/>
- <widget name="dome" position="40,140" size="640,640" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/skydome.png" alphatest="blend" scale="1" zPosition="1"/>
+ <widget name="dome" position="40,140" size="640,640" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/skydome.png" alphatest="on" scale="1" zPosition="1"/>
  <widget name="constl" position="40,140" size="640,640" alphatest="blend" transparent="1" zPosition="2"/>
  <widget name="cn_0" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
  <widget name="cn_1" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
@@ -30,7 +30,7 @@
  <widget name="cn_21" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
  <widget name="cn_22" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
  <widget name="cn_23" position="0,0" size="210,22" font="Regular;17" foregroundColor="#007a90c8" backgroundColor="#000a0f1e" transparent="1" zPosition="2"/>
- <widget name="horizonbg" position="40,140" size="640,640" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/horizon.png" alphatest="blend" scale="1" zPosition="1"/>
+ <widget name="horizonbg" position="40,140" size="640,640" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/horizon.png" alphatest="on" scale="1" zPosition="1"/>
  <widget name="globe" position="40,140" size="640,640" alphatest="blend" transparent="1" zPosition="1"/>
  <widget name="zone_up" position="160,190" size="400,30" font="Regular;20" foregroundColor="#00c8d8ff" backgroundColor="#000a0f1e" transparent="1" halign="center" zPosition="2"/>
  <widget name="zone_dn" position="160,700" size="400,30" font="Regular;20" foregroundColor="#00c0a080" backgroundColor="#000a0f1e" transparent="1" halign="center" zPosition="2"/>

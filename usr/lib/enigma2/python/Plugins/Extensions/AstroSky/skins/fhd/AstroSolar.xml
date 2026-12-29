@@ -3,7 +3,7 @@
  <eLabel position="60,98" size="1800,2" backgroundColor="#00ffcc66"/>
  <widget name="headline" position="60,20" size="1300,60" font="Regular;44" foregroundColor="#00ffcc66" backgroundColor="#00141b30" transparent="1" valign="center"/>
  <widget name="date" position="1360,20" size="500,60" font="Regular;30" foregroundColor="#008a94b0" backgroundColor="#00141b30" transparent="1" halign="right" valign="center"/>
- <widget name="starbg" position="40,112" size="860,860" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/starfield.png" alphatest="blend" scale="1" zPosition="0"/>
+ <widget name="starbg" position="40,112" size="860,860" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/starfield.png" alphatest="on" scale="1" zPosition="0"/>
  <widget name="orbits" position="40,112" size="860,860" alphatest="blend" transparent="1" zPosition="1"/>
  <widget name="overlay" position="40,112" size="860,860" alphatest="blend" transparent="1" zPosition="2"/>
  <widget name="p_mercury" position="0,0" size="40,40" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/AstroSky/images/small/mercury.png" alphatest="blend" scale="1" zPosition="3"/>
