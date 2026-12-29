@@ -101,7 +101,7 @@ msgid "My instrument"
 msgstr "Mein Instrument"
 
 msgid "Setup"
-msgstr "Aufstellen"
+msgstr "Einstellungen"
 
 msgid "Alerts while watching TV"
 msgstr ""
@@ -1559,7 +1559,7 @@ msgid "THROUGH THE TELESCOPE"
 msgstr ""
 
 msgid "Exit"
-msgstr "Ausfahrt"
+msgstr "Beenden"
 
 msgid "%s is below the horizon"
 msgstr "%s liegt unter dem Horizont"
@@ -1700,7 +1700,7 @@ msgid "Save"
 msgstr "Speichern"
 
 msgid "Cancel"
-msgstr "Stornieren"
+msgstr "Abbrechen"
 
 msgid "Loading..."
 msgstr "Laden..."
@@ -3081,4 +3081,3 @@ msgstr ""
 
 msgid "Volans"
 msgstr ""
-
