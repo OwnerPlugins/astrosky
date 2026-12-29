@@ -154,7 +154,7 @@ def lat_lon():
 
 
 def hm(ts):
-    return time.strftime("%H:%M", time.localtime(ts)) if ts else "--:--"
+    return time.strftime("%H:%M", A.localtime(ts)) if ts else "--:--"
 
 
 DAYS = (_("Mon"), _("Tue"), _("Wed"), _("Thu"), _("Fri"), _("Sat"), _("Sun."))
@@ -167,7 +167,7 @@ MONTHS_FULL = (_("January"), _("February"), _("March"), _("April"), _("May."), _
 
 
 def day_str(ts, year=False, clock=True):
-    lt = time.localtime(ts)
+    lt = A.localtime(ts)
     s = "%s %d %s" % (DAYS[lt.tm_wday], lt.tm_mday, MONTHS[lt.tm_mon - 1])
     if year:
         s += " %d" % lt.tm_year
@@ -1442,6 +1442,9 @@ def _pix(path):
 
 
 AU_KM = 149597870.7
+# Animation: at 2 days per step Uranus and Neptune move about 0.1 pixels, so they look still
+ANIM_MS = 150
+ANIM_STEPS = (1, 2, 5, 10, 20, 50)  # days per step
 
 
 class AstroSolar(AstroBase):
@@ -1481,7 +1484,8 @@ class AstroSolar(AstroBase):
         self.nav = False
         self.follow = None
         self.earthview = 0
-        self.step = 2
+        self.step = 10
+        self._placed = {}
         self.playing = False
         self.smalls = []
         self.tonight = {}
@@ -1491,7 +1495,7 @@ class AstroSolar(AstroBase):
         self.globe_busy = False
         self.orbit_key = None
         self.pos = {}
-        self._anim = start_timer(self.tick, 300)
+        self._anim = start_timer(self.tick, ANIM_MS)
         self._anim.stop()
         # live mode: follow the real clock; the list numbers refresh every N seconds,
         # the map itself (heavier PNG rendering) once a minute
@@ -1619,7 +1623,7 @@ class AstroSolar(AstroBase):
 
     def set_when(self):
         if self.live and self._live_sec:
-            lt = time.localtime(self.ts)
+            lt = A.localtime(self.ts)
             self["when"].setText(day_str(self.ts, year=True, clock=False) + u"  %02d:%02d:%02d  \u25cf " % (lt.tm_hour, lt.tm_min, lt.tm_sec) + _("LIVE"))
         else:
             self["when"].setText(day_str(self.ts, year=True, clock=False) + (u"  \u25b6" if self.playing else ""))
@@ -1635,17 +1639,25 @@ class AstroSolar(AstroBase):
         self.playing = not self.playing
         if self.playing:
             self.live = False
-            self._anim.start(300, False)
+            self.show_speed()
+            self._anim.start(ANIM_MS, False)
         else:
             self._anim.stop()
             self.draw()
 
     def speed(self):
-        self.step = {2: 5, 5: 15, 15: 1, 1: 2}.get(self.step, 2)
-        self["navinfo"].setText(_("Speed: %d days per step") % self.step)
+        self.step = ANIM_STEPS[(ANIM_STEPS.index(self.step) + 1) % len(ANIM_STEPS)]
+        self.show_speed()
+
+    def day_step(self):
+        # the Moon goes round in 27 days: more than 1 day per step would make it jump
+        return 1 if self.earthview else self.step
+
+    def show_speed(self):
+        self["navinfo"].setText(_("Speed: %d days per step") % self.day_step())
 
     def tick(self):
-        self.ts += self.step * 86400
+        self.ts += self.day_step() * 86400
         self.draw(fast=True)
 
     def sel_changed(self):
@@ -1699,18 +1711,25 @@ class AstroSolar(AstroBase):
         w, lw = self[wname], self[lname] if lname else None
         if w.instance is None:
             return
-        if not SD.on_map(x, y, -size / 2.0):
+        # the icon may stick out a little: Neptune runs along the edge of the map
+        if not SD.on_map(x, y, -min(size / 2.0, 8)):
             w.hide()
             if lw:
                 lw.hide()
             return
         sx, sy = self._screen_xy(x, y)
-        w.instance.move(ePoint(sc(sx - size / 2.0), sc(sy - size / 2.0)))
+        right = x > SD.MAP - 190
+        spot = (sc(sx - size / 2.0), sc(sy - size / 2.0),
+                sc(sx - size / 2.0 - 156 if right else sx + size / 2.0 + 4), sc(sy - 12), right)
+        moved = self._placed.get(wname) != spot  # skip useless moves (flicker on OpenPLi)
+        self._placed[wname] = spot
+        if moved:
+            w.instance.move(ePoint(spot[0], spot[1]))
         w.show()
         if lw:
-            right = x > SD.MAP - 190
-            lw.instance.move(ePoint(sc(sx - size / 2.0 - 156 if right else sx + size / 2.0 + 4), sc(sy - 12)))
-            lw.instance.setHAlign(2 if right else 0)
+            if moved:
+                lw.instance.move(ePoint(spot[2], spot[3]))
+                lw.instance.setHAlign(2 if right else 0)
             if label is not None:
                 lw.setText(label)
             lw.show()
@@ -1942,6 +1961,8 @@ class AstroSolar(AstroBase):
     # ------------------------------------------------------------ Earth views (INFO)
     def earth_view(self):
         self.earthview = (self.earthview + 1) % 3
+        if self.playing:
+            self.show_speed()
         self.draw()
 
     def _em_paint(self, info=None):

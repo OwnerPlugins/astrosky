@@ -1,8 +1,8 @@
 #!/bin/bash
 ## setup command=wget -q --no-check-certificate https://raw.githubusercontent.com/OwnerPlugins/astrosky/main/installer.sh -O - | /bin/sh
 
-version='1.4'
-changelog='Fixed flickering on OpenPLi; original pictures restored'
+version='1.5'
+changelog='Solar system: animation speed fixed (Uranus and Neptune now move), Neptune visible again, dates after 2038'
 TMPPATH=/tmp/astrosky-install
 FILEPATH=/tmp/astrosky-main.tar.gz
 

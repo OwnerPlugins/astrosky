@@ -8,8 +8,10 @@ Sun, Moon and planets after Paul Schlyter's low-precision method
 """
 from __future__ import division
 
+import calendar
 import math
 import time
+from datetime import datetime, timedelta
 
 RAD = math.pi / 180.0
 DEG = 180.0 / math.pi
@@ -40,6 +42,22 @@ def asind(x):
 
 def acosd(x):
     return math.acos(max(-1.0, min(1.0, x))) * DEG
+
+
+def localtime(ts):
+    """time.localtime() that also works after January 2038 on 32-bit boxes."""
+    try:
+        return time.localtime(ts)
+    except (OverflowError, ValueError, OSError):
+        return (datetime(1970, 1, 1) + timedelta(seconds=int(ts) - time.timezone)).timetuple()
+
+
+def mktime(tup):
+    """time.mktime() that also works after January 2038 on 32-bit boxes."""
+    try:
+        return time.mktime(tup)
+    except (OverflowError, ValueError, OSError):
+        return float(calendar.timegm(tup) + time.timezone)
 
 
 def day_number(ts):
@@ -368,8 +386,8 @@ def _crossings(body, t0, t1, lat, lon, h0, step=600):
 
 def local_noon_ts(ts=None):
     ts = ts or time.time()
-    lt = time.localtime(ts)
-    noon = time.mktime((lt.tm_year, lt.tm_mon, lt.tm_mday, 12, 0, 0, 0, 0, -1))
+    lt = localtime(ts)
+    noon = mktime((lt.tm_year, lt.tm_mon, lt.tm_mday, 12, 0, 0, 0, 0, -1))
     if lt.tm_hour < 12:
         noon -= 86400  # still "last night"
     return noon
