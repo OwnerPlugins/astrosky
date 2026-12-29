@@ -1,8 +1,8 @@
 #!/bin/bash
 ## setup command=wget -q --no-check-certificate https://raw.githubusercontent.com/OwnerPlugins/astrosky/main/installer.sh -O - | /bin/sh
 
-version='1.3'
-changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
+version='1.4'
+changelog='Fixed flickering on OpenPLi; original pictures restored'
 TMPPATH=/tmp/astrosky-install
 FILEPATH=/tmp/astrosky-main.tar.gz
 
