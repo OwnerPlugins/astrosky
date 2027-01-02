@@ -40,7 +40,7 @@ detect_os() {
 detect_os
 
 # AstroSky needs Python 3
-if ! python --version 2>&1 | grep -q '^Python 3\.'; then
+if ! (python --version || python3 --version) 2>&1 | grep -q '^Python 3\.'; then
     if ! python3 --version >/dev/null 2>&1; then
         echo "AstroSky requires a Python 3 image (OpenPLi 9+, OpenATV 7+)."
         exit 1
@@ -106,7 +106,7 @@ elif [ -d "$TMPPATH/astrosky-main/usr" ]; then
     echo "Copied entire usr structure"
 else
     echo "Could not find plugin files in extracted archive"
-    find "$TMPPATH" -type d | head -10
+    find "$TMPPATH" -type d | head -n 10
     cleanup
     exit 1
 fi
@@ -135,7 +135,7 @@ FILE="/etc/image-version"
 box_type=$(head -n 1 /etc/hostname 2>/dev/null || echo "Unknown")
 distro_value=$(grep '^distro=' "$FILE" 2>/dev/null | awk -F '=' '{print $2}')
 distro_version=$(grep '^version=' "$FILE" 2>/dev/null | awk -F '=' '{print $2}')
-python_vers=$(python --version 2>&1)
+python_vers=$( (python --version || python3 --version) 2>&1 | grep '^Python' | head -n 1)
 
 cat <<EOT
 
